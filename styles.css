@@ -1,0 +1,289 @@
+/* GosyuinMap site: shared stylesheet for index.html, privacy.html, support.html.
+   No external resources. System fonts only. Light and dark follow the device. */
+
+:root {
+  color-scheme: light dark;
+  --paper: #f6f5f2;
+  --paper-raised: #fffdf9;
+  --paper-sunk: #efe8dd;
+  --ink: #1d1a17;
+  --ink-soft: #5d544a;
+  --line: rgba(29, 26, 23, 0.12);
+  --shu: #c23b2b;
+  --shu-ink: #ffffff;
+  --link: #a23324;
+  --shadow: 0 14px 34px rgba(50, 32, 10, 0.14);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1b1713;
+    --paper-raised: #26211b;
+    --paper-sunk: #15120f;
+    --ink: #f1eadf;
+    --ink-soft: #b5aa9b;
+    --line: rgba(241, 234, 223, 0.14);
+    --shu: #d2543f;
+    --shu-ink: #1b1713;
+    --link: #ee8d78;
+    --shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--shu); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--sans); font-weight: 700; letter-spacing: -0.02em; line-height: 1.12; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.narrow { max-width: 720px; }
+
+/* ---------- header ---------- */
+.site-header { border-bottom: 1px solid var(--line); background: var(--paper); }
+.site-header .wrap { display: flex; align-items: center; gap: 12px; min-height: 64px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 18px; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.site-nav { margin-left: auto; display: flex; align-items: center; gap: 22px; font-size: 15px; font-weight: 600; }
+.site-nav a { color: var(--ink-soft); text-decoration: none; }
+.site-nav a:hover { color: var(--link); }
+.site-nav a[aria-current="page"] { color: var(--ink); }
+@media (max-width: 560px) {
+  .site-nav { gap: 16px; font-size: 14px; }
+  .site-nav .optional { display: none; }
+}
+
+/* ---------- small pieces ---------- */
+.seal {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 44px; height: 62px; border-radius: 10px; background: var(--shu); color: var(--shu-ink);
+  font-family: var(--serif); font-size: 22px; line-height: 1.05; writing-mode: vertical-rl; letter-spacing: 2px;
+  transform: rotate(-4deg);
+}
+.lead { font-size: 19px; color: var(--ink-soft); }
+.fine { font-size: 14px; color: var(--ink-soft); }
+
+/* The App Store button, drawn after Apple's black "Download on the App
+   Store" badge (black, white Apple mark and type, a thin grey keyline,
+   about 3:1). Replace it with the official artwork from
+   https://tools.applemediaservices.com/ when the app is live. */
+.store-badge {
+  display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+  background: #000; color: #fff; border: 1px solid #a6a6a6;
+  height: 56px; padding: 0 20px 0 16px; border-radius: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+.store-badge svg { flex: none; }
+.store-badge span { display: block; }
+.store-badge small { display: block; font-size: 12px; line-height: 1.1; letter-spacing: 0.01em; }
+.store-badge b { display: block; font-size: 24px; line-height: 1.05; font-weight: 600; letter-spacing: -0.02em; }
+.store-badge:hover { opacity: 0.88; }
+.store-badge[aria-disabled="true"] { cursor: default; }
+.store-badge[hidden], .soon[hidden], .soon-chip[hidden] { display: none; }
+
+/* Before release: a plain label, not a button. Nothing to tap but the
+   two follow links. The script in index.html swaps it for the badge. */
+.soon { display: flex; flex-direction: column; gap: 6px; }
+.soon-title {
+  display: inline-flex; align-items: center; gap: 10px; align-self: flex-start;
+  margin: 0; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--paper-raised); color: var(--ink); font-weight: 700; font-size: 17px; line-height: 1.2;
+}
+.soon-sub { margin: 0; font-size: 14px; color: var(--ink-soft); }
+.soon-sub a { color: var(--link); }
+.closing .soon { align-items: flex-start; margin-top: 28px; }
+.soon-chip { display: none; }
+
+/* The waitlist inside the Coming soon label: one email field, one button. */
+.vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.waitlist { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 4px; max-width: 460px; }
+.waitlist[hidden], .waitlist-row[hidden], .waitlist-done[hidden], .waitlist-promise[hidden], .waitlist-jump[hidden] { display: none; }
+.waitlist-row { display: flex; gap: 8px; }
+.waitlist input[type="email"] {
+  flex: 1 1 auto; min-width: 0; height: 48px; padding: 0 14px;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--paper-raised); color: var(--ink);
+  font: inherit; font-size: 16px;
+}
+.waitlist input[type="email"]:focus { outline: 2px solid var(--shu); outline-offset: 1px; border-color: transparent; }
+.waitlist button {
+  flex: none; height: 48px; padding: 0 18px; border: 0; border-radius: 12px;
+  background: var(--shu); color: var(--shu-ink); font: inherit; font-size: 16px; font-weight: 700; cursor: pointer;
+}
+/* Leaving the list (#remove): a quiet ink outline, not the sign-up button. */
+.waitlist.is-remove button { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+.waitlist button:disabled { opacity: 0.6; cursor: default; }
+.waitlist-promise, .waitlist-done { margin: 0; font-size: 14px; color: var(--ink-soft); }
+.waitlist-done { color: var(--ink); font-weight: 600; }
+.waitlist-jump {
+  display: inline-block; padding: 12px 20px; border-radius: 12px; background: var(--shu); color: var(--shu-ink);
+  font-weight: 700; text-decoration: none;
+}
+@media (max-width: 420px) {
+  .waitlist-row { flex-direction: column; }
+  .waitlist button { width: 100%; }
+}
+
+/* On phones the button stays in reach at the bottom of the screen. */
+.get-bar { display: none; }
+@media (max-width: 640px) {
+  body.has-get-bar { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  .get-bar {
+    display: flex; align-items: center; gap: 12px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+  }
+  .get-bar img { width: 44px; height: 44px; border-radius: 10px; }
+  .get-bar .name { font-weight: 700; font-size: 16px; line-height: 1.2; color: var(--ink); }
+  .get-bar .name small { display: block; font-weight: 500; font-size: 13px; color: var(--ink-soft); }
+  .get-bar .store-badge { margin-left: auto; height: 46px; padding: 0 14px 0 12px; border-radius: 10px; gap: 8px; }
+  .get-bar .store-badge svg { width: 18px; height: 22px; }
+  .get-bar .store-badge small { font-size: 10px; }
+  .get-bar .store-badge b { font-size: 19px; }
+  .get-bar .soon-chip {
+    display: block; margin: 0 0 0 auto; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--paper-raised); color: var(--ink); font-size: 13px; font-weight: 700; white-space: nowrap;
+  }
+  .get-bar .soon-chip[hidden] { display: none; }
+  .get-bar { transition: transform 0.25s ease, visibility 0.25s; }
+  @media (prefers-reduced-motion: reduce) { .get-bar { transition: none; } }
+  /* Hidden while the hero's own label is on screen, and on #remove. */
+  body.cta-in-view .get-bar, body.removing .get-bar { transform: translateY(110%); visibility: hidden; }
+  body.removing.has-get-bar { padding-bottom: 0; }
+  .get-bar a.soon-chip { color: var(--shu-ink); background: var(--shu); border-color: transparent; text-decoration: none; }
+}
+
+/* A phone-shaped frame around a screenshot (1320 x 2868). */
+.shot {
+  margin: 0; width: 100%; max-width: 300px; aspect-ratio: 1320 / 2868;
+  border-radius: 34px; border: 7px solid #17130f; background: var(--paper-sunk);
+  overflow: hidden; box-shadow: var(--shadow);
+}
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- hero ---------- */
+.hero { padding: 72px 0 80px; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
+.hero h1 { font-size: clamp(40px, 5.6vw, 66px); letter-spacing: -0.035em; }
+.hero .lead { margin-top: 22px; max-width: 30em; }
+.hero .cta { margin-top: 32px; display: flex; align-items: center; gap: 18px 22px; flex-wrap: wrap; }
+.hero .cta .fine { font-weight: 600; }
+/* Two phones side by side, slightly turned, never overlapping, so each
+   screen shows whole (the map's place card, the printed stamp). */
+.hero-shots { position: relative; display: flex; justify-content: center; align-items: flex-start; gap: 22px; padding-bottom: 30px; }
+.hero-shots .shot { max-width: 230px; flex: 1 1 0; }
+.hero-shots .shot:first-child { transform: rotate(-3deg); }
+.hero-shots .shot:last-child { transform: translateY(30px) rotate(3deg); }
+@media (max-width: 860px) {
+  .hero { padding: 48px 0 56px; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
+  .hero-shots { gap: 5%; }
+  .hero-shots .shot { max-width: 44%; }
+}
+
+/* ---------- three claims ---------- */
+.claims { padding: 24px 0 40px; }
+.claim { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 56px 0; border-top: 1px solid var(--line); }
+.claim h2 { font-size: clamp(28px, 3.4vw, 40px); }
+.claim p.body { margin-top: 18px; color: var(--ink-soft); max-width: 32em; }
+.claim ul { margin: 18px 0 0; padding-left: 1.15em; color: var(--ink-soft); max-width: 32em; }
+.claim li { margin: 6px 0; }
+.claim .shots { display: flex; justify-content: center; gap: 20px; }
+.claim .shots .shot { max-width: 250px; }
+.claim .shots.pair .shot { max-width: 210px; }
+.claim.flip .text { order: 2; }
+@media (max-width: 860px) {
+  .claim { grid-template-columns: 1fr; gap: 32px; padding: 44px 0; }
+  .claim.flip .text { order: 0; }
+  .claim .shots.pair .shot { max-width: 46%; }
+}
+
+/* ---------- goshuin note ---------- */
+.note-band { background: var(--paper-sunk); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 72px 0; }
+.note-band .wrap { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: start; }
+.note-band h2 { font-size: clamp(26px, 3.2vw, 36px); margin-top: 10px; }
+.note-band p { margin-top: 16px; max-width: 40em; }
+.note-band p.strong { font-size: 21px; font-weight: 600; line-height: 1.45; }
+@media (max-width: 560px) { .note-band .wrap { grid-template-columns: 1fr; } }
+
+/* ---------- guides ---------- */
+.guides { padding: 80px 0; }
+.guides h2, .plain h2, .closing h2 { font-size: clamp(26px, 3.2vw, 36px); margin-top: 12px; }
+.guides .lead { margin-top: 14px; max-width: 36em; }
+.guide-list { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; }
+.guide-list li { padding: 16px 0; border-top: 1px solid var(--line); }
+.guide-list b { display: block; font-size: 17px; }
+.guide-list span { font-size: 15px; color: var(--ink-soft); }
+.types { margin-top: 40px; display: grid; grid-template-columns: repeat(8, 1fr); gap: 12px; }
+.types figure { margin: 0; background: #fffdf9; border: 1px solid var(--line); border-radius: 14px; padding: 8px 8px 10px; text-align: center; }
+.types figcaption { font-size: 12.5px; font-weight: 700; color: #1d1a17; margin-top: 4px; }
+@media (max-width: 860px) {
+  .guide-list { grid-template-columns: 1fr; }
+  .types { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ---------- plain facts ---------- */
+.plain { padding: 0 0 80px; }
+.facts { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.fact { background: var(--paper-raised); border: 1px solid var(--line); border-radius: 16px; padding: 22px 22px 24px; }
+.fact h3 { font-family: var(--sans); font-size: 17px; font-weight: 700; }
+.fact p { margin-top: 8px; font-size: 15px; color: var(--ink-soft); }
+@media (max-width: 860px) { .facts { grid-template-columns: 1fr; } }
+.know { margin: 36px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.know li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; color: var(--ink-soft); }
+.know b { color: var(--ink); }
+
+/* ---------- closing ---------- */
+.closing { padding: 72px 0 88px; border-top: 1px solid var(--line); }
+.closing img.icon { width: 88px; height: 88px; border-radius: 20px; margin: 0 0 24px; box-shadow: var(--shadow); }
+.closing .lead { margin: 14px 0 0; max-width: 30em; }
+.closing .store-badge { margin-top: 28px; }
+
+/* ---------- footer ---------- */
+.site-footer { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 14px; color: var(--ink-soft); }
+.site-footer .wrap { display: flex; gap: 10px 24px; flex-wrap: wrap; align-items: baseline; }
+.site-footer a { color: var(--ink); }
+.site-footer .right { margin-left: auto; }
+.site-footer .disclaimer { flex-basis: 100%; }
+
+/* ---------- document pages (privacy, support) ---------- */
+.doc { padding: 56px 0 80px; }
+.doc h1 { font-size: clamp(32px, 4.4vw, 44px); }
+.doc .meta { margin-top: 10px; color: var(--ink-soft); font-size: 15px; }
+.doc h2 { font-family: var(--sans); font-size: 20px; font-weight: 700; line-height: 1.3; margin: 40px 0 10px; padding-top: 22px; border-top: 1px solid var(--line); }
+.doc h3 { font-family: var(--sans); font-size: 18px; font-weight: 700; line-height: 1.35; margin: 30px 0 8px; }
+.doc p { margin: 12px 0; }
+.doc ul, .doc ol { margin: 12px 0; padding-left: 1.3em; }
+.doc li { margin: 6px 0; }
+.doc .lang-jump { margin-top: 16px; font-size: 15px; }
+.doc hr { border: 0; border-top: 2px solid var(--line); margin: 64px 0 48px; }
+.doc .callout { background: var(--paper-raised); border: 1px solid var(--line); border-left: 4px solid var(--shu); border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
+.doc .callout p { margin: 6px 0; }
+.toc { margin: 24px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 32px; font-size: 15.5px; }
+.toc li { margin: 0 0 8px; break-inside: avoid; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+/* #remove: the label reads as a heading for the form, not as a button. */
+.soon-title.is-remove { border: 0; background: none; padding: 0; font-size: 22px; }
+@media (max-width: 860px) {
+  /* Thinner bezel on the smaller phones, so every frame keeps the same proportions. */
+  .shot { border-width: 5px; border-radius: 26px; }
+}
+@media (prefers-color-scheme: dark) {
+  /* The black bezel would melt into the dark page; a hairline edge keeps the phone's outline. */
+  .shot { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), var(--shadow); }
+}

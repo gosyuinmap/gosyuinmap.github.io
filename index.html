@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GosyuinMap: stamps and guides for Japan's shrines and temples</title>
+<meta name="description" content="A free iPhone app for Japan's shrines and temples. 269 places, each with a guide and its own woodblock-style stamp. Learn what to do at the gate, walk there, and press the stamp when you arrive.">
+<link rel="canonical" href="https://gosyuinmap.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GosyuinMap">
+<meta property="og:url" content="https://gosyuinmap.github.io/">
+<meta property="og:title" content="GosyuinMap: stamps and guides for Japan's shrines and temples">
+<meta property="og:description" content="Learn what to do at the gate, walk there, and press a woodblock-style stamp you can only get on the spot. 269 places. Free, no account, no ads.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://gosyuinmap.github.io/images/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Woodblock-style stamps of Senso-ji, Fushimi Inari Taisha and Itsukushima Jinja on washi paper, beside the line: Japan's shrines and temples, with a stamp waiting at each one.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Gosyuin_map">
+<meta name="twitter:title" content="GosyuinMap: stamps and guides for Japan's shrines and temples">
+<meta name="twitter:description" content="Learn what to do at the gate, walk there, and press a woodblock-style stamp you can only get on the spot. Free, no account, no ads.">
+<meta name="twitter:image" content="https://gosyuinmap.github.io/images/og.png">
+<meta name="twitter:image:alt" content="Woodblock-style stamps of Senso-ji, Fushimi Inari Taisha and Itsukushima Jinja on washi paper.">
+<meta name="theme-color" content="#F6F5F2">
+<!-- Smart App Banner (Safari on iPhone). Uncomment it in the same publish that
+     sets LIVE_FROM (or PREORDER) below, with the ID (digits only) in place of APP_ID.
+     The banner carries no campaign, so installs through it show as web referrals.
+<meta name="apple-itunes-app" content="app-id=APP_ID">
+-->
+<link rel="icon" href="images/app-icon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="has-get-bar">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/app-icon.png" alt="" width="36" height="36">GosyuinMap</a>
+    <nav class="site-nav" aria-label="Site">
+      <a class="optional" href="#customs">Customs</a>
+      <a class="optional" href="#stamps">Stamps</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Japan's shrines and temples, with a stamp waiting at each one.</h1>
+      <p class="lead">GosyuinMap tells you what to do at the gate, walks you there, and gives you a woodblock-style stamp you can only press on the spot.</p>
+      <div class="cta">
+        <a class="store-badge" data-store href="#top" hidden>
+          <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+        <div class="soon" data-soon>
+          <p class="soon-title" data-soon-title>Coming soon to the App Store</p>
+          <!-- The waitlist. Hidden until WAITLIST_FORM is set in the script at
+               the bottom, so the page never shows a form that goes nowhere. -->
+          <form class="waitlist" id="waitlist" data-waitlist method="post" target="waitlist-sink" hidden>
+            <label class="vh" for="wl-email">Your email</label>
+            <div class="waitlist-row">
+              <input id="wl-email" data-wl="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required>
+              <button type="submit" data-wl-button>Tell me at launch</button>
+            </div>
+            <input type="hidden" data-wl="source" value="site">
+            <input type="hidden" data-wl="request" value="join">
+            <p class="waitlist-promise" data-wl-promise>One email when it's on the App Store. Nothing else. <a href="privacy.html#waitlist">How we handle it</a></p>
+            <p class="waitlist-done" data-wl-done role="status" hidden></p>
+          </form>
+          <iframe class="vh" name="waitlist-sink" title="Waitlist" tabindex="-1" aria-hidden="true"></iframe>
+          <p class="soon-sub" data-soon-sub>Launch news on <a href="https://x.com/Gosyuin_map">X</a>, <a href="https://www.instagram.com/gosyuinmap/">Instagram</a> and <a href="https://www.youtube.com/@gosyuinmap">YouTube</a>.</p>
+        </div>
+        <p class="fine">Free. No account. No ads.<br>iPhone, iOS 26 or later.</p>
+      </div>
+    </div>
+    <div class="hero-shots">
+      <figure class="shot"><img src="images/screenshots/02-map.webp" alt="The map of Kyoto with shrine and temple pins, and the place card for Fushimi Inari Taisha" width="750" height="1630" fetchpriority="high"></figure>
+      <figure class="shot"><img src="images/screenshots/01-press-stamp.webp" alt="A freshly pressed woodblock-style stamp of Fushimi Inari Taisha in the stamp book, with the date in ink and a red seal" width="750" height="1630" fetchpriority="high"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="claims">
+  <div class="wrap">
+
+    <div class="claim" id="customs">
+      <div class="text">
+        <h2>Know what to do before you step through the gate.</h2>
+        <p class="body">Seven illustrated guides explain the customs one step at a time, so a first visit does not feel like guesswork.</p>
+        <ul>
+          <li>How to pray at a shrine, and how a temple differs</li>
+          <li>How to rinse your hands at the water basin</li>
+          <li>How to draw and read a fortune slip</li>
+          <li>Dress, photography and other manners</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="images/screenshots/03-customs.webp" alt="An illustrated guide to rinsing your hands at the water basin" width="750" height="1630" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div class="claim flip" id="walk">
+      <div class="text">
+        <h2>269 well-known shrines and temples, each with a written guide.</h2>
+        <p class="body">Every place on the map tells you what makes it special, what not to miss, when to go, how to get there and when it is open. Pick one, tap Go, and the app gives you a walking route with your progress on the Lock Screen, so the phone can stay in your pocket.</p>
+        <p class="body fine">From Meiji Jingu and Senso-ji in Tokyo to Fushimi Inari Taisha and Kiyomizu-dera in Kyoto, Todai-ji in Nara and Itsukushima Jinja in Hiroshima.</p>
+      </div>
+      <div class="shots pair">
+        <figure class="shot"><img src="images/screenshots/05-shrine-guide.webp" alt="A shrine's guide page with a photo, what to see, the best season and access" width="750" height="1630" loading="lazy"></figure>
+        <figure class="shot"><img src="images/screenshots/04-lock-screen.webp" alt="Walking progress on the Lock Screen, with distance and minutes remaining" width="750" height="1630" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div class="claim" id="stamps">
+      <div class="text">
+        <h2>When you are there, press a digital keepsake stamp. You have to be there.</h2>
+        <p class="body">Within about 100 meters of a shrine or temple on the map, the app invites you to press its stamp into your stamp book. Each of the 269 places has its own design, drawn in the style of a woodblock print. There is no way to press one from your sofa.</p>
+        <p class="body">Your stamp book keeps every visit, shelved by prefecture, and nine yokai from Japanese folk tales join you one by one as it fills, from a paper lantern at your first place to the nine-tailed fox at the very end.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="images/screenshots/06-stamp-book.webp" alt="The stamp book, with a companion from Japanese folk tales and shelves of stamps by prefecture" width="750" height="1630" loading="lazy"></figure>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="note-band" id="goshuin">
+  <div class="wrap">
+    <span class="seal" aria-hidden="true">心得</span>
+    <div>
+      <h2>The stamps in this app are not goshuin.</h2>
+      <p class="strong">They are original digital mementos, made for the app to mark that you were there. They are not copies of any shrine's or temple's seal.</p>
+      <p>A goshuin is a record of worship that you receive in person at the shrine or temple office, usually after paying your respects. Nothing on a phone replaces it. If you would like one, the Learn tab explains how to ask, and we would encourage you to.</p>
+    </div>
+  </div>
+</section>
+
+<section class="guides" id="guides">
+  <div class="wrap">
+    <h2>What the Learn tab covers</h2>
+    <p class="lead">Short, illustrated, and written for someone who has never been to a shrine or temple.</p>
+    <ul class="guide-list">
+      <li><b>Shrine and temple types</b><span>Jinja, tera, jingu, taisha and more, and what the names tell you.</span></li>
+      <li><b>Shrine worship</b><span>Two bows, two claps, one bow, step by step.</span></li>
+      <li><b>Temple worship</b><span>How temple etiquette differs from a shrine's.</span></li>
+      <li><b>Temizu</b><span>Rinsing your hands at the water basin.</span></li>
+      <li><b>Goshuin</b><span>How to ask for a real one, and how to care for it.</span></li>
+      <li><b>Omikuji</b><span>Drawing and reading a fortune slip.</span></li>
+      <li><b>General manners</b><span>Dress, photography, and common mistakes.</span></li>
+    </ul>
+    <div class="types">
+      <figure><img src="images/types/jinja.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Jinja</figcaption></figure>
+      <figure><img src="images/types/tera.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Tera</figcaption></figure>
+      <figure><img src="images/types/jingu.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Jingu</figcaption></figure>
+      <figure><img src="images/types/taisha.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Taisha</figcaption></figure>
+      <figure><img src="images/types/inari.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Inari</figcaption></figure>
+      <figure><img src="images/types/hachimangu.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Hachimangu</figcaption></figure>
+      <figure><img src="images/types/tenmangu.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Tenmangu</figcaption></figure>
+      <figure><img src="images/types/daishi.webp" alt="" width="340" height="340" loading="lazy"><figcaption>Daishi</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="plain" id="plain">
+  <div class="wrap">
+    <h2>Free, without an account</h2>
+    <div class="facts">
+      <div class="fact">
+        <h3>No sign-up, no ads</h3>
+        <p>Open the app and use it. The app is free, with no ads and nothing locked. It is made independently, and an optional offering in the app helps keep it running.</p>
+      </div>
+      <div class="fact">
+        <h3>Your stamp book stays on your iPhone</h3>
+        <p>Your collection is stored on your device. We have no server and no accounts, so we never receive it.</p>
+      </div>
+      <div class="fact">
+        <h3>Your location is not sent to us</h3>
+        <p>It is used to show nearby places, guide your walk and confirm that you have arrived. Maps and routes come from Apple. Photos come from Wikimedia Commons, chosen in advance and credited to their photographers. The <a href="privacy.html">privacy policy</a> has the details.</p>
+      </div>
+    </div>
+    <ul class="know">
+      <li><b>iPhone only.</b> Requires iOS 26 or later. The interface is in English.</li>
+      <li><b>Background location, only when you ask.</b> Walking guidance uses your location in the background only during a walk. If you turn on "Tell me when I'm near a shrine", iOS watches for nearby places on your iPhone and the app sends you one notification when you pass one. It's off until you turn it on.</li>
+      <li><b>Independent.</b> GosyuinMap is an independent app and is not affiliated with any shrine or temple.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <img class="icon" src="images/app-icon.png" alt="" width="88" height="88">
+    <h2>Start with the shrine down the road.</h2>
+    <p class="lead">Find it on the map, read up on the customs, and walk there.</p>
+    <a class="store-badge" data-store href="#top" hidden>
+      <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
+      <span><small>Download on the</small><b>App Store</b></span>
+    </a>
+    <div class="soon" data-soon>
+      <p class="soon-title">Coming soon to the App Store</p>
+      <a class="waitlist-jump" data-wl-link href="#waitlist" hidden>Get one email at launch</a>
+      <p class="soon-sub" data-soon-sub>Launch news on <a href="https://x.com/Gosyuin_map">X</a>, <a href="https://www.instagram.com/gosyuinmap/">Instagram</a> and <a href="https://www.youtube.com/@gosyuinmap">YouTube</a>.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support and FAQ</a>
+    <span class="right">© 2026 Takumi Yasuda</span>
+    <p class="disclaimer">GosyuinMap is an independent app and is not affiliated with any shrine or temple. Apple, iPhone and App Store are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+
+<div class="get-bar">
+  <img src="images/app-icon.png" alt="" width="44" height="44">
+  <p class="name">GosyuinMap<small data-bar-line>Coming soon to iPhone</small></p>
+  <a class="store-badge" data-store href="#top" hidden>
+    <svg width="18" height="22" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
+    <span><small>Download on the</small><b>App Store</b></span>
+  </a>
+  <p class="soon-chip" data-soon data-wl-chip>Coming soon</p>
+  <a class="soon-chip" data-wl-link href="#waitlist" hidden>Get notified</a>
+</div>
+
+<script>
+// The App Store buttons. Three states, one switch each:
+//   Coming soon (the default, and what shows without JavaScript): a plain
+//   label and two follow links; no button that goes nowhere. When
+//   WAITLIST_FORM is set (below), the label also carries the waitlist form.
+//   Pre-order: set APP_ID, PROVIDER_TOKEN and PREORDER = true only while an
+//   App Store pre-order is live. The buttons say "Pre-order on the".
+//   Live: set LIVE_FROM to the release moment in Japan time, for example
+//   "2026-12-15T09:00:00+09:00". From that moment the buttons say
+//   "Download on the" by themselves, so the page can be published once,
+//   after approval, before release day. The waitlist form goes away then.
+// Every button opens the App Store with the campaign this page was opened
+// with (?ct=x from a post on X, ?ct=share_image_desk from the QR code on a
+// shared picture, and so on; "site" when there is none), so App Store
+// Connect counts installs by source. The page itself stores nothing and
+// loads nothing from anywhere else. docs/marketing/funnel.md.
+(function () {
+  var APP_ID = "";
+  var PROVIDER_TOKEN = "";
+  var PREORDER = false;
+  var LIVE_FROM = "";
+
+  // ===== WAITLIST: OWNER'S GOOGLE FORM (fill these, then publish) =====
+  // WAITLIST_FORM: the form's response address, which is its viewform link
+  // with "viewform" replaced by "formResponse":
+  //   "https://docs.google.com/forms/d/e/<long id>/formResponse"
+  // WAITLIST_FIELDS: the entry number of each question ("entry.123456789"),
+  // read from the form's "Get pre-filled link". Steps: docs/marketing/funnel.md 6.
+  // Empty = no form on the page, exactly as before.
+  var WAITLIST_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfCtIENSwMUjDw-CUq1sjF9jhdEfqID3TcAhMF8kg3am6GMYQ/formResponse";
+  // A script on the form (appstore/email/waitlist-script.gs.js, in the gosyuinmap.app Google account)
+  // emails each sign-up one confirmation as "GosyuinMap".
+  var WAITLIST_FIELDS = { email: "entry.1889380041", source: "entry.1464336484", request: "entry.561981313" };
+  // ====================================================================
+
+  var match = /[?&]ct=([a-z0-9_]{1,40})(?:&|$)/.exec(location.search);
+  var ct = match ? match[1] : "site";
+  var live = APP_ID !== "" && LIVE_FROM !== "" && Date.now() >= Date.parse(LIVE_FROM);
+
+  if (APP_ID !== "" && (live || PREORDER)) {
+    var url = "https://apps.apple.com/app/apple-store/id" + APP_ID +
+      (PROVIDER_TOKEN ? "?pt=" + encodeURIComponent(PROVIDER_TOKEN) + "&ct=" + ct + "&mt=8" : "");
+    document.querySelectorAll("[data-store]").forEach(function (a) {
+      a.href = url;
+      a.hidden = false;
+      var line = a.querySelector("small");
+      if (line) line.textContent = live ? "Download on the" : "Pre-order on the";
+    });
+    var barLine = document.querySelector("[data-bar-line]");
+    if (barLine) barLine.textContent = live ? "Free on iPhone" : "Pre-order on iPhone";
+    document.querySelectorAll("[data-soon]").forEach(function (el) { el.hidden = true; });
+    return;
+  }
+
+  // The waitlist: sends the email, where the visitor came from (ct) and
+  // "join" or "remove" to the owner's Google Form, only when the button is
+  // pressed. The answer from Google lands in a hidden frame, so the visitor
+  // stays on this page. privacy.html#waitlist.
+  if (!WAITLIST_FORM || !WAITLIST_FIELDS.email) return;
+  var form = document.querySelector("[data-waitlist]");
+  if (!form) return;
+  var removing = location.hash === "#remove";
+  form.action = WAITLIST_FORM;
+  form.querySelectorAll("[data-wl]").forEach(function (input) {
+    var name = WAITLIST_FIELDS[input.getAttribute("data-wl")];
+    if (name) input.name = name; else input.disabled = true;
+  });
+  form.querySelector('[data-wl="source"]').value = ct;
+  form.querySelector('[data-wl="request"]').value = removing ? "remove" : "join";
+  var button = form.querySelector("[data-wl-button]");
+  var done = form.querySelector("[data-wl-done]");
+  if (removing) {
+    // Leaving the list: the page is about removing an address, so nothing
+    // here asks to sign up (no Coming soon label, no bottom bar, no links).
+    button.textContent = "Remove my email";
+    form.classList.add("is-remove");
+    form.querySelector("[data-wl-promise]").textContent =
+      "Type the address you signed up with. We delete it from the waitlist within 7 days.";
+    var title = document.querySelector("[data-soon-title]");
+    if (title) { title.textContent = "Leave the waitlist"; title.classList.add("is-remove"); }
+    document.querySelectorAll("[data-soon-sub]").forEach(function (el) { el.hidden = true; });
+    document.body.classList.add("removing");
+  }
+  form.hidden = false;
+  if (!removing) document.querySelectorAll("[data-wl-link]").forEach(function (a) { a.hidden = false; });
+  document.querySelectorAll("[data-wl-chip]").forEach(function (el) { el.hidden = true; });
+  if (removing) form.scrollIntoView({ block: "center" });
+
+  var sent = false;
+  form.addEventListener("submit", function (event) {
+    if (!navigator.onLine) {
+      event.preventDefault();
+      done.textContent = "You seem to be offline. Try again when you're connected.";
+      done.hidden = false;
+      return;
+    }
+    sent = true;
+    button.disabled = true;
+    button.textContent = "Sending...";
+  });
+  document.querySelector('iframe[name="waitlist-sink"]').addEventListener("load", function () {
+    if (!sent) return;
+    form.querySelector(".waitlist-row").hidden = true;
+    form.querySelector("[data-wl-promise]").hidden = true;
+    done.textContent = removing
+      ? "Got it. We'll delete that address within 7 days."
+      : "You're on the list! A confirmation is on its way (check Promotions or Spam if it's not there in a few minutes). One email when it's out, then we delete your address.";
+    done.hidden = false;
+  });
+})();
+</script>
+<script>
+// The bottom bar on phones shows only once the hero's own label and form
+// have scrolled out of view, so the two never sit on screen together.
+(function () {
+  var cta = document.querySelector(".hero .cta");
+  if (!cta || !("IntersectionObserver" in window)) return;
+  new IntersectionObserver(function (entries) {
+    document.body.classList.toggle("cta-in-view", entries[0].isIntersecting);
+  }).observe(cta);
+})();
+</script>
+</body>
+</html>
