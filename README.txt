@@ -7,8 +7,14 @@ GosyuinMap の公開用ページ一式（静的サイト）
   index.html      紹介ページ（App Store Connect の「マーケティング URL」）
   privacy.html    プライバシーポリシー、英語と日本語（「プライバシーポリシー URL」、必須）
   support.html    サポートと FAQ（「サポート URL」、必須）
-  404.html        見つからない頁（GitHub Pages がどの深さでも自動で使う。リンクは /gosyuin/ からの絶対パス）
+  404.html        見つからない頁（GitHub Pages がどの深さでも自動で使う。リンクは https://gosyuinmap.github.io/ からの完全なアドレス）
   styles.css      共通のスタイル（明るい表示と暗い表示は端末の設定に従う）
+  guides/         Google 検索の入口になる英語のガイド記事（2026-12-02）。index.html が一覧、how-to-pray-at-a-shrine.html、
+                  hatsumode.html、shrine-or-temple.html。事実は寺社の公式、國學院大學、観光庁と JNTO などで確かめ、出典は各記事の末尾。
+                  App Store へのリンクは ct=site_guide_<slug>。各頁に canonical、OG、構造化データ（Article）。直すときは頁の HTML を直接直す
+  press.html      媒体向けのプレスキット（紹介文 50 語と 150 語、事実、アイコン、画面写真）。素材は images/press/
+                  （1024 px のアイコン、appstore/screenshots/v1/raw と同じ画面の 1320 x 2868 の JPEG と縮小 JPEG）
+  sitemap.xml, robots.txt  検索エンジン向け。頁を足したら sitemap.xml にも足す
   images/         アプリのアイコン（app-icon.png、180 px の apple-touch-icon.png）、寺社の種類の絵 8 枚、共有用の画像（og.png）、スクリーンショット 6 枚（WebP）
 
 ■ 上げる前に埋めるもの（3 つ）
@@ -51,7 +57,7 @@ GosyuinMap の公開用ページ一式（静的サイト）
    images/og.png（1200 x 630）の元は appstore/og-source.html。直したら Playwright の Chromium で 1200 x 630、倍率 1 で撮り直す。
    公開の日に「Coming soon to iPhone.」を「Free on iPhone.」に替えて撮り直す（og:image:alt はそのままでよい）。
    og と twitter のタグは index、support、privacy の 3 頁にある。アドレスは https://gosyuinmap.github.io/ で書いてあるので、
-   独自ドメインに移ったら 3 頁の og:url、og:image、twitter:image、canonical と 404.html の /gosyuin/ を直す。
+   独自ドメインに移ったら 3 頁の og:url、og:image、twitter:image、canonical、guides/ と press.html の同じ値、404.html の https://gosyuinmap.github.io/ を直す。
 
 ■ 知っておくこと
 
@@ -59,5 +65,5 @@ GosyuinMap の公開用ページ一式（静的サイト）
   末尾の「掲載手順」の囲みを外したことだけ。ポリシーを改めるときは、元のファイルとこのページの両方を直す。
 - 「App Store からダウンロード」のボタンは Apple の黒いバッジに似せて CSS と SVG で描いたもの（公式の画像はダウンロードが
   必要なので入れていない）。公開後は https://tools.applemediaservices.com/ から公式バッジを取得して差し替えるのが望ましい。
-- ページの文面は appstore/APP_STORE_METADATA.md の掲載文と同じ事実（269 か所、約 100 m、iOS 26 以降、英語、登録と広告なし）に
+- ページの文面は appstore/APP_STORE_METADATA.md の掲載文と同じ事実（269 か所、約 150 m、iOS 26 以降、英語、登録と広告なし）に
   揃えてある。どれかが変わったら両方を直す。
