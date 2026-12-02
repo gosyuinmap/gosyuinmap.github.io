@@ -30,6 +30,7 @@
 <link rel="icon" href="images/app-icon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<script type="module" src="/js/analytics.js"></script>
 </head>
 <body class="has-get-bar">
 
@@ -54,7 +55,7 @@
       <h1>Japan's shrines and temples, with a stamp waiting at each one.</h1>
       <p class="lead">GosyuinMap tells you what to do at the gate, walks you there, and gives you a woodblock-style stamp you can only press on the spot.</p>
       <div class="cta">
-        <a class="store-badge" data-store href="#top" hidden>
+        <a class="store-badge" data-store data-td-button="hero" href="#top" hidden>
           <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
           <span><small>Download on the</small><b>App Store</b></span>
         </a>
@@ -199,7 +200,7 @@
     <img class="icon" src="images/app-icon.png" alt="" width="88" height="88">
     <h2>Start with the shrine down the road.</h2>
     <p class="lead">Find it on the map, read up on the customs, and walk there.</p>
-    <a class="store-badge" data-store href="#top" hidden>
+    <a class="store-badge" data-store data-td-button="closing" href="#top" hidden>
       <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
       <span><small>Download on the</small><b>App Store</b></span>
     </a>
@@ -227,7 +228,7 @@
 <div class="get-bar">
   <img src="images/app-icon.png" alt="" width="44" height="44">
   <p class="name">GosyuinMap<small data-bar-line>Coming soon to iPhone</small></p>
-  <a class="store-badge" data-store href="#top" hidden>
+  <a class="store-badge" data-store data-td-button="bottom_bar" href="#top" hidden>
     <svg width="18" height="22" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
     <span><small>Download on the</small><b>App Store</b></span>
   </a>
@@ -249,8 +250,9 @@
 // Every button opens the App Store with the campaign this page was opened
 // with (?ct=x from a post on X, ?ct=share_image_desk from the QR code on a
 // shared picture, and so on; "site" when there is none), so App Store
-// Connect counts installs by source. The page itself stores nothing and
-// loads nothing from anywhere else. docs/marketing/funnel.md.
+// Connect counts installs by source. Visits and App Store presses are
+// counted by js/analytics.js (TelemetryDeck, no cookies), which also keeps
+// the ct the visitor arrived with on these links. docs/marketing/funnel.md.
 (function () {
   var APP_ID = "6840333999";
   var PROVIDER_TOKEN = "128861493";
