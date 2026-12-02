@@ -92,11 +92,13 @@
   stamp book remain usable.</p>
 
   <h2>3. Your Stamp Collection &amp; App Data</h2>
-  <p>Your collected stamps, visit history, and offering record are stored
+  <p>Your collected stamps, visit history, the places on your Want to Go list,
+  and offering record are stored
   <strong>locally on your device</strong> using Apple's on-device storage. This
   data is not uploaded to us. If you delete the app, this data is removed.</p>
   <p>Usage counts (section 6) say that a stamp was collected and whether it was
-  your first, fifth and so on, but not which one.</p>
+  your first, fifth and so on, but not which one. They say roughly how many
+  places are on your Want to Go list, never which places.</p>
 
   <h2>4. Purchases (Optional Offerings)</h2>
   <p>GosyuinMap is free. Optional offerings let you support the people who
@@ -145,8 +147,9 @@
   carries besides its name:</p>
   <ul>
     <li><strong>Opening the app</strong> (at most once a day): roughly how many
-    stamps you have (0, 1, 2&ndash;4, 5&ndash;9, 10&ndash;24 or 25+), whether
-    location is allowed, and your device language (two letters).</li>
+    stamps you have (0, 1, 2&ndash;4, 5&ndash;9, 10&ndash;24 or 25+), roughly
+    how many places are on your Want to Go list (0, 1, 2&ndash;4, 5&ndash;9 or
+    10+), whether location is allowed, and your device language (two letters).</li>
     <li><strong>The introduction:</strong> that it started; each step shown; the
     practice press (held or not, button or turning the phone over); "in Japan
     now" or "planning a trip", with the city picked from the app's own list; how
@@ -156,20 +159,26 @@
     whether it was during the introduction.</li>
     <li><strong>Opening a shrine page:</strong> the prefecture of that shrine (its
     region where the app lists fewer than five shrines in the prefecture), how it
-    was opened (map, search, catalog or introduction), and whether it is already
-    in your book.</li>
-    <li><strong>Walks:</strong> starting one (from a place page or the catalog),
+    was opened (map, search, catalog, introduction or your Want to Go list), and
+    whether it is already in your book.</li>
+    <li><strong>Walks:</strong> starting one (from a place page, the catalog or
+    your Want to Go list),
     arriving (whether the place was already in your book), and tapping the walk's
     Lock Screen card (walking or arrived).</li>
     <li><strong>Stamps:</strong> the invitation appearing (what brought it up, and
     roughly how many stamps you have); a stamp collected (how many you have now,
-    counted up to 50, and whether you pressed or turned the phone over); a new
+    counted up to 50, whether you pressed or turned the phone over, and whether
+    the place was on your Want to Go list); a new
     companion joining (which one).</li>
     <li><strong>Sharing:</strong> a stamp picture shared or not (where you started,
     the picture's format, whether it was sent, the kind of app: Instagram,
     Snapchat, LINE, X, Threads, Messages, Save Image or other, and which of two
     looks the picture had); the link copied (where).</li>
     <li><strong>Guides:</strong> which guide article was opened.</li>
+    <li><strong>Want to Go</strong> (from version 1.0.2): a place added or removed (from a place page,
+    the places not yet in your book, search or the list) and the list opened
+    (from search or the card shown far from Japan), each with roughly how many
+    places are on the list. Never which place.</li>
     <li><strong>Nearby notifications:</strong> your answer when turning them on
     and where; turning them off (in the app or in iOS Settings); one sent
     (roughly how many stamps you have); one opened (roughly how many minutes
@@ -252,10 +261,10 @@
   位置情報の許可はiOSの設定からいつでも取り消せます。その場合も地図とスタンプ帳は利用できます。</p>
 
   <h2 lang="ja">3. スタンプコレクションとアプリ内データ</h2>
-  <p lang="ja">集めたスタンプ・参拝履歴・オファリングの記録は、Appleの端末内ストレージを用いて
+  <p lang="ja">集めたスタンプ・参拝履歴・行きたいリスト（Want to Go）の場所・オファリングの記録は、Appleの端末内ストレージを用いて
   <strong>お使いの端末内に保存</strong>されます。当方へアップロードされることはありません。
   アプリを削除すると、これらのデータも削除されます。</p>
-  <p lang="ja">利用状況の集計（第6項）には、スタンプを集めたことと何個目かが含まれますが、どの神社かは含まれません。</p>
+  <p lang="ja">利用状況の集計（第6項）には、スタンプを集めたことと何個目かが含まれますが、どの神社かは含まれません。行きたいリストについても、おおよその件数だけで、どの場所かは含まれません。</p>
 
   <h2 lang="ja">4. 課金（任意のオファリング）</h2>
   <p lang="ja">本アプリは無料です。任意のオファリング（応援）により、AppleのApp内課金を通じて、
@@ -289,14 +298,15 @@
   <p lang="ja">バージョン1.0.1から、どの機能が使われ、どこで迷っているかを知るために、本アプリは次の操作を数えます。
   それぞれの後ろに、操作の名前のほかに送るものをすべて書きます：</p>
   <ul lang="ja">
-    <li><strong>アプリを開いた</strong>（1日1回まで）：おおよそのスタンプ数（0、1、2〜4、5〜9、10〜24、25以上）、位置情報を許可しているか、端末の言語（2文字）。</li>
+    <li><strong>アプリを開いた</strong>（1日1回まで）：おおよそのスタンプ数（0、1、2〜4、5〜9、10〜24、25以上）、行きたいリストのおおよその件数（0、1、2〜4、5〜9、10以上）、位置情報を許可しているか、端末の言語（2文字）。</li>
     <li><strong>初回案内：</strong>始まったこと、表示された段、練習の押印（長押ししたか、ボタンか端末を伏せたか）、「日本にいる」か「旅行の計画中」とアプリの一覧から選んだ街、その後の地図の開き方、どの段でどう抜けたかと、かかったおおよその時間。</li>
     <li><strong>位置情報の確認への回答：</strong>許可したかどうか、初回案内の中だったか。</li>
-    <li><strong>神社のページを開いた：</strong>その神社の都道府県（アプリに収めた神社がその県に5か所未満なら地方）、開き方（地図、検索、一覧、初回案内）、すでにスタンプ帳にあるか。</li>
-    <li><strong>案内：</strong>開始（場所のページからか一覧からか）、到着（すでにスタンプ帳にあったか）、ロック画面の案内カードを押した（歩行中か到着後か）。</li>
-    <li><strong>スタンプ：</strong>誘いが出た（何がきっかけか、おおよそのスタンプ数）、集めた（いま何個目か。50まで数えます。押したか端末を伏せたか）、新しいおともが加わった（どのおともか）。</li>
+    <li><strong>神社のページを開いた：</strong>その神社の都道府県（アプリに収めた神社がその県に5か所未満なら地方）、開き方（地図、検索、一覧、初回案内、行きたいリスト）、すでにスタンプ帳にあるか。</li>
+    <li><strong>案内：</strong>開始（場所のページ、一覧、行きたいリストのどこからか）、到着（すでにスタンプ帳にあったか）、ロック画面の案内カードを押した（歩行中か到着後か）。</li>
+    <li><strong>スタンプ：</strong>誘いが出た（何がきっかけか、おおよそのスタンプ数）、集めた（いま何個目か。50まで数えます。押したか端末を伏せたか、その場所が行きたいリストにあったか）、新しいおともが加わった（どのおともか）。</li>
     <li><strong>共有：</strong>スタンプの画像を共有した・しなかった（どこから始めたか、画像の形、送ったか、共有先のアプリの種類：Instagram、Snapchat、LINE、X、Threads、メッセージ、画像を保存、その他、画像の2つの見た目のどちらか）、リンクをコピーした（どこで）。</li>
     <li><strong>ガイド：</strong>開いたガイド記事。</li>
+    <li><strong>行きたいリスト</strong>（バージョン1.0.2から）：場所を足した・消した（場所のページ、まだの場所、検索、リストのどこからか）、リストを開いた（検索から、または日本から遠いときのカードから）。それぞれリストのおおよその件数つき。どの場所かは含みません。</li>
     <li><strong>近くの通知：</strong>オンにするときの回答とその場所、オフにした（アプリかiOSの設定か）、通知を送った（おおよそのスタンプ数）、通知を開いた（おおよそ何分後か）、通知から10分以内にスタンプを集めた（通知を開いたか）。</li>
     <li><strong>オファリング：</strong>オファリングの頁かSupportの頁が出た（どこで、おおよそのスタンプ数、1回目・2回目・3回目のお願いか）、Supportの頁への入口が出た・押された（どの入口か、おおよそのスタンプ数、すでに支援者か）、購入を始めた・完了した・完了しなかった（どこで、1、2〜3、4〜5、6〜10個というおおまかな区分、Otherで選んだか、取り消し・承認待ち・失敗のどれか、完了したものはアプリ内か後からか、何回目か）、オファリングせずに頁を離れた（Not now、Don't ask again、下へ払った、とおおよそのスタンプ数）、購入の復元（結果）、選んだ印の仕上げ。金額・通貨・支払い情報は送りません。</li>
     <li><strong>デザインの比較：</strong>共有画像の2つの見た目のどちらが端末に割り当てられたか。</li>
