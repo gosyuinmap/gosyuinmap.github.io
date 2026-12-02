@@ -1,0 +1,159 @@
+// Visit counts for this website, sent to TelemetryDeck (the same service and
+// App ID as the app; every signal type here starts with "web.").
+// Signals and their values: docs/specs/analytics.md, "The website".
+// Disclosed in privacy.html, section 7 "This Website".
+//
+//   web.pageview        every page: path, referrer host (never the full
+//                       address), ct / utm_source / utm_campaign if present,
+//                       browser language.
+//   web.appstore_click  an App Store link pressed: page and button.
+//
+// No cookies, no localStorage. A random id lives in sessionStorage only, so
+// it is gone when the tab is closed. Nothing about the visitor is read beyond
+// the above: no fingerprinting, no IP handling by us.
+//
+// It also carries the campaign: a visitor who arrived with ?ct=x (a bio link,
+// a post, the QR code of a shared picture) has that ct put on every App Store
+// link, so App Store Connect credits the download to it. pt and mt stay.
+//
+// The SDK is TelemetryDeck's JavaScript SDK 2.0.4 (@telemetrydeck/sdk, MIT,
+// js/telemetrydeck-LICENSE.txt), copied unchanged from the npm package
+// (dist/telemetrydeck.js, sha256 aae317a2...0f) so the site loads nothing
+// from anywhere else.
+
+import TelemetryDeck from "./telemetrydeck-2.0.4.js";
+
+const APP_ID = "01F18CC4-00BC-48FE-ACD5-BDFD01DF7A9C";
+const CT = /^[a-z0-9_]{1,40}$/;
+const TAG = /^[A-Za-z0-9_.-]{1,60}$/;
+
+function session(key, make) {
+  try {
+    let value = sessionStorage.getItem(key);
+    if (!value) {
+      value = make();
+      if (value) sessionStorage.setItem(key, value);
+    }
+    return value;
+  } catch (e) {
+    return make();
+  }
+}
+
+function randomId() {
+  if (crypto.randomUUID) return crypto.randomUUID();
+  const bytes = crypto.getRandomValues(new Uint8Array(16));
+  return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+const params = new URLSearchParams(location.search);
+const pageCt = CT.test(params.get("ct") || "") ? params.get("ct") : "";
+
+// The campaign the visitor arrived with: this page's ct, else the first one
+// seen in this tab (a visitor who came to the top page with ?ct=x and then
+// read a guide still carries x).
+const arrivalCt = pageCt
+  ? (() => { try { sessionStorage.setItem("td.ct", pageCt); } catch (e) {} return pageCt; })()
+  : session("td.ct", () => "");
+
+// Test mode: a local copy, or ?td_test=1 (kept for the rest of the tab, so
+// a tester can click through the live site).
+if (params.get("td_test") === "1") {
+  try { sessionStorage.setItem("td.test", "1"); } catch (e) {}
+}
+const host = location.hostname;
+const testMode =
+  location.protocol === "file:" ||
+  host === "localhost" || host === "127.0.0.1" || host === "[::1]" ||
+  params.get("td_test") === "1" ||
+  session("td.test", () => "") === "1";
+
+// The SDK unchanged, except how its request goes out: with keepalive, so a
+// signal sent as the visitor leaves for the App Store is not cut off, and as
+// text/plain (the endpoint reads the same JSON), which needs no CORS
+// preflight; a keepalive request with a preflight is not sent by every
+// browser.
+class WebTelemetryDeck extends TelemetryDeck {
+  _post(body) {
+    return fetch(this.target, {
+      method: "POST",
+      mode: "cors",
+      keepalive: true,
+      credentials: "omit",
+      headers: { "Content-Type": "text/plain;charset=UTF-8" },
+      body: JSON.stringify(body),
+    });
+  }
+}
+
+const visitor = session("td.visitor", randomId);
+const td = new WebTelemetryDeck({ appID: APP_ID, clientUser: visitor, sessionID: visitor, testMode });
+
+function send(type, payload) {
+  return td.signal(type, payload).catch(() => {});
+}
+
+function pagePath() {
+  return location.pathname.replace(/\/index\.html$/, "/") || "/";
+}
+
+function referrerHost() {
+  if (!document.referrer) return "";
+  try { return new URL(document.referrer).hostname; } catch (e) { return ""; }
+}
+
+function tag(name) {
+  const value = params.get(name) || "";
+  return TAG.test(value) ? value : "";
+}
+
+const pageview = { path: pagePath(), language: (navigator.language || "").slice(0, 12) };
+const ref = referrerHost();
+if (ref) pageview.referrerHost = ref;
+if (pageCt) pageview.ct = pageCt;
+if (tag("utm_source")) pageview.utmSource = tag("utm_source");
+if (tag("utm_campaign")) pageview.utmCampaign = tag("utm_campaign");
+send("web.pageview", pageview);
+
+// App Store links: put the arrival campaign on them, and count the press.
+
+function isAppStore(a) {
+  try { return new URL(a.href).hostname === "apps.apple.com"; } catch (e) { return false; }
+}
+
+function carryCampaign(a) {
+  if (!arrivalCt || !isAppStore(a)) return;
+  const url = new URL(a.href);
+  if (url.searchParams.get("ct") === arrivalCt) return;
+  url.searchParams.set("ct", arrivalCt);
+  a.href = url.toString();
+}
+
+function carryAll() {
+  document.querySelectorAll('a[href*="apps.apple.com"]').forEach(carryCampaign);
+}
+carryAll();
+// The top page fills its buttons' addresses in its own script; run again
+// once the page has settled, in case they changed after this ran.
+addEventListener("load", carryAll);
+
+function buttonName(a) {
+  const named = a.closest("[data-td-button]");
+  if (named) return named.getAttribute("data-td-button");
+  const box = a.closest("section, header, footer, aside, dl, div");
+  return box && box.className ? String(box.className).split(" ")[0] : "link";
+}
+
+// Capture phase, so the signal leaves before the browser starts to navigate.
+// The hashed id is already worked out by the page view, so the request
+// starts within this click, and keepalive lets it finish after the page goes.
+document.addEventListener("click", (event) => {
+  const a = event.target.closest && event.target.closest("a[href]");
+  if (!a || !isAppStore(a)) return;
+  carryCampaign(a);
+  const url = new URL(a.href);
+  const payload = { path: pagePath(), button: buttonName(a) };
+  const ct = url.searchParams.get("ct");
+  if (ct && CT.test(ct)) payload.ct = ct;
+  send("web.appstore_click", payload);
+}, true);
