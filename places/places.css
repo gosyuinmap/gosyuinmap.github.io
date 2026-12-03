@@ -1,0 +1,31 @@
+/* Place pages (places/*.html), written by scripts/site/place_pages.py. Shares styles.css. */
+.place-ja { margin: 6px 0 0; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-size: 22px; color: var(--ink-soft); }
+.place-photo { margin: 28px 0 8px; }
+.place-photo img { width: 100%; border-radius: 14px; aspect-ratio: auto; background: var(--paper-sunk); }
+.place-photo figcaption { margin-top: 6px; font-size: 13px; color: var(--ink-soft); }
+.place-photo figcaption a { color: var(--ink-soft); }
+.place-events { list-style: none; padding-left: 0; }
+.place-events li { background: var(--paper-raised); border: 1px solid var(--line); border-left: 4px solid var(--shu); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+.place-events .when { color: var(--ink-soft); margin-left: 6px; }
+.place-events .src { font-size: 14px; color: var(--ink-soft); }
+.place-stamp { display: grid; grid-template-columns: 180px 1fr; gap: 22px; align-items: center; margin: 14px 0; }
+.place-stamp img { width: 180px; height: 180px; }
+@media (max-width: 480px) { .place-stamp { grid-template-columns: 1fr; } .place-stamp img { margin: 0 auto; } }
+.place-near, .place-grid { list-style: none; padding-left: 0; display: grid; gap: 10px; }
+.place-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); margin: 14px 0 0; }
+.place-near a, .place-grid a {
+  display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: center; text-decoration: none; color: var(--ink);
+  background: var(--paper-raised); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px;
+}
+.place-near a:hover, .place-grid a:hover { border-color: var(--shu); }
+.place-near img, .place-grid img { width: 56px; height: 56px; }
+.place-near b, .place-grid b { display: block; line-height: 1.3; }
+.place-near small, .place-grid small { display: block; color: var(--ink-soft); font-size: 14px; }
+.doc .place-near li, .doc .place-grid li { margin: 0; }
+.pref-toc { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.doc .pref-toc li { margin: 0; }
+.pref-toc a { display: inline-block; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink); font-size: 15px; background: var(--paper-raised); }
+.pref-toc a span { color: var(--ink-soft); margin-left: 4px; }
+.pref h2 span { color: var(--ink-soft); font-weight: 400; margin-left: 6px; }
+.pref { scroll-margin-top: 16px; }
+.back { margin-top: 28px; }
