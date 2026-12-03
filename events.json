@@ -165,7 +165,7 @@
       "en": "Very crowded at New Year; paths may be closed and strollers can't use the steps.",
       "ja": "正月は大変混み合い、通行規制が行われることがあります。混雑時はベビーカーで大石段を上れません。"
     },
-    "popular": false,
+    "popular": true,
     "source": "https://www.hachimangu.or.jp/activity/news/1252",
     "checked": "2026-12-02"
   },
@@ -236,6 +236,27 @@
     "popular": false,
     "source": "https://samukawajinjya.jp/info/225.html",
     "checked": "2026-12-02"
+  },
+  {
+    "id": "fushimi-inari-hatsumode-2027",
+    "slots": [
+      27
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Saitan-sai, the year's first rite, at 6am on Jan 1 in the main hall.",
+      "ja": "元日6時、本殿で歳旦祭が行われます。"
+    },
+    "popular": true,
+    "source": "https://inari.jp/rite/?month=1%E6%9C%88",
+    "checked": "2026-12-03"
   },
   {
     "id": "sumiyoshi-taisha-hatsumode-2027",
@@ -380,7 +401,7 @@
       "en": "Gates open day and night from 6:30am Dec 31 until 9pm Jan 4.",
       "ja": "12月31日6時30分から1月4日21時まで、昼夜を通して開門しています。"
     },
-    "popular": false,
+    "popular": true,
     "source": "https://www.dazaifutenmangu.or.jp/archives/2005",
     "checked": "2026-12-02",
     "times": [
@@ -546,6 +567,27 @@
         "at": "2027-01-01T06:00:00+09:00"
       }
     ]
+  },
+  {
+    "id": "atsuta-jingu-hatsumode-2027",
+    "slots": [
+      191
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Saitan-sai at 5am on Jan 1; Hatsu-Ebisu from midnight on Jan 5.",
+      "ja": "元日5時に歳旦祭。5日0時からは初えびすが行われます。"
+    },
+    "popular": true,
+    "source": "https://aichinow.pref.aichi.jp/news/detail/116/",
+    "checked": "2026-12-03"
   },
   {
     "id": "toyokawa-inari-hatsumode-2027",
