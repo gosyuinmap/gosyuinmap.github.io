@@ -2,7 +2,7 @@ GosyuinMap の公開用ページ一式（静的サイト）
 作成：マーケティング担当、2026-11-24
 
 このフォルダの中身をそのまま、無料の静的ホスティング（GitHub Pages、Cloudflare Pages、Netlify など）に上げれば動く。
-外部のスクリプトやフォントは使っていない。ビルドは不要。この README.txt は上げなくてよい。
+外部のスクリプトやフォントは読み込まない（計測の SDK も js/ に置いた写し）。ビルドは不要。この README.txt は上げなくてよい。
 
   index.html      紹介ページ（App Store Connect の「マーケティング URL」）
   privacy.html    プライバシーポリシー、英語と日本語（「プライバシーポリシー URL」、必須）
@@ -14,6 +14,12 @@ GosyuinMap の公開用ページ一式（静的サイト）
                   App Store へのリンクは ct=site_guide_<slug>。各頁に canonical、OG、構造化データ（Article）。直すときは頁の HTML を直接直す
   press.html      媒体向けのプレスキット（紹介文 50 語と 150 語、事実、アイコン、画面写真）。素材は images/press/
                   （1024 px のアイコン、appstore/screenshots/v1/raw と同じ画面の 1320 x 2868 の JPEG と縮小 JPEG）
+  js/             訪問の計測（2026-12-03）。analytics.js が全頁の <head> から type="module" で読まれ、TelemetryDeck（アプリと同じ
+                  App ID）に web.pageview と web.appstore_click を送る。SDK は @telemetrydeck/sdk 2.0.4 の dist/telemetrydeck.js を
+                  そのまま写した telemetrydeck-2.0.4.js（MIT、telemetrydeck-LICENSE.txt）。クッキーと localStorage は使わず、
+                  sessionStorage の乱数だけ。localhost と ?td_test=1 はテストモード。来たときの ct を App Store のリンクに付け替える。
+                  頁を足したら <head> に <script type="module" src="/js/analytics.js"></script> を入れ、App Store のボタンには
+                  data-td-button="<名前>" を付ける。送る値は docs/specs/analytics.md の「Web サイト」の節、説明は privacy.html 7 項
   sitemap.xml, robots.txt  検索エンジン向け。頁を足したら sitemap.xml にも足す
   images/         アプリのアイコン（app-icon.png、180 px の apple-touch-icon.png）、寺社の種類の絵 8 枚、共有用の画像（og.png）、スクリーンショット 6 枚（WebP）
 
@@ -50,7 +56,7 @@ GosyuinMap の公開用ページ一式（静的サイト）
    WAITLIST_FIELDS（3 つの質問の entry.<数字>）を入れると、「Coming soon」の札の中にメール欄が出る。
    空のままなら欄は出ない。フォームの作り方とオーナーの手順は docs/marketing/funnel.md 6 章。
    公開（LIVE_FROM の時刻）や予約注文（PREORDER）の状態では欄は自動で消える。
-   privacy.html の 7 項はウェイトリストの説明。公開の 1 通を送ってリストを消したら、7 項も消す。
+   （ウェイトリストの説明は privacy.html から外れている。今の 7 項は Web サイトの計測。）
 
 ■ リンクを貼ったときの画像（og.png）とタグ
 

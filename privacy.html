@@ -96,7 +96,22 @@
   <p>Your collected stamps, visit history, the places on your Want to Go list,
   and offering record are stored
   <strong>locally on your device</strong> using Apple's on-device storage. This
-  data is not uploaded to us. If you delete the app, this data is removed.</p>
+  data is not uploaded to us.</p>
+  <p><strong>iCloud backup</strong> (from version 1.0.3). If you are signed in to
+  iCloud, the app also keeps a copy of your stamp list and your Want to Go list
+  in your own iCloud account, using Apple's iCloud key-value storage, so they
+  can come back if you reinstall the app or change iPhones. For each stamp the
+  copy holds which place it is, when you pressed it, and how the seal sat on the
+  page (its small offset and tilt); for the Want to Go list, which places are on
+  it, when each was added and when the list last changed. It does not hold your
+  location, your offering record or your device name. Apple stores this copy
+  under your Apple Account. We cannot see or access it, and it never passes
+  through us. The backup is on unless you turn it off: Collect tab, gear icon,
+  Backup, "Back Up Stamps to iCloud". When you turn it off you can also delete
+  the iCloud copy.</p>
+  <p>If you delete the app, the data on your device is removed. The iCloud copy,
+  if you use it, stays in your iCloud until you turn the backup off and choose
+  to delete it.</p>
   <p>Usage counts (section 6) say that a stamp was collected and whether it was
   your first, fifth and so on, but not which one. They say roughly how many
   places are on your Want to Go list, never which places.</p>
@@ -116,7 +131,7 @@
   offerings), never the amount, currency or any payment detail.</p>
 
   <h2>5. Maps, Directions &amp; Photos</h2>
-  <p>The app has no servers of its own, but five features talk to services run
+  <p>The app has no servers of its own, but these features talk to services run
   by others:</p>
   <ul>
     <li><strong>Map and routes (Apple).</strong> The map, place search and walking
@@ -137,7 +152,19 @@
     location. As with any internet request, Wikimedia sees your IP address.
     Tapping a photo's credit opens its page on Wikimedia Commons in your
     browser. The Wikimedia Foundation's privacy policy applies.</li>
+    <li><strong>Seasonal events (GitHub Pages)</strong> (from version 1.0.3). The
+    app ships with a list of seasonal events, such as New Year visits and temple
+    bells, and once each time it starts it asks our website
+    (gosyuinmap.github.io, hosted on GitHub Pages) for the latest copy of that
+    list, so a date can be corrected without an app update. It is a plain
+    request for one file: it carries no cookies, no identifier, no location and
+    nothing about your stamps; like any app's request, its standard header names
+    the app and iOS versions. As with any internet request, GitHub sees
+    your IP address, and GitHub's privacy statement applies; we receive no
+    record of it. If the file cannot be fetched, the app uses the list it
+    shipped with, or the last copy it fetched.</li>
     <li><strong>Offerings (Apple).</strong> See section 4.</li>
+    <li><strong>iCloud backup (Apple).</strong> See section 3.</li>
     <li><strong>Usage counts (TelemetryDeck).</strong> See section 6.</li>
   </ul>
   <p>Apart from the usage counts, we do not receive any of this information.</p>
@@ -162,8 +189,8 @@
     region where the app lists fewer than five shrines in the prefecture), how it
     was opened (map, search, catalog, introduction or your Want to Go list), and
     whether it is already in your book.</li>
-    <li><strong>Walks:</strong> starting one (from a place page, the catalog or
-    your Want to Go list),
+    <li><strong>Walks:</strong> starting one (from a place page, the catalog,
+    your Want to Go list or a seasonal story),
     arriving (whether the place was already in your book), and tapping the walk's
     Lock Screen card (walking or arrived).</li>
     <li><strong>Stamps:</strong> the invitation appearing (what brought it up, and
@@ -180,6 +207,15 @@
     the places not yet in your book, search or the list) and the list opened
     (from search or the card shown far from Japan), each with roughly how many
     places are on the list. Never which place.</li>
+    <li><strong>Seasonal stories</strong> (from version 1.0.3): the one-line
+    seasonal notice on the map shown, tapped or closed; a seasonal story opened
+    (from the map's notice, the Learn tab or search); walking to a place from
+    it. Each carries only which story it is (for example New Year visits),
+    never which place.</li>
+    <li><strong>Rating request</strong> (from version 1.0.3): that the app asked
+    iOS to show the App Store rating request, with roughly how many stamps you
+    have and whether it was the first, second or third request. iOS decides
+    whether it actually appears; we do not learn whether you rated.</li>
     <li><strong>Nearby notifications:</strong> your answer when turning them on
     and where; turning them off (in the app or in iOS Settings); one sent
     (roughly how many stamps you have); one opened (roughly how many minutes
@@ -255,104 +291,122 @@
   <p class="meta" lang="ja">御朱印マップ（GosyuinMap）</p>
   <p class="meta" lang="ja">最終更新日：2026年12月3日</p>
 
-  <p lang="ja">御朱印マップ（以下「本アプリ」）は、プライバシーを最優先に設計されています。
-  本ポリシーは、本アプリが利用するデータとその取り扱いを説明します。要点は次の通りです：
-  <strong>本アプリは個人データを収集・販売せず、ユーザーアカウントを持ちません。</strong>第6項の匿名の利用状況の集計だけを送り、これはオフにできます。</p>
+  <p lang="ja">御朱印マップ（以下「本アプリ」）は、プライバシーをいちばんに考えて作っています。
+  本ポリシーでは、本アプリが使うデータとその扱いを説明します。要点は次のとおりです。
+  <strong>本アプリは個人データを集めることも売ることもなく、ユーザーアカウントもありません。</strong>送るのは第6項の匿名の利用状況の集計だけで、これもオフにできます。</p>
 
-  <h2 lang="ja">1. 収集しない情報</h2>
-  <p lang="ja">本アプリの利用にあたり、アカウント・ログイン・氏名・メールアドレス等の個人識別情報は
-  一切必要ありません。広告トラッカーを使用せず、アプリやWebサイトをまたいだトラッキングもしません。匿名の利用状況は数えます（第6項）。</p>
+  <h2 lang="ja">1. 集めない情報</h2>
+  <p lang="ja">本アプリを使うのに、アカウント、ログイン、氏名、メールアドレスなど、個人を特定する情報は
+  一切いりません。広告のトラッカーは使わず、アプリや Web サイトをまたいだトラッキングもしません。ただし、匿名の利用状況は数えています（第6項）。</p>
 
   <h2 lang="ja">2. 位置情報</h2>
-  <p lang="ja">本アプリは「使用中のみ」の位置情報の許可をお願いし、次の目的のためだけに利用します：</p>
+  <p lang="ja">本アプリは「使用中のみ」の位置情報の許可をお願いし、次の目的にだけ使います。</p>
   <ul lang="ja">
-    <li>地図上に現在地周辺の神社仏閣を表示するため。</li>
-    <li>選んだ神社までの徒歩ルートを案内するため。案内中は、ロック画面の進捗表示を更新するために
-    画面オフの間も位置情報を取得します。案内を終了すると停止します。</li>
-    <li>神社やお寺に着いたときにデジタルスタンプを集められるようにするため。</li>
-    <li>「近くの神社を知らせる」をオンにした場合だけ（オンにするまでは使いません）：アプリを閉じていても、
-    まだスタンプ帳にない神社仏閣の近くに来たときに通知するため。このために「常に」の位置情報の許可をお願いし、
-    近い15か所の周りをiOSが端末内で見守ります（領域の監視）。通知は端末内で作られ、プッシュ通知は使わず、
-    当方へは何も送られません。アプリの設定またはiOSの設定からいつでもオフにできます。</li>
+    <li>地図に、現在地の近くの神社やお寺を表示するため。</li>
+    <li>選んだ神社まで歩く道のりを案内するため。案内の間は、ロック画面の進み具合の表示を新しく保つために、
+    画面が消えていても位置情報を読み続けます。案内が終わると止まります。</li>
+    <li>神社やお寺に着いたときに、デジタルのスタンプを集められるようにするため。</li>
+    <li>「神社の近くに来たら知らせる」をオンにした場合だけ（オンにするまでは使いません）：アプリを閉じていても、
+    まだスタンプ帳にない神社やお寺の近くに来たときにお知らせするため。このために「常に」の位置情報の許可をお願いし、
+    そうした場所のうち近くの15か所の周りを、iOS が iPhone の中で見守ります（領域の監視）。お知らせは iPhone の中で作られ、プッシュ通知は使わず、
+    当方には何も送られません。アプリの設定か iOS の設定で、いつでもオフにできます。</li>
   </ul>
-  <p lang="ja">当方が位置情報を受け取ることはなく、サーバーにも保存しません。利用状況の集計に座標、スタンプを集めた神社、いまいる場所が含まれることはありません。集めたスタンプの一覧を除き、
-  移動履歴は記録しません。ルートを検索する際は、出発地点と目的地がAppleのマップサービスに送信されます（第5項）。
-  位置情報の許可はiOSの設定からいつでも取り消せます。その場合も地図とスタンプ帳は利用できます。</p>
+  <p lang="ja">当方が位置情報を受け取ることはなく、サーバーに保存することもありません。利用状況の集計に、座標、スタンプを集めた神社、いまいる場所が入ることもありません。
+  集めたスタンプの一覧のほかに、行った場所の履歴は残しません。経路を調べるときは、計算のために出発地と目的地が Apple のマップのサービスに送られます（第5項）。
+  位置情報の許可は iOS の設定でいつでも取り消せます。取り消しても、地図とスタンプ帳はそのまま使えます。</p>
 
-  <h2 lang="ja">3. スタンプコレクションとアプリ内データ</h2>
-  <p lang="ja">集めたスタンプ・参拝履歴・行きたいリスト（Want to Go）の場所・オファリングの記録は、Appleの端末内ストレージを用いて
-  <strong>お使いの端末内に保存</strong>されます。当方へアップロードされることはありません。
-  アプリを削除すると、これらのデータも削除されます。</p>
-  <p lang="ja">利用状況の集計（第6項）には、スタンプを集めたことと何個目かが含まれますが、どの神社かは含まれません。行きたいリストについても、おおよその件数だけで、どの場所かは含まれません。</p>
+  <h2 lang="ja">3. スタンプ帳とアプリのデータ</h2>
+  <p lang="ja">集めたスタンプ、参拝の履歴、行きたいリストの場所、応援の記録は、Apple の端末内のストレージを使って
+  <strong>お使いの端末の中に保存</strong>されます。当方にアップロードされることはありません。</p>
+  <p lang="ja"><strong>iCloud へのバックアップ</strong>（バージョン1.0.3から）。iCloud にサインインしている場合は、
+  スタンプの一覧と行きたいリストのコピーを、ご自身の iCloud にも置きます（Apple の iCloud キーバリューストレージを使います）。
+  アプリを入れ直したときや iPhone を替えたときに、元に戻せるようにするためです。コピーに入るのは、スタンプについては
+  どの場所か、押した日時、印がページにどう押されたか（わずかなずれと傾き）、行きたいリストについてはどの場所が入っているか、
+  それぞれを足した日時、リストを最後に変えた日時です。位置情報、応援の記録、端末の名前は入りません。
+  このコピーは Apple がお使いの Apple アカウントのもとで保管します。当方は見ることも取り出すこともできず、当方を経由することもありません。
+  バックアップは、オフにしない限りオンのままです。オフにするには、「スタンプ帳」タブ、歯車のアイコン、「バックアップ」の
+  「iCloud にスタンプをバックアップ」の順に進みます（英語の表示では Collect、Backup、Back Up Stamps to iCloud）。
+  オフにするときに、iCloud のコピーを削除することもできます。</p>
+  <p lang="ja">アプリを削除すると、端末の中のデータは消えます。iCloud のコピーは、使っている場合、バックアップをオフにして削除を選ぶまで iCloud に残ります。</p>
+  <p lang="ja">利用状況の集計（第6項）には、スタンプを集めたことと何個目かが入りますが、どの神社かは入りません。行きたいリストもおおよその件数だけで、どの場所かは入りません。</p>
 
-  <h2 lang="ja">4. 課金（任意のオファリング）</h2>
-  <p lang="ja">本アプリは無料です。任意のオファリング（応援）により、AppleのApp内課金を通じて、
-  本アプリの作り手を応援できます（1回の購入で1から10個を選べます）。お金はアプリの作り手に入り、寺社や団体に渡るものではありません。
-  これらの支払いはすべてAppleが同社の規約・プライバシーポリシーに基づいて処理します。
-  当方がカード情報やApple Accountの情報を受け取ることはありません。アプリが端末内に保存するのは、
-  オファリングが行われたという記録といつからか（お礼の印の仕上げと支援者の印のため）、選んだ印の仕上げだけです。
-  オファリングの有無は端末内でAppleの購入履歴から読み取ります。利用状況の集計（第6項）には、オファリングをしたこととおおまかな区分（1、2〜3、4〜5、6〜10個）が含まれますが、金額・通貨・支払い情報は含まれません。</p>
+  <h2 lang="ja">4. 課金（任意の応援）</h2>
+  <p lang="ja">本アプリは無料です。Apple の App 内課金を通じて、任意で本アプリの作り手を応援できます。
+  1回の購入で、1〜10回分から選べます。お金はアプリの作り手に届き、神社やお寺、団体には届きません。
+  支払いはすべて Apple が、同社の規約とプライバシーポリシーに沿って処理します。
+  当方がカードの情報や Apple アカウントを受け取ることはありません。アプリが端末の中に保存するのは、
+  応援があったことといつからか（お礼の漆の仕上げと、応援してくださった方の印のため）、選んだ印の仕上げだけです。
+  応援があったかどうかは、端末の中で Apple の購入履歴から読み取ります。利用状況の集計（第6項）には、応援があったことと、おおまかな区分（1、2〜3、4〜5、6〜10回分）が入りますが、金額、通貨、支払いの情報は入りません。</p>
 
-  <h2 lang="ja">5. 地図・経路案内・写真</h2>
-  <p lang="ja">本アプリは独自のサーバーを持ちませんが、次の機能は他社のサービスと通信します：</p>
+  <h2 lang="ja">5. 地図、経路、写真</h2>
+  <p lang="ja">本アプリは自前のサーバーを持ちませんが、次の機能はほかの会社のサービスと通信します。</p>
   <ul lang="ja">
-    <li><strong>地図と経路（Apple）。</strong>地図、場所の検索、徒歩ルートはAppleのマップサービスを利用します。
-    経路の出発地点と目的地を含むこれらのリクエストは、Appleのプライバシーポリシーに基づいて処理されます。
-    経路をApple Mapsアプリに引き継ぐこともできます。</li>
-    <li><strong>周辺の街並み（Apple Look Around）。</strong>神社の近くにAppleのLook Around（ストリートレベル画像）がある場合、神社のページで参道や入口までの様子を見られます。
-    画像を探すためにAppleへ送られるのは神社自体の座標（とその数メートル先の地点）だけで、あなたの位置情報は送られません。
-    画像はAppleから読み込まれ、地図と同様にAppleのプライバシーポリシーに基づいて処理されます。当方には何も送信されません。</li>
-    <li><strong>神社の写真（Wikimedia Commons）。</strong>各神社の写真はあらかじめ選んでアプリに収めてあり、アプリが写真を検索することはありません。
-    神社のページを開くと、その写真をWikimedia Commonsからダウンロードします。
-    リクエストに含まれるのは写真のファイル名だけで、あなたの位置情報は含まれません。
-    通常のインターネット通信と同様に、WikimediaにはIPアドレスが伝わります。
-    写真のクレジットをタップすると、Wikimedia Commonsのその写真のページがブラウザで開きます。
+    <li><strong>地図と経路（Apple）。</strong>地図、場所の検索、徒歩の経路は、Apple のマップのサービスを使います。
+    地図の画像、検索、経路（経路の出発地と目的地を含みます）のリクエストは、Apple のプライバシーポリシーに沿って Apple が扱います。
+    経路を「マップ」アプリに渡すこともできます。</li>
+    <li><strong>周辺の街並み（Apple の Look Around）。</strong>神社の近くに Apple の Look Around（通りの高さから見た画像）がある場合、神社のページで参道の様子を見られます。
+    画像を探すために Apple に送るのは、神社そのものの座標（とその数メートル先の地点）だけで、あなたの位置情報は送りません。
+    画像は Apple から読み込まれ、地図と同じく Apple のプライバシーポリシーに沿って扱われます。当方には何も送られません。</li>
+    <li><strong>神社の写真（Wikimedia Commons）。</strong>各神社の写真はあらかじめ選んで、その一覧をアプリに入れてあります。アプリが写真を検索することはありません。
+    神社のページを開くと、その写真を Wikimedia Commons からダウンロードします。
+    リクエストに入るのは写真のファイル名だけで、あなたの位置情報は入りません。
+    ほかのインターネット通信と同じく、Wikimedia には IP アドレスが伝わります。
+    写真のクレジットをタップすると、Wikimedia Commons のその写真のページがブラウザで開きます。
     ウィキメディア財団のプライバシーポリシーが適用されます。</li>
-    <li><strong>オファリング（Apple）。</strong>第4項をご覧ください。</li>
+    <li><strong>季節の行事（GitHub Pages）</strong>（バージョン1.0.3から）。本アプリには初詣や除夜の鐘など季節の行事の一覧が入っていて、
+    起動のたびに1回、当方の Web サイト（gosyuinmap.github.io、GitHub Pages で公開）にその一覧の最新版を取りに行きます。
+    アプリを更新しなくても日付を直せるようにするためです。ファイルを1つ受け取るだけの素のリクエストで、クッキー、識別子、位置情報、スタンプに関する情報は何も送りません。
+    ほかのアプリの通信と同じく、標準のヘッダーにはアプリと iOS のバージョンが入ります。
+    ほかのインターネット通信と同じく、GitHub には IP アドレスが伝わり、GitHub のプライバシーに関する声明が適用されます。当方がその記録を受け取ることはありません。
+    取得できなかったときは、アプリに入っている一覧か、前回取得した一覧を使います。</li>
+    <li><strong>応援（Apple）。</strong>第4項をご覧ください。</li>
+    <li><strong>iCloud へのバックアップ（Apple）。</strong>第3項をご覧ください。</li>
     <li><strong>利用状況の集計（TelemetryDeck）。</strong>第6項をご覧ください。</li>
   </ul>
-  <p lang="ja">利用状況の集計を除き、当方がこれらの情報を受け取ることはありません。</p>
+  <p lang="ja">利用状況の集計のほかに、当方がこれらの情報を受け取ることはありません。</p>
 
   <h2 lang="ja" id="usage-ja">6. 匿名の利用状況の集計</h2>
   <p lang="ja">バージョン1.0.1から、どの機能が使われ、どこで迷っているかを知るために、本アプリは次の操作を数えます。
-  それぞれの後ろに、操作の名前のほかに送るものをすべて書きます：</p>
+  それぞれのあとに、操作の名前のほかに送るものをすべて書いています。</p>
   <ul lang="ja">
     <li><strong>アプリを開いた</strong>（1日1回まで）：おおよそのスタンプ数（0、1、2〜4、5〜9、10〜24、25以上）、行きたいリストのおおよその件数（0、1、2〜4、5〜9、10以上）、位置情報を許可しているか、端末の言語（2文字）。</li>
-    <li><strong>初回案内：</strong>始まったこと、表示された段、練習の押印（長押ししたか、ボタンか端末を伏せたか）、「日本にいる」か「旅行の計画中」とアプリの一覧から選んだ街、その後の地図の開き方、どの段でどう抜けたかと、かかったおおよその時間。</li>
-    <li><strong>位置情報の確認への回答：</strong>許可したかどうか、初回案内の中だったか。</li>
-    <li><strong>神社のページを開いた：</strong>その神社の都道府県（アプリに収めた神社がその県に5か所未満なら地方）、開き方（地図、検索、一覧、初回案内、行きたいリスト）、すでにスタンプ帳にあるか。</li>
-    <li><strong>案内：</strong>開始（場所のページ、一覧、行きたいリストのどこからか）、到着（すでにスタンプ帳にあったか）、ロック画面の案内カードを押した（歩行中か到着後か）。</li>
-    <li><strong>スタンプ：</strong>誘いが出た（何がきっかけか、おおよそのスタンプ数）、集めた（いま何個目か。50まで数えます。押したか端末を伏せたか、その場所が行きたいリストにあったか）、新しいおともが加わった（どのおともか）。</li>
+    <li><strong>初回案内：</strong>始まったこと、表示された各段、練習の押印（長押ししたか、ボタンか端末を伏せたか）、「日本にいる」か「旅行の計画中」かと、アプリの一覧から選んだ街、そのあとの地図の開き方、どの段でどう抜けたかと、かかったおおよその時間。</li>
+    <li><strong>位置情報の確認への答え：</strong>許可したかどうか、初回案内の途中だったか。</li>
+    <li><strong>神社のページを開いた：</strong>その神社の都道府県（アプリに入っている神社がその県に5か所未満なら地方）、開き方（地図、検索、一覧、初回案内、行きたいリスト）、すでにスタンプ帳にあるか。</li>
+    <li><strong>道案内：</strong>始めた（場所のページ、一覧、行きたいリスト、季節の読み物のどこからか）、着いた（すでにスタンプ帳にあったか）、ロック画面の案内のカードを押した（歩いている途中か、着いたあとか）。</li>
+    <li><strong>スタンプ：</strong>お誘いが出た（何がきっかけか、おおよそのスタンプ数）、集めた（いま何個目か。50まで数えます。押したか端末を伏せたか、その場所が行きたいリストにあったか）、新しいおともが加わった（どのおともか）。</li>
     <li><strong>共有：</strong>スタンプの画像を共有した・しなかった（どこから始めたか、画像の形、送ったか、共有先のアプリの種類：Instagram、Snapchat、LINE、X、Threads、メッセージ、画像を保存、その他、画像の2つの見た目のどちらか）、リンクをコピーした（どこで）。</li>
-    <li><strong>ガイド：</strong>開いたガイド記事。</li>
-    <li><strong>行きたいリスト</strong>（バージョン1.0.2から）：場所を足した・消した（場所のページ、まだの場所、検索、リストのどこからか）、リストを開いた（検索から、または日本から遠いときのカードから）。それぞれリストのおおよその件数つき。どの場所かは含みません。</li>
-    <li><strong>近くの通知：</strong>オンにするときの回答とその場所、オフにした（アプリかiOSの設定か）、通知を送った（おおよそのスタンプ数）、通知を開いた（おおよそ何分後か）、通知から10分以内にスタンプを集めた（通知を開いたか）。</li>
-    <li><strong>オファリング：</strong>オファリングの頁かSupportの頁が出た（どこで、おおよそのスタンプ数、1回目・2回目・3回目のお願いか）、Supportの頁への入口が出た・押された（どの入口か、おおよそのスタンプ数、すでに支援者か）、購入を始めた・完了した・完了しなかった（どこで、1、2〜3、4〜5、6〜10個というおおまかな区分、Otherで選んだか、取り消し・承認待ち・失敗のどれか、完了したものはアプリ内か後からか、何回目か）、オファリングせずに頁を離れた（Not now、Don't ask again、下へ払った、とおおよそのスタンプ数）、購入の復元（結果）、選んだ印の仕上げ。金額・通貨・支払い情報は送りません。</li>
+    <li><strong>ガイド：</strong>開いたガイドの記事。</li>
+    <li><strong>行きたいリスト</strong>（バージョン1.0.2から）：場所を足した・外した（場所のページ、まだの場所、検索、リストのどこからか）、リストを開いた（検索から、または日本から遠いときに出るカードから）。それぞれにリストのおおよその件数が付きます。どの場所かは入りません。</li>
+    <li><strong>季節の読み物</strong>（バージョン1.0.3から）：地図に出る1行の季節のお知らせが出た・押された・閉じられた、季節の読み物を開いた（地図のお知らせ、「知る」タブ、検索のどこからか）、読み物から場所へ歩き始めた。どれも付くのはどの読み物か（たとえば初詣）だけで、どの場所かは入りません。</li>
+    <li><strong>評価のお願い</strong>（バージョン1.0.3から）：App Store の評価のお願いを出すよう iOS に頼んだこと。おおよそのスタンプ数と、1回目・2回目・3回目のどれかが付きます。実際に出すかどうかは iOS が決めるため、評価していただいたかどうかは当方にはわかりません。</li>
+    <li><strong>近くのお知らせ：</strong>オンにするときの答えとその場所、オフにした（アプリか iOS の設定か）、お知らせを送った（おおよそのスタンプ数）、お知らせを開いた（おおよそ何分後か）、お知らせから10分以内にスタンプを集めた（お知らせを開いたか）。</li>
+    <li><strong>応援：</strong>スタンプのあとの応援のページか「GosyuinMap を応援」のページが出た（どこで、おおよそのスタンプ数、1回目・2回目・3回目のお願いか）、「GosyuinMap を応援」のページへの入口が出た・押された（どの入口か、おおよそのスタンプ数、すでに応援してくださった方か）、購入を始めた・完了した・完了しなかった（どこで、1、2〜3、4〜5、6〜10回分というおおまかな区分、「ほか」で選んだか、取り消し・承認待ち・失敗のどれか、完了したものはアプリの中か後からか、何回目か）、応援せずにページを離れた（「今はしない」「今後表示しない」、下に払って閉じた、のどれかと、おおよそのスタンプ数）、購入の復元（結果）、選んだ印の仕上げ。金額、通貨、支払いの情報は送りません。</li>
     <li><strong>デザインの比較：</strong>共有画像の2つの見た目のどちらが端末に割り当てられたか。</li>
   </ul>
-  <p lang="ja">すべてに、アプリのバージョン、iOSのメジャーバージョン、インストールした週、テスト用のビルドかどうかが付きます。</p>
-  <p lang="ja">集計は端末で作った乱数に結び付きます。これはApple Account、端末の識別子、広告識別子ではなく、他のアプリと共有されず、
-  再インストールすると新しくなります。アプリは送信前にこの乱数をハッシュ化します。氏名、メールアドレス、座標、検索語、
-  スタンプを集めた神社は送りません。集計はあなたの身元と結び付けられず、トラッキングにも使われません。</p>
-  <p lang="ja">集計は、当方に代わって処理する解析サービスTelemetryDeck（運営：TelemetryDeck GmbH、ドイツ・アウクスブルク）に送られ、TelemetryDeckは保存前に乱数をさらにハッシュ化します。
-  TelemetryDeckによれば、この方法で送られたデータについて、同社のサーバーはIPアドレスを読み取らず、どこにも保存しません。そのため、IPアドレスから国や場所が推定されることもありません。集計を広告に使うことはなく、他の誰とも共有しません。</p>
-  <p lang="ja">アプリ内でいつでも止められます：Collectタブ、歯車のアイコン、Privacy、「Share Anonymous Usage Data」。
-  オフにすると送信を止め、未送信の分と乱数を削除します。</p>
+  <p lang="ja">どの集計にも、アプリのバージョン、iOS のメジャーバージョン、インストールした週、テスト用のビルドかどうかが付きます。</p>
+  <p lang="ja">集計は、端末で作った乱数に結び付きます。この乱数は Apple アカウントでも、端末の識別子や広告識別子でもなく、ほかのアプリと共有されることもありません。
+  アプリを入れ直すと新しくなります。アプリは送る前にこの乱数をハッシュ化します。氏名、メールアドレス、座標、検索した言葉、
+  スタンプを集めた神社は送りません。集計があなたの身元と結び付けられることはなく、トラッキングにも使いません。</p>
+  <p lang="ja">集計は、当方に代わって処理する解析サービス TelemetryDeck（運営：TelemetryDeck GmbH、ドイツ・アウクスブルク）に送られます。TelemetryDeck は、保存する前に乱数をもう一度ハッシュ化します。
+  TelemetryDeck によれば、この方法で送られたデータについて、同社のサーバーは IP アドレスを読み取らず、どこにも保存しません。そのため、IP アドレスから国や場所が割り出されることもありません。集計を広告に使うことはなく、ほかの誰とも共有しません。</p>
+  <p lang="ja">アプリの中でいつでも止められます。「スタンプ帳」タブ、歯車のアイコン、「プライバシー」の「匿名の利用データを共有」の順に進みます（英語の表示では Collect、Privacy、Share Anonymous Usage Data）。
+  オフにすると送信を止め、まだ送っていない分と乱数を削除します。</p>
 
-  <h2 lang="ja" id="website-ja">7. このWebサイト</h2>
-  <p lang="ja">このWebサイト（gosyuinmap.github.io）は、どのページが読まれているか、ここからアプリを見つける人がいるかを知るために、訪問を数えています。
+  <h2 lang="ja" id="website-ja">7. この Web サイト</h2>
+  <p lang="ja">この Web サイト（gosyuinmap.github.io）は、どのページが読まれているか、ここからアプリを見つける人がいるかを知るために、訪問を数えています。
   ページを開くたびに送るのは、サイトの中のどのページか（/guides/ など）、どこのサイトから来たか（google.com のようなサイト名だけで、直前に見ていたページのアドレスは送りません）、たどったリンクにキャンペーンのタグ（ct、utm_source、utm_campaign）があればその値、ブラウザの言語です。
-  App Storeのボタンを押したときは、どのページのどのボタンかをもう1件送ります。</p>
-  <p lang="ja">1回の訪問の集計は、ブラウザがそのタブの中だけに持つ乱数（セッションストレージ）に結び付きます。乱数は送る前にハッシュ化され、タブを閉じると消えます。
-  クッキーも、端末のほかの保存場所も使わず、訪れた人や端末を特定できる情報は読み取りません。IPアドレスを当方が受け取ることもありません（ほかのWebサイトと同じく、ブラウザはこのサイトを置いているGitHubとTelemetryDeckのサーバーにつながります）。
-  集計は第6項と同じTelemetryDeckに送られ、広告に使うことも、ほかの誰かと共有することもありません。コンテンツブロッカーで止めても、サイトはそのまま使えます。</p>
+  App Store のボタンを押したときは、どのページのどのボタンかをもう 1 件送ります。</p>
+  <p lang="ja">1 回の訪問の集計は、ブラウザがそのタブの中だけに持つ乱数（セッションストレージ）に結び付きます。乱数は送る前にハッシュ化され、タブを閉じると消えます。
+  クッキーも、端末のほかの保存場所も使わず、訪れた人や端末を特定できる情報は読み取りません。IP アドレスを当方が受け取ることもありません（ほかの Web サイトと同じく、ブラウザはこのサイトを置いているGitHub と TelemetryDeckのサーバーにつながります）。
+  集計は第6項と同じ TelemetryDeck に送られ、広告に使うことも、ほかの誰かと共有することもありません。コンテンツブロッカーで止めても、サイトはそのまま使えます。</p>
 
-  <h2 lang="ja">8. お子様について</h2>
-  <p lang="ja">本アプリは4+レーティングで、不適切なコンテンツを含みません。そもそも誰からも個人データを
-  収集しないため、お子様からデータを収集することもありません。第6項の匿名の利用状況の集計はすべての利用者に適用され、オフにできます。</p>
+  <h2 lang="ja">8. お子さまについて</h2>
+  <p lang="ja">本アプリは4+のレーティングで、不適切な内容は含みません。そもそも誰からも個人データを集めないため、
+  お子さまからデータを集めることもありません。第6項の匿名の利用状況の集計はすべての利用者に当てはまり、オフにできます。</p>
 
   <h2 lang="ja">9. 本ポリシーの変更</h2>
-  <p lang="ja">本ポリシーを変更する場合、上部の「最終更新日」を更新します。</p>
+  <p lang="ja">本ポリシーを変更したときは、上の「最終更新日」を新しくします。</p>
 
   <h2 lang="ja">10. お問い合わせ</h2>
   <p lang="ja">本ポリシーに関するお問い合わせ：<a href="mailto:gosyuinmap.app@gmail.com">gosyuinmap.app@gmail.com</a></p>

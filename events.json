@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "meiji-jingu-hatsumode-2027",
+    "slots": [
+      1
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Open all night Dec 31. Busiest 10pm-3am and after 10am on Jan 1-3.",
+      "ja": "大晦日は夜通し参拝できます。例年、大晦日22時〜元日3時と、三が日の10時以降が混み合います。"
+    },
+    "popular": true,
+    "source": "https://www.meijijingu.or.jp/hatsumoude/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "senso-ji-hatsumode-2027",
+    "slots": [
+      2
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Entry to the main hall is controlled on Jan 1-3; expect long waits.",
+      "ja": "1月1日〜3日は入場規制があり、本堂の参拝には長く待つことがあります。"
+    },
+    "popular": true,
+    "source": "https://www.senso-ji.jp/hatsumoude2027.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "yasukuni-jinja-hatsumode-2027",
+    "slots": [
+      3
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Gates open 11:30pm Dec 31 until 6pm Jan 1; 6am-6pm on Jan 2-3.",
+      "ja": "大晦日23時30分に開門し、元日18時まで。2日・3日は6時〜18時です。"
+    },
+    "popular": false,
+    "source": "https://www.yasukuni.or.jp/news_detail.html?id=731",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Gates open",
+          "ja": "開門"
+        },
+        "at": "2026-12-31T23:30:00+09:00",
+        "until": "2027-01-01T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-02T06:00:00+09:00",
+        "until": "2027-01-02T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-03T06:00:00+09:00",
+        "until": "2027-01-03T18:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kanda-myojin-hatsumode-2027",
+    "slots": [
+      4
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Gates open at midnight on Jan 1; the shrine expects over 300,000 visitors.",
+      "ja": "元日0時に開門。神社は30万人以上の参拝を見込んでいます。"
+    },
+    "popular": false,
+    "source": "https://www.kandamyoujin.or.jp/event/detail/?id=2",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Gates open",
+          "ja": "開門"
+        },
+        "at": "2027-01-01T00:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "hie-jinja-hatsumode-2027",
+    "slots": [
+      5
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Wakamizu-sai, the offering of the year's first water, at midnight Jan 1.",
+      "ja": "元日0時、本殿で若水を大神に献る若水祭が行われます。"
+    },
+    "popular": false,
+    "source": "https://www.hiejinja.net/events/hatsumoude/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Wakamizu-sai",
+          "ja": "若水祭"
+        },
+        "at": "2027-01-01T00:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "tsurugaoka-hachimangu-hatsumode-2027",
+    "slots": [
+      19
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Very crowded at New Year; paths may be closed and strollers can't use the steps.",
+      "ja": "正月は大変混み合い、通行規制が行われることがあります。混雑時はベビーカーで大石段を上れません。"
+    },
+    "popular": false,
+    "source": "https://www.hachimangu.or.jp/activity/news/1252",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kawasaki-daishi-hatsumode-2027",
+    "slots": [
+      23
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Hall open all night Dec 31, goma at midnight; 6am-7:30pm on Jan 2-3.",
+      "ja": "大晦日は終夜開扉し、元日0時から大護摩供。2日・3日は6時〜19時30分です。"
+    },
+    "popular": true,
+    "source": "https://www.kawasakidaishi.com/access/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Hall open",
+          "ja": "大本堂開扉"
+        },
+        "at": "2027-01-01T00:00:00+09:00",
+        "until": "2027-01-01T20:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Hall open",
+          "ja": "大本堂開扉"
+        },
+        "at": "2027-01-02T06:00:00+09:00",
+        "until": "2027-01-02T19:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Hall open",
+          "ja": "大本堂開扉"
+        },
+        "at": "2027-01-03T06:00:00+09:00",
+        "until": "2027-01-03T19:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "samukawa-jinja-hatsumode-2027",
+    "slots": [
+      26
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Busy all January; no shrine parking Jan 1-3, so use public transport.",
+      "ja": "1月中は大変混み合います。1日〜3日は駐車場が使えないため、公共交通機関をご利用ください。"
+    },
+    "popular": false,
+    "source": "https://samukawajinjya.jp/info/225.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "sumiyoshi-taisha-hatsumode-2027",
+    "slots": [
+      36
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "The shrine says over 2 million people visit at the start of the year.",
+      "ja": "神社によると、年のはじめに200万人以上が参詣します。"
+    },
+    "popular": true,
+    "source": "https://www.sumiyoshitaisha.net/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "shitennoji-hatsumode-2027",
+    "slots": [
+      40
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-14",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "New Year services Jan 1-14, ending with the Doya-doya festival on Jan 14.",
+      "ja": "1月1日〜14日に修正会。最終日の14日には「どやどや」が行われます。"
+    },
+    "popular": false,
+    "source": "https://www.shitennoji.or.jp/event/1/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "ise-jingu-naiku-hatsumode-2027",
+    "slots": [
+      45
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-03",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Jan 1 is the busiest day; 285,000 came to the Inner Shrine over Jan 1-3, 2026.",
+      "ja": "元日がいちばん混み合います。2026年の三が日、内宮の参拝者は約28.5万人でした。"
+    },
+    "popular": false,
+    "source": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/002/852/r8_newyear.pdf",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "ise-jingu-geku-hatsumode-2027",
+    "slots": [
+      334
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-03",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Jan 1 is the busiest day; 141,000 came to the Outer Shrine over Jan 1-3, 2026.",
+      "ja": "元日がいちばん混み合います。2026年の三が日、外宮の参拝者は約14.1万人でした。"
+    },
+    "popular": false,
+    "source": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/002/852/r8_newyear.pdf",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "itsukushima-jinja-hatsumode-2027",
+    "slots": [
+      46
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Saitan-sai with bugaku dance at 5am Jan 1; more bugaku on Jan 2, 3 and 5.",
+      "ja": "元日5時の歳旦祭で舞楽が奉納されます。2日、3日、5日にも舞楽があります。"
+    },
+    "popular": false,
+    "source": "https://www.itsukushimajinja.jp/jp/event.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "izumo-taisha-hatsumode-2027",
+    "slots": [
+      47
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-03",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Jan 1 is the busiest day: 280,000 of 549,000 over Jan 1-3, 2026.",
+      "ja": "元日がいちばん混み合います。2026年は三が日の54.9万人のうち、元日が28万人でした。"
+    },
+    "popular": true,
+    "source": "https://www.city.izumo.shimane.jp/www/contents/1768525023345/simple/siryo03.pdf",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "dazaifu-tenmangu-hatsumode-2027",
+    "slots": [
+      48
+    ],
+    "kind": "hatsumode",
+    "start": "2026-12-31",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Gates open day and night from 6:30am Dec 31 until 9pm Jan 4.",
+      "ja": "12月31日6時30分から1月4日21時まで、昼夜を通して開門しています。"
+    },
+    "popular": false,
+    "source": "https://www.dazaifutenmangu.or.jp/archives/2005",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Gates open",
+          "ja": "昼夜開門"
+        },
+        "at": "2026-12-31T06:30:00+09:00",
+        "until": "2027-01-04T21:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nikko-toshogu-hatsumode-2027",
+    "slots": [
+      49
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "The grounds and car parks are crowded around midnight on Jan 1.",
+      "ja": "元日0時前後は、境内も駐車場も混み合います。"
+    },
+    "popular": false,
+    "source": "https://www.nikko-kankou.org/features/95",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "hakozaki-gu-hatsumode-2027",
+    "slots": [
+      50
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Open from midnight Jan 1 straight to 9pm Jan 2; 6am-9pm on Jan 3.",
+      "ja": "元日0時から2日21時まで、続けて参拝できます。3日は6時〜21時です。"
+    },
+    "popular": false,
+    "source": "https://hakozakigu.or.jp/2026/11/24/1126/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-01T00:00:00+09:00",
+        "until": "2027-01-02T21:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-03T06:00:00+09:00",
+        "until": "2027-01-03T21:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "naritasan-hatsumode-2027",
+    "slots": [
+      85
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "The grounds never close. Peak is 11am-1pm; Jan 1-3 are busy all day.",
+      "ja": "境内は閉門しません。混雑のピークは11時〜13時ごろで、三が日は終日にぎわいます。"
+    },
+    "popular": true,
+    "source": "https://www.naritasan.or.jp/lp_special/qa/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "katori-jingu-hatsumode-2027",
+    "slots": [
+      86
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Visits from midnight Jan 1; about 500,000 come over Jan 1-3 each year.",
+      "ja": "元日0時から参拝できます。三が日には例年約50万人が訪れます。"
+    },
+    "popular": true,
+    "source": "https://www.city.katori.lg.jp/sightseeing/gyoji/fuyu/s_katori-hatsu.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "chiba-jinja-hatsumode-2027",
+    "slots": [
+      88
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "About 700,000 visit over Jan 1-3; the New Year season runs to Setsubun.",
+      "ja": "三が日に約70万人が参詣します。初詣の期間は節分までです。"
+    },
+    "popular": true,
+    "source": "https://www.chibajinja.com/shinji/hatsumode/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "nishinomiya-jinja-hatsumode-2027",
+    "slots": [
+      182
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Saitan-sai at 6am on Jan 1; the Toka Ebisu festival follows on Jan 9-11.",
+      "ja": "元日6時に歳旦祭。9日〜11日には十日えびすが行われます。"
+    },
+    "popular": false,
+    "source": "https://nishinomiya-ebisu.com/event/mutsuki/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Saitan-sai",
+          "ja": "歳旦祭"
+        },
+        "at": "2027-01-01T06:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "toyokawa-inari-hatsumode-2027",
+    "slots": [
+      192
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-15",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "The temple keeps its New Year visits from Jan 1 to Jan 15.",
+      "ja": "初詣の期間は元日から15日までです。"
+    },
+    "popular": false,
+    "source": "https://toyokawainari.jp/event/year",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "zenko-ji-hatsumode-2027",
+    "slots": [
+      202
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-03",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "New Year services Jan 1-3: 11am by the Jodo sect, 3pm by the Tendai sect.",
+      "ja": "元日から3日まで修正会。浄土宗は11時、天台宗は15時に営まれます。"
+    },
+    "popular": false,
+    "source": "https://www.zenkoji.jp/annual/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Service",
+          "ja": "修正会"
+        },
+        "at": "2027-01-01T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Service",
+          "ja": "修正会"
+        },
+        "at": "2027-01-01T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Service",
+          "ja": "修正会"
+        },
+        "at": "2027-01-02T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Service",
+          "ja": "修正会"
+        },
+        "at": "2027-01-02T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Service",
+          "ja": "修正会"
+        },
+        "at": "2027-01-03T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Service",
+          "ja": "修正会"
+        },
+        "at": "2027-01-03T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "hikawa-omiya-hatsumode-2027",
+    "slots": [
+      219
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Saitama City says over 1.8 million visit over Jan 1-3 every year.",
+      "ja": "さいたま市によると、毎年三が日に180万人以上が初詣に訪れます。"
+    },
+    "popular": true,
+    "source": "https://www.city.saitama.lg.jp/004/001/003/001/p009336.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kitain-hatsumode-2027",
+    "slots": [
+      223
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Goma fire prayers for the New Year are offered from Jan 1.",
+      "ja": "元日から新年の護摩祈願を行います。"
+    },
+    "popular": false,
+    "source": "https://kitain.net/information/annual-events/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kawagoe-hikawa-hatsumode-2027",
+    "slots": [
+      224
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Jan 1: prayers 0-3am and 6am-6pm. New Year prayers run until Feb 3.",
+      "ja": "元日の祈願は0時〜3時と6時〜18時。元朝祭の祈願は2月3日までです。"
+    },
+    "popular": false,
+    "source": "https://www.kawagoehikawa.jp/ganchousai_2027/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kashima-jingu-hatsumode-2027",
+    "slots": [
+      229
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "One of Kanto's main New Year shrines; traffic controls and jams on Jan 1-3.",
+      "ja": "関東有数の初詣の神社です。三が日は交通規制があり、道路も混雑します。"
+    },
+    "popular": true,
+    "source": "https://city.kashima.ibaraki.jp/site/kankou/9125.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "hokkaido-jingu-hatsumode-2027",
+    "slots": [
+      246
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "About 800,000 people visit over the first three days of January.",
+      "ja": "正月三が日に約80万人が初詣に訪れます。"
+    },
+    "popular": true,
+    "source": "https://www.sapporo.travel/special/feature_article/newyear-in-sapporo/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kotohira-gu-hatsumode-2027",
+    "slots": [
+      262
+    ],
+    "kind": "hatsumode",
+    "start": "2026-12-30",
+    "end": "2027-01-17",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "No private cars may drive up to the shrine from Dec 30 to Jan 17.",
+      "ja": "12月30日から1月17日まで、一般車は乗り入れできません。"
+    },
+    "popular": false,
+    "source": "https://www.konpira.or.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kirishima-jingu-hatsumode-2027",
+    "slots": [
+      284
+    ],
+    "kind": "hatsumode",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year visits",
+      "ja": "初詣"
+    },
+    "line": {
+      "en": "Charms and prayers from midnight Jan 1; come early, roads get congested.",
+      "ja": "元日0時から授与と祈願を行います。道路が混むので、早めのお出かけがおすすめです。"
+    },
+    "popular": false,
+    "source": "https://kirishimajingu.or.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "zojo-ji-joya-2026",
+    "slots": [
+      10
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Rung 9:45pm to about 11pm this year, earlier than before. Ticket needed to ring.",
+      "ja": "今年は21時45分から23時ごろまで（例年より早い時間です）。鐘を撞くには鐘撞券が必要です。"
+    },
+    "popular": false,
+    "source": "https://www.zojoji.or.jp/news/1415.html",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2026-12-31T21:45:00+09:00",
+        "until": "2026-12-31T23:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "senso-ji-joya-2026",
+    "slots": [
+      2
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Rung from midnight by temple members; 108 strokes take about 40 minutes.",
+      "ja": "午前0時から百八会の会員が撞きます。108回でおよそ40分です。"
+    },
+    "popular": false,
+    "source": "https://www.senso-ji.jp/annual_event/24.html",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2027-01-01T00:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "jindai-ji-joya-2026",
+    "slots": [
+      16
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Visitors ring the bell in turn on the night of Dec 31.",
+      "ja": "大晦日の夜、参拝者が順番に鐘を撞けます。"
+    },
+    "popular": false,
+    "source": "https://www.jindaiji.or.jp/information/2026/11/info_3432",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "ikegami-honmonji-joya-2026",
+    "slots": [
+      52
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "From midnight; numbered tickets from 11pm, first 600, rung in groups of six.",
+      "ja": "午前0時から。23時に整理券を配り、先着600名が6名1組で撞きます。"
+    },
+    "popular": false,
+    "source": "https://honmonji.jp/news/schedule.html",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Tickets",
+          "ja": "整理券配布"
+        },
+        "at": "2026-12-31T23:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2027-01-01T00:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kawasaki-daishi-joya-2026",
+    "slots": [
+      23
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "The bell is rung after a service at the bell tower on Dec 31.",
+      "ja": "大晦日、鐘楼堂での法楽のあとに除夜の鐘が撞かれます。"
+    },
+    "popular": false,
+    "source": "https://www.kawasakidaishi.com/event/dec/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "hasedera-kamakura-joya-2026",
+    "slots": [
+      21
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Free night opening 11pm to 8am; bell from 11:45pm. Ringing is booked out.",
+      "ja": "23時に再び開門し、翌8時まで無料。鐘は23時45分ごろから。鐘撞きの申し込みは締め切りました。"
+    },
+    "popular": false,
+    "source": "https://www.hasedera.jp/2026/11/11183/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Night opening",
+          "ja": "夜間開門"
+        },
+        "at": "2026-12-31T23:00:00+09:00",
+        "until": "2027-01-01T08:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2026-12-31T23:45:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "engaku-ji-joya-2026",
+    "slots": [
+      73
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "The bell at the Shariden can be watched, not rung.",
+      "ja": "舎利殿の除夜の鐘は見学できますが、撞くことはできません。"
+    },
+    "popular": false,
+    "source": "https://www.engakuji.or.jp/events/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "nakayama-hokekyoji-joya-2026",
+    "slots": [
+      90
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Visitors may ring the bell, first about 1,000, so long lines form.",
+      "ja": "鐘楼堂で除夜の鐘を撞けます（先着約1,000名）。長い列ができます。"
+    },
+    "popular": false,
+    "source": "https://maruchiba.jp/miryoku/shun/hatsumoude.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "chion-in-joya-2026",
+    "slots": [
+      481
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Watch only, about 10:20pm to 12:15am. Tickets ¥3,000, sold Dec 7-24.",
+      "ja": "見学のみ。22時20分ごろ〜翌0時15分ごろ。拝観券は3,000円で、12月7日〜24日に販売します。"
+    },
+    "popular": false,
+    "source": "https://www.chion-in.or.jp/special/joya",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2026-12-31T22:20:00+09:00",
+        "until": "2027-01-01T00:15:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "chion-in-joya-rehearsal-2026",
+    "slots": [
+      481
+    ],
+    "kind": "ritual",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "title": {
+      "en": "Bell rehearsal",
+      "ja": "除夜の鐘の試し撞き"
+    },
+    "line": {
+      "en": "The monks rehearse ringing the great bell at 2pm on Dec 27.",
+      "ja": "12月27日14時、僧侶による大鐘の試し撞きがあります。"
+    },
+    "popular": false,
+    "source": "https://www.chion-in.or.jp/special/joya",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Rehearsal",
+          "ja": "試し撞き"
+        },
+        "at": "2026-12-27T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "todai-ji-joya-2026",
+    "slots": [
+      42
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Ring in small groups from midnight (slips from 10:30pm); hall free to 8am.",
+      "ja": "0時から少人数の組で撞きます（22時30分から整理用の紙を配布）。大仏殿は8時まで無料です。"
+    },
+    "popular": false,
+    "source": "https://www.todaiji.or.jp/annual/event/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2027-01-01T00:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Free entry",
+          "ja": "大仏殿無料"
+        },
+        "at": "2027-01-01T00:00:00+09:00",
+        "until": "2027-01-01T08:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shitennoji-joya-2026",
+    "slots": [
+      40
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Tickets at 11pm; the first 108 ring from 11:30pm, others from midnight to 3am.",
+      "ja": "23時に整理券を配り、23時30分から先着108名が撞きます。0時ごろから3時ごろまでは各堂で撞けます。"
+    },
+    "popular": false,
+    "source": "https://www.shitennoji.or.jp/event/12/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Tickets",
+          "ja": "整理券配布"
+        },
+        "at": "2026-12-31T23:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2026-12-31T23:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open bells",
+          "ja": "各堂の鐘"
+        },
+        "at": "2027-01-01T00:00:00+09:00",
+        "until": "2027-01-01T03:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "enryaku-ji-joya-2026",
+    "slots": [
+      173
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "From 11:45pm; ring in groups of five or six by numbered ticket.",
+      "ja": "23時45分から。整理券の順に5〜6人1組で撞きます。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7062",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2026-12-31T23:45:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zenko-ji-joya-2026",
+    "slots": [
+      202
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Joya no Kane",
+      "ja": "除夜の鐘"
+    },
+    "line": {
+      "en": "Rung from midnight; ringing needs a numbered ticket, no advance booking.",
+      "ja": "0時ちょうどから。撞くには整理券が必要です（事前申し込みはありません）。"
+    },
+    "popular": false,
+    "source": "https://www.zenkoji.jp/annual/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "除夜の鐘"
+        },
+        "at": "2027-01-01T00:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "yasaka-jinja-okera-2026",
+    "slots": [
+      30
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Okera Mairi",
+      "ja": "をけら詣り"
+    },
+    "line": {
+      "en": "The sacred okera fire burns from about 7:30pm Dec 31 until 5am Jan 1.",
+      "ja": "大晦日19時半ごろから元旦5時ごろまで、をけら火が焚かれます。"
+    },
+    "popular": false,
+    "source": "https://www.yasaka-jinja.or.jp/event/shougatsu/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Okera fire",
+          "ja": "をけら詣り"
+        },
+        "at": "2026-12-31T19:30:00+09:00",
+        "until": "2027-01-01T05:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitano-tenmangu-okera-2026",
+    "slots": [
+      33
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Okera fire",
+      "ja": "おけら詣"
+    },
+    "line": {
+      "en": "Fire ropes lit from the sacred fire are given out overnight into Jan 1.",
+      "ja": "夜中から元旦早朝にかけて、火縄を授与します。"
+    },
+    "popular": false,
+    "source": "https://kitanotenmangu.or.jp/event/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "nezu-jinja-oharae-2026",
+    "slots": [
+      6
+    ],
+    "kind": "ritual",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "title": {
+      "en": "Year-end purification",
+      "ja": "歳末の大祓"
+    },
+    "line": {
+      "en": "Year-end Oharae purification at 4pm on Dec 31; anyone may attend.",
+      "ja": "12月31日16時、社前で大祓。どなたでも参列できます。"
+    },
+    "popular": false,
+    "source": "https://nedujinja.or.jp/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Oharae",
+          "ja": "大祓"
+        },
+        "at": "2026-12-31T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "itsukushima-chinkasai-2026",
+    "slots": [
+      46
+    ],
+    "kind": "festival",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "title": {
+      "en": "Chinka-sai fire festival",
+      "ja": "鎮火祭"
+    },
+    "line": {
+      "en": "Fire festival on the shore by the shrine, 6pm Dec 31, about 30 minutes.",
+      "ja": "12月31日18時から30分ほど、御笠浜で火難除けの鎮火祭が行われます。"
+    },
+    "popular": false,
+    "source": "https://www.miyajima.or.jp/event/event_chinka.html",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Fire festival",
+          "ja": "鎮火祭"
+        },
+        "at": "2026-12-31T18:00:00+09:00",
+        "until": "2026-12-31T18:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "omiwa-jinja-nyodosai-2027",
+    "slots": [
+      486
+    ],
+    "kind": "ritual",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "title": {
+      "en": "Nyodo-sai",
+      "ja": "繞道祭"
+    },
+    "line": {
+      "en": "Nyodo-sai rite at the worship hall at 1am on Jan 1.",
+      "ja": "元日の午前1時、拝殿で繞道祭。"
+    },
+    "popular": false,
+    "source": "https://oomiwa.or.jp/omatsuri/nenkan/nenkan/?sy=2027",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Nyodo-sai",
+          "ja": "繞道祭"
+        },
+        "at": "2027-01-01T01:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "senso-ji-hagoita-ichi-2026",
+    "slots": [
+      2
+    ],
+    "kind": "festival",
+    "start": "2026-12-17",
+    "end": "2026-12-19",
+    "title": {
+      "en": "Hagoita market",
+      "ja": "羽子板市"
+    },
+    "line": {
+      "en": "Dozens of stalls selling decorated hagoita paddles, Dec 17-19.",
+      "ja": "12月17日〜19日、羽子板を売る店が数十軒並びます。"
+    },
+    "popular": false,
+    "source": "https://www.senso-ji.jp/annual_event/21.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "chichibu-yomatsuri-2026",
+    "slots": [
+      220
+    ],
+    "kind": "festival",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "title": {
+      "en": "Chichibu Night Festival",
+      "ja": "秩父夜祭"
+    },
+    "line": {
+      "en": "The Chichibu Night Festival, the shrine's great festival, is on Dec 3.",
+      "ja": "12月3日は神社の例大祭、秩父夜祭です。"
+    },
+    "popular": false,
+    "source": "https://www.chichibu-jinja.or.jp/saiten/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "hikawa-omiya-daitosai-2026",
+    "slots": [
+      219
+    ],
+    "kind": "festival",
+    "start": "2026-11-30",
+    "end": "2026-12-11",
+    "title": {
+      "en": "Daito-sai (Toka-ichi)",
+      "ja": "大湯祭（十日市）"
+    },
+    "line": {
+      "en": "Runs to Dec 11; a kumade market fills the main day, Dec 10.",
+      "ja": "12月11日まで。10日の本祭には熊手市が立ちます。"
+    },
+    "popular": false,
+    "source": "https://www.musashiichinomiya-hikawa.or.jp/news/149/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kiyomizu-dera-kanji-2026",
+    "slots": [
+      29
+    ],
+    "kind": "notice",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "title": {
+      "en": "Kanji of the Year",
+      "ja": "今年の漢字"
+    },
+    "line": {
+      "en": "Kanji of the Year written on the stage at 2pm Dec 14; inner area limited.",
+      "ja": "12月14日14時、奥の院の舞台で発表されます。12時30分〜15時30分は一部の参拝が制限されます。"
+    },
+    "popular": false,
+    "source": "https://www.kiyomizudera.or.jp/news/attention-kanji.php",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Kanji reveal",
+          "ja": "今年の漢字"
+        },
+        "at": "2026-12-14T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitano-tenmangu-shimai-tenjin-2026",
+    "slots": [
+      33
+    ],
+    "kind": "festival",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "title": {
+      "en": "Shimai-Tenjin",
+      "ja": "終い天神"
+    },
+    "line": {
+      "en": "The last Tenjin market day of the year.",
+      "ja": "一年最後の天神さんの縁日です。"
+    },
+    "popular": false,
+    "source": "https://kitanotenmangu.or.jp/event/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "samukawa-nebuta-2027",
+    "slots": [
+      26
+    ],
+    "kind": "illumination",
+    "start": "2026-12-20",
+    "end": "2027-02-23",
+    "showFrom": "2026-12-20",
+    "title": {
+      "en": "New Year nebuta",
+      "ja": "迎春ねぶた"
+    },
+    "line": {
+      "en": "Lit sunset to 10pm (7pm from Feb 1), all day Jan 1-3, until Feb 23.",
+      "ja": "2月23日まで、日没から22時まで点灯します（2月1日からは19時まで、三が日は終日）。"
+    },
+    "popular": false,
+    "source": "https://samukawajinjya.jp/info/370.html",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Lighting",
+          "ja": "点灯式"
+        },
+        "at": "2026-12-20T16:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "koyasan-kongobuji-closure-2026",
+    "slots": [
+      187
+    ],
+    "kind": "notice",
+    "start": "2026-12-26",
+    "end": "2027-01-04",
+    "title": {
+      "en": "Year-end closure",
+      "ja": "年末年始休業"
+    },
+    "line": {
+      "en": "Kongobu-ji's offices close Dec 26 to Jan 4; some halls stay open.",
+      "ja": "12月26日〜1月4日は金剛峯寺の各所が休業します。開いているお堂もあります。"
+    },
+    "popular": false,
+    "source": "https://www.koyasan.or.jp/news/2026/11/20/12444/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "hakozaki-tamaseseri-2027",
+    "slots": [
+      50
+    ],
+    "kind": "festival",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "title": {
+      "en": "Tamaseseri",
+      "ja": "玉取祭（玉せせり）"
+    },
+    "line": {
+      "en": "A rite praying for good catches and harvests, from 1pm on Jan 3.",
+      "ja": "1月3日13時から。豊漁と豊作を祈る伝統行事です。"
+    },
+    "popular": false,
+    "source": "https://www.crossroadfukuoka.jp/event/12608",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Tamaseseri",
+          "ja": "玉せせり"
+        },
+        "at": "2027-01-03T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitain-daruma-ichi-2027",
+    "slots": [
+      223
+    ],
+    "kind": "festival",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "title": {
+      "en": "Daruma market",
+      "ja": "初大師だるま市"
+    },
+    "line": {
+      "en": "Daruma market around the temple; streets closed to cars 9am-5:30pm.",
+      "ja": "喜多院の周りにだるま市が立ちます。9時〜17時30分は周辺が車両通行止めになります。"
+    },
+    "popular": false,
+    "source": "https://kitain.net/information/annual-events/03-jan/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kashima-hakubasai-2027",
+    "slots": [
+      229
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Hakuba-sai",
+      "ja": "白馬祭"
+    },
+    "line": {
+      "en": "White horse rite at 6pm; seven-herb porridge and amazake are served.",
+      "ja": "18時から白馬祭。七草粥と甘酒が振る舞われます。"
+    },
+    "popular": false,
+    "source": "https://kashimajingu.jp/event/年間の祭典・行事",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "White horse",
+          "ja": "白馬祭"
+        },
+        "at": "2027-01-07T18:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "dazaifu-usokae-onisube-2027",
+    "slots": [
+      48
+    ],
+    "kind": "festival",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Usokae and Onisube",
+      "ja": "鷽替え・鬼すべ"
+    },
+    "line": {
+      "en": "Usokae bird swap at 6pm; the Onisube fire rite runs into the night.",
+      "ja": "18時から鷽替え。夜は鬼すべが行われます（火渡しは21時ごろ）。"
+    },
+    "popular": false,
+    "source": "https://www.dazaifutenmangu.or.jp/omatsuri/usokae-onisube",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Usokae",
+          "ja": "鷽かえ神事"
+        },
+        "at": "2027-01-07T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Fire rite",
+          "ja": "鬼すべの火渡し"
+        },
+        "at": "2027-01-07T21:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "imamiya-ebisu-tokaebisu-2027",
+    "slots": [
+      39
+    ],
+    "kind": "festival",
+    "start": "2027-01-09",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Toka Ebisu",
+      "ja": "十日戎"
+    },
+    "line": {
+      "en": "Osaka's Ebisu festival for good business, three days Jan 9-11.",
+      "ja": "商売繁盛を願う大阪のえべっさん。1月9日・10日・11日の3日間です。"
+    },
+    "popular": false,
+    "source": "https://www.imamiya-ebisu.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "nishinomiya-tokaebisu-2027",
+    "slots": [
+      182
+    ],
+    "kind": "festival",
+    "start": "2027-01-09",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Toka Ebisu",
+      "ja": "十日えびす"
+    },
+    "line": {
+      "en": "The red gate opens at 6am on Jan 10 for the Fukuotoko race to the hall.",
+      "ja": "1月10日6時に赤門が開き、本殿へ走る福男選びが行われます。"
+    },
+    "popular": false,
+    "source": "https://nishinomiya-ebisu.com/event/mutsuki/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Gate run",
+          "ja": "開門神事福男選び"
+        },
+        "at": "2027-01-10T06:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "osaka-tenmangu-ebisu-2027",
+    "slots": [
+      37
+    ],
+    "kind": "festival",
+    "start": "2027-01-09",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Tenma Tenjin Ebisu",
+      "ja": "天満天神えびす祭"
+    },
+    "line": {
+      "en": "Ebisu festival Jan 9-11, 10am to 7pm each day.",
+      "ja": "1月9日〜11日、各日10時〜19時です。"
+    },
+    "popular": false,
+    "source": "https://osakatemmangu.or.jp/saijireki/ebisu/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Festival",
+          "ja": "えびす祭"
+        },
+        "at": "2027-01-09T10:00:00+09:00",
+        "until": "2027-01-09T19:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Festival",
+          "ja": "えびす祭"
+        },
+        "at": "2027-01-10T10:00:00+09:00",
+        "until": "2027-01-10T19:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Festival",
+          "ja": "えびす祭"
+        },
+        "at": "2027-01-11T10:00:00+09:00",
+        "until": "2027-01-11T19:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "osaki-dontosai-2027",
+    "slots": [
+      243
+    ],
+    "kind": "festival",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "title": {
+      "en": "Dontosai",
+      "ja": "松焚祭（どんと祭）"
+    },
+    "line": {
+      "en": "New Year decorations are burned on a great fire lit at sunset, Jan 14.",
+      "ja": "1月14日、日没のころに点火し、正月飾りを焚き上げます。"
+    },
+    "popular": false,
+    "source": "https://www.oosaki-hachiman.or.jp/festival/matsutaki/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "sanjusangendo-yanagi-2027",
+    "slots": [
+      152
+    ],
+    "kind": "ritual",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "title": {
+      "en": "Yanagi no Okaji",
+      "ja": "楊枝のお加持"
+    },
+    "line": {
+      "en": "Willow-water blessing; the temple is free to enter 9am-3:30pm on Jan 17.",
+      "ja": "1月17日、楊枝のお加持。9時〜15時30分は無料で拝観できます。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3874",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Free entry",
+          "ja": "無料開放"
+        },
+        "at": "2027-01-17T09:00:00+09:00",
+        "until": "2027-01-17T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nara-wakakusa-yamayaki-2027",
+    "slots": [
+      41,
+      42,
+      44
+    ],
+    "kind": "festival",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "title": {
+      "en": "Wakakusa Yamayaki",
+      "ja": "若草山焼き"
+    },
+    "line": {
+      "en": "Mt Wakakusa nearby is set alight at 6:30pm after fireworks at 6:15pm.",
+      "ja": "近くの若草山で山焼き。18時15分に花火、18時30分に点火します。"
+    },
+    "popular": false,
+    "source": "https://yamayaki.pref.nara.lg.jp/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Fireworks",
+          "ja": "大花火"
+        },
+        "at": "2027-01-23T18:15:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Hill fire",
+          "ja": "山焼き点火"
+        },
+        "at": "2027-01-23T18:30:00+09:00",
+        "until": "2027-01-23T19:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kameido-usokae-2027",
+    "slots": [
+      70
+    ],
+    "kind": "ritual",
+    "start": "2027-01-24",
+    "end": "2027-01-25",
+    "title": {
+      "en": "Usokae",
+      "ja": "うそ替え神事"
+    },
+    "line": {
+      "en": "Swap last year's wooden bullfinch for a new one, Jan 24-25.",
+      "ja": "1月24日・25日、うそ替え神事が行われます。"
+    },
+    "popular": false,
+    "source": "https://kameidotenjin-sha.jp/events/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "osaka-tenmangu-hatsutenjin-2027",
+    "slots": [
+      37
+    ],
+    "kind": "festival",
+    "start": "2027-01-24",
+    "end": "2027-01-25",
+    "title": {
+      "en": "Hatsu-Tenjin",
+      "ja": "初天神梅花祭"
+    },
+    "line": {
+      "en": "The first Tenjin festival of the year, Jan 24 and 25.",
+      "ja": "1月24日が宵宮、25日が本宮です。"
+    },
+    "popular": false,
+    "source": "https://osakatemmangu.or.jp/4442",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Walk-through",
+          "ja": "通り抜け参拝"
+        },
+        "at": "2027-01-24T14:00:00+09:00",
+        "until": "2027-01-24T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Walk-through",
+          "ja": "通り抜け参拝"
+        },
+        "at": "2027-01-25T14:00:00+09:00",
+        "until": "2027-01-25T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitano-tenmangu-hatsutenjin-2027",
+    "slots": [
+      33
+    ],
+    "kind": "festival",
+    "start": "2027-01-25",
+    "end": "2027-01-25",
+    "title": {
+      "en": "Hatsu-Tenjin",
+      "ja": "初天神"
+    },
+    "line": {
+      "en": "About 1,000 stalls; the shrine says about 150,000 people come.",
+      "ja": "約千軒の露店が並び、人出は約15万人です。"
+    },
+    "popular": false,
+    "source": "https://kitanotenmangu.or.jp/event/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "senso-ji-setsubun-2027",
+    "slots": [
+      2
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "People born in this zodiac year throw beans from a stage.",
+      "ja": "年男たちが舞台から豆をまきます。"
+    },
+    "popular": false,
+    "source": "https://www.senso-ji.jp/annual_event/05.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kanda-myojin-setsubun-2027",
+    "slots": [
+      4
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Setsubun bean-throwing ceremony on Feb 3.",
+      "ja": "2月3日、節分祭豆まき式。"
+    },
+    "popular": false,
+    "source": "https://www.kandamyoujin.or.jp/event/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kameido-tenjin-setsubun-2027",
+    "slots": [
+      70
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Setsubun Tsuina-sai to drive out evil, Feb 3.",
+      "ja": "2月3日、節分追儺祭。"
+    },
+    "popular": false,
+    "source": "https://kameidotenjin-sha.jp/events/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "jindai-ji-setsubun-2027",
+    "slots": [
+      16
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Setsubun-e service on Feb 3.",
+      "ja": "2月3日、節分会。"
+    },
+    "popular": false,
+    "source": "https://www.jindaiji.or.jp/event/setsubune.php",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T11:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kawasaki-daishi-setsubun-2027",
+    "slots": [
+      23
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bean-throwing at 11:30am, 2pm and 4:30pm.",
+      "ja": "豆まきは11時30分、14時、16時30分です。"
+    },
+    "popular": false,
+    "source": "https://www.kawasakidaishi.com/event/feb/setsubune/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T11:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T16:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "naritasan-setsubun-2027",
+    "slots": [
+      85
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Sumo wrestlers and actors throw beans at 11am, 1:30pm and 4pm.",
+      "ja": "大相撲の力士や俳優が豆をまきます（11時、13時30分、16時）。"
+    },
+    "popular": false,
+    "source": "https://maruchiba.jp/event/detail_10841.html",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kashima-jingu-setsubun-2027",
+    "slots": [
+      229
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bean-throwing in two parts, at 3pm and 6pm.",
+      "ja": "豆まきは15時からと18時からの2回です。"
+    },
+    "popular": false,
+    "source": "https://kashimajingu.jp/event/年間の祭典・行事",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T18:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitain-setsubun-2027",
+    "slots": [
+      223
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Setsubun-e from about 12:30pm; beans thrown from about 1:20pm.",
+      "ja": "12時30分ごろから。豆まき式は13時20分ごろからです。"
+    },
+    "popular": false,
+    "source": "https://kitain.net/information/annual-events/03-feb/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:20:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "yasaka-jinja-setsubun-2027",
+    "slots": [
+      30
+    ],
+    "kind": "festival",
+    "start": "2027-02-02",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Kyoto's geiko districts take turns on stage, Feb 2 and 3.",
+      "ja": "2月2日・3日、京都の花街が日替わりで舞を奉納します。"
+    },
+    "popular": false,
+    "source": "https://www.yasaka-jinja.or.jp/event/setsubun/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Dance, beans",
+          "ja": "奉納と豆撒き"
+        },
+        "at": "2027-02-02T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Dance, beans",
+          "ja": "奉納と豆撒き"
+        },
+        "at": "2027-02-02T14:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Dance, beans",
+          "ja": "奉納と豆撒き"
+        },
+        "at": "2027-02-02T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆撒き"
+        },
+        "at": "2027-02-02T16:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Dance, beans",
+          "ja": "奉納と豆撒き"
+        },
+        "at": "2027-02-03T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Dance, beans",
+          "ja": "奉納と豆撒き"
+        },
+        "at": "2027-02-03T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Dance, beans",
+          "ja": "奉納と豆撒き"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆撒き"
+        },
+        "at": "2027-02-03T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "fushimi-inari-setsubun-2027",
+    "slots": [
+      27
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Rite at 9am; beans thrown after it, at 11:30am and at 1pm.",
+      "ja": "9時から節分祭。豆まきは祭典後と11時30分、13時の3回です。"
+    },
+    "popular": false,
+    "source": "https://inari.jp/rite/?month=2月",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Setsubun rite",
+          "ja": "節分祭"
+        },
+        "at": "2027-02-03T09:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T11:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitano-tenmangu-setsubun-2027",
+    "slots": [
+      33
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Setsubun-sai with Kitano tsuina kyogen and bean-throwing.",
+      "ja": "節分祭。北野追儺狂言と豆まきがあります。"
+    },
+    "popular": false,
+    "source": "https://kitanotenmangu.or.jp/event/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "seimei-jinja-setsubun-2027",
+    "slots": [
+      483
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Hoshi Matsuri on Setsubun; many visitors come around dusk.",
+      "ja": "節分の星祭。日が暮れるころ、多くの人が訪れます。"
+    },
+    "popular": false,
+    "source": "https://www.seimeijinja.jp/event/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kasuga-taisha-setsubun-2027",
+    "slots": [
+      41
+    ],
+    "kind": "illumination",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun Mantoro",
+      "ja": "節分万燈籠"
+    },
+    "line": {
+      "en": "About 3,000 lanterns are lit for the Setsubun Mantoro.",
+      "ja": "節分万燈籠で、約3,000基の燈籠に浄火が灯ります。"
+    },
+    "popular": false,
+    "source": "https://www.kasugataisha.or.jp/events/2026/16853/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "todai-ji-setsubun-2027",
+    "slots": [
+      42
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bean-throwing at Nigatsu-do at 2pm.",
+      "ja": "二月堂で14時から節分の豆まきがあります。"
+    },
+    "popular": false,
+    "source": "https://www.todaiji.or.jp/annual/event/",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "dazaifu-tenmangu-setsubun-2027",
+    "slots": [
+      48
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bean-throwing at about 11am and 2pm at Tenjin Hiroba.",
+      "ja": "豆まき神事は11時ごろと14時ごろ、天神ひろばで行われます。"
+    },
+    "popular": false,
+    "source": "https://www.dazaifutenmangu.or.jp/omatsuri/setsubun-yakuyoke",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kushida-jinja-setsubun-2027",
+    "slots": [
+      272
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Enter through the giant Otafuku mask, said to be Japan's largest.",
+      "ja": "日本最大級のお多福面をくぐる節分大祭です。"
+    },
+    "popular": false,
+    "source": "https://www.crossroadfukuoka.jp/en/event/15948",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "zenko-ji-setsubun-2027",
+    "slots": [
+      202
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Setsubun-e; taking part in the bean-throwing needs an application.",
+      "ja": "節分会。豆まきへの参加には事前の申し込みが必要です。"
+    },
+    "popular": false,
+    "source": "https://www.zenkoji.jp/annual/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "yushima-ume-matsuri-2027",
+    "slots": [
+      8
+    ],
+    "kind": "festival",
+    "start": "2027-02-01",
+    "end": "2027-03-10",
+    "title": {
+      "en": "Ume Matsuri",
+      "ja": "文京梅まつり"
+    },
+    "line": {
+      "en": "Usually early February to early March; about 300 plum trees.",
+      "ja": "例年2月上旬〜3月上旬。梅の木は約300本です。"
+    },
+    "popular": false,
+    "source": "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/ume.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kameido-ume-matsuri-2027",
+    "slots": [
+      70
+    ],
+    "kind": "festival",
+    "start": "2027-02-01",
+    "end": "2027-03-10",
+    "title": {
+      "en": "Ume Matsuri",
+      "ja": "梅まつり"
+    },
+    "line": {
+      "en": "Usually early February to early March; over 250 plum trees.",
+      "ja": "例年2月上旬〜3月上旬。境内に250本を超える梅があります。"
+    },
+    "popular": false,
+    "source": "https://kameidotenjin-sha.jp/events/梅まつり/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "osaka-tenmangu-ume-2027",
+    "slots": [
+      37
+    ],
+    "kind": "festival",
+    "start": "2027-02-11",
+    "end": "2027-02-28",
+    "title": {
+      "en": "Plum festival",
+      "ja": "梅まつり 盆梅と刀剣展"
+    },
+    "line": {
+      "en": "Bonsai plum and sword exhibition, 9:30am-4:30pm, Feb 11-28.",
+      "ja": "盆梅と刀剣展。2月11日〜28日、9時30分〜16時30分（受付16時まで）。"
+    },
+    "popular": false,
+    "source": "https://osakatemmangu.or.jp/saijireki/ume/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "mito-ume-matsuri-2027",
+    "slots": [
+      372
+    ],
+    "kind": "festival",
+    "start": "2027-02-11",
+    "end": "2027-03-22",
+    "title": {
+      "en": "Mito Ume Matsuri",
+      "ja": "水戸の梅まつり"
+    },
+    "line": {
+      "en": "The 131st Mito plum festival at Kairakuen next door, Feb 11 to Mar 22.",
+      "ja": "隣の偕楽園などで、第131回水戸の梅まつりが開かれます。2月11日〜3月22日。"
+    },
+    "popular": false,
+    "source": "https://mitokoumon.com/ume/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kitano-tenmangu-baien-2027",
+    "slots": [
+      33
+    ],
+    "kind": "bloom",
+    "start": "2027-02-01",
+    "end": "2027-03-31",
+    "title": {
+      "en": "Plum garden",
+      "ja": "梅苑"
+    },
+    "line": {
+      "en": "The plum garden usually opens early Feb to late Mar; about 1,500 trees.",
+      "ja": "梅苑の公開は例年2月上旬〜3月下旬です。梅は約1,500本です。"
+    },
+    "popular": false,
+    "source": "https://kitanotenmangu.or.jp/guidance/baien/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "kitano-tenmangu-baikasai-2027",
+    "slots": [
+      33
+    ],
+    "kind": "festival",
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "title": {
+      "en": "Baika-sai",
+      "ja": "梅花祭"
+    },
+    "line": {
+      "en": "Plum blossom festival with an open-air tea ceremony, on Feb 25.",
+      "ja": "2月25日、梅花祭。野点大茶湯が開かれます。"
+    },
+    "popular": false,
+    "source": "https://kitanotenmangu.or.jp/event/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "dazaifu-ume-2027",
+    "slots": [
+      48
+    ],
+    "kind": "bloom",
+    "start": "2027-01-20",
+    "end": "2027-03-10",
+    "title": {
+      "en": "Plum blossoms",
+      "ja": "梅"
+    },
+    "line": {
+      "en": "About 6,000 plum trees bloom from late January to early March.",
+      "ja": "約6,000本の梅が、1月下旬から3月上旬にかけて咲きます。"
+    },
+    "popular": false,
+    "source": "https://www.mlit.go.jp/tagengo-db/R5-00332.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "ueno-toshogu-fuyubotan-2027",
+    "slots": [
+      110
+    ],
+    "kind": "bloom",
+    "start": "2027-01-01",
+    "end": "2027-02-15",
+    "title": {
+      "en": "Winter peonies",
+      "ja": "冬ぼたん"
+    },
+    "line": {
+      "en": "The winter peony garden opens from Jan 1 to mid-February.",
+      "ja": "冬ぼたんの公開は1月1日〜2月中旬です。"
+    },
+    "popular": false,
+    "source": "https://www.uenotoshogu.com/",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "jindai-ji-daruma-ichi-2027",
+    "slots": [
+      16
+    ],
+    "kind": "festival",
+    "start": "2027-03-03",
+    "end": "2027-03-04",
+    "title": {
+      "en": "Daruma market",
+      "ja": "だるま市"
+    },
+    "line": {
+      "en": "Daruma market, usually Mar 3-4, with a procession at 1:45pm each day.",
+      "ja": "例年3月3日・4日。お練り行列は各日13時45分からです。"
+    },
+    "popular": false,
+    "source": "https://www.jindaiji.or.jp/event/darumaichi.php",
+    "checked": "2026-12-02",
+    "times": [
+      {
+        "label": {
+          "en": "Procession",
+          "ja": "お練り行列"
+        },
+        "at": "2027-03-03T13:45:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Procession",
+          "ja": "お練り行列"
+        },
+        "at": "2027-03-04T13:45:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "dazaifu-kyokusui-2027",
+    "slots": [
+      48
+    ],
+    "kind": "festival",
+    "start": "2027-03-07",
+    "end": "2027-03-07",
+    "title": {
+      "en": "Kyokusui no Utage",
+      "ja": "曲水の宴"
+    },
+    "line": {
+      "en": "Poetry by a winding stream, held on the first Sunday of March.",
+      "ja": "3月第一日曜日に曲水の宴が開かれます。"
+    },
+    "popular": false,
+    "source": "https://www.dazaifutenmangu.or.jp/omatsuri",
+    "checked": "2026-12-02"
+  },
+  {
+    "id": "todai-ji-shunie-2027",
+    "slots": [
+      42
+    ],
+    "kind": "ritual",
+    "start": "2027-03-01",
+    "end": "2027-03-15",
+    "title": {
+      "en": "Shuni-e (Omizutori)",
+      "ja": "修二会（お水取り）"
+    },
+    "line": {
+      "en": "Shuni-e at Nigatsu-do, usually Mar 1-15. Torch times not yet published.",
+      "ja": "二月堂の修二会。本行は例年3月1日〜15日です。お松明の時刻はまだ発表されていません。"
+    },
+    "popular": false,
+    "source": "https://www.todaiji.or.jp/annual/event/",
+    "checked": "2026-12-02"
+  }
+]
