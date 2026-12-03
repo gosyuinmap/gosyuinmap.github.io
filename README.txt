@@ -12,6 +12,10 @@ GosyuinMap の公開用ページ一式（静的サイト）
   guides/         Google 検索の入口になる英語のガイド記事（2026-12-02）。index.html が一覧、how-to-pray-at-a-shrine.html、
                   hatsumode.html、shrine-or-temple.html。事実は寺社の公式、國學院大學、観光庁と JNTO などで確かめ、出典は各記事の末尾。
                   App Store へのリンクは ct=site_guide_<slug>。各頁に canonical、OG、構造化データ（Article）。直すときは頁の HTML を直接直す
+  places/         寺社ごとの英語の頁（2026-12-03、369 頁と index.html）。scripts/site/place_pages.py が書く。手で直さず、
+                  アプリのデータ（ShrineData_*.swift、shrine_images.json、seasonal_events.json）を直してから再生成する。
+                  写真は Commons の 960 px の縮小を一度だけ取得して 800 px の WebP にし、サイトから配る（他所から読み込まない）。
+                  App Store へのリンクは ct=place_<slug>（40 字まで）、一覧は ct=site_places_index。sitemap.xml の末尾に全 URL
   press.html      媒体向けのプレスキット（紹介文 50 語と 150 語、事実、アイコン、画面写真）。素材は images/press/
                   （1024 px のアイコン、appstore/screenshots/v1/raw と同じ画面の 1320 x 2868 の JPEG と縮小 JPEG）
   js/             訪問の計測（2026-12-03）。analytics.js が全頁の <head> から type="module" で読まれ、TelemetryDeck（アプリと同じ

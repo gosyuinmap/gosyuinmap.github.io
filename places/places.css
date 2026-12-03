@@ -29,3 +29,6 @@
 .pref h2 span { color: var(--ink-soft); font-weight: 400; margin-left: 6px; }
 .pref { scroll-margin-top: 16px; }
 .back { margin-top: 28px; }
+.place-stamp .store-badge { margin-top: 6px; height: 44px; padding: 0 14px 0 10px; }
+.place-stamp .store-badge b { font-size: 18px; }
+.place-stamp .store-badge small { font-size: 10px; }
