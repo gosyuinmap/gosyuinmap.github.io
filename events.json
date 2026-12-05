@@ -836,7 +836,7 @@
     },
     "line": {
       "en": "Rung 9:45pm to about 11pm this year, earlier than before. Ticket needed to ring.",
-      "ja": "今年は21時45分から23時ごろまで（例年より早い時間です）。鐘を撞くには鐘撞券が必要です。"
+      "ja": "今年は例年より早く、21時45分から23時ごろまでです。鐘をつくには券（鐘撞券）が必要です。"
     },
     "popular": false,
     "source": "https://www.zojoji.or.jp/news/1415.html",
@@ -1041,7 +1041,7 @@
     ],
     "kind": "ritual",
     "start": "2026-12-31",
-    "end": "2027-01-01",
+    "end": "2026-12-31",
     "title": {
       "en": "Joya no Kane",
       "ja": "除夜の鐘"
@@ -1409,12 +1409,12 @@
     "start": "2026-11-30",
     "end": "2026-12-11",
     "title": {
-      "en": "Daito-sai (Toka-ichi)",
+      "en": "Daito-sai festival (Toka-ichi)",
       "ja": "大湯祭（十日市）"
     },
     "line": {
-      "en": "Runs to Dec 11; a kumade market fills the main day, Dec 10.",
-      "ja": "12月11日まで。10日の本祭には熊手市が立ちます。"
+      "en": "A kumade (lucky rake) market fills the main day, Dec 10.",
+      "ja": "10日の本祭には熊手市が立ちます。"
     },
     "popular": false,
     "source": "https://www.musashiichinomiya-hikawa.or.jp/news/149/",
@@ -1483,8 +1483,8 @@
       "ja": "迎春ねぶた"
     },
     "line": {
-      "en": "Lit sunset to 10pm (7pm from Feb 1), all day Jan 1-3, until Feb 23.",
-      "ja": "2月23日まで、日没から22時まで点灯します（2月1日からは19時まで、三が日は終日）。"
+      "en": "Lit sunset to 10pm (7pm from Feb 1), all day Jan 1-3.",
+      "ja": "日没から22時まで点灯します（2月1日からは19時まで、三が日は終日）。"
     },
     "popular": false,
     "source": "https://samukawajinjya.jp/info/370.html",

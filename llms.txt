@@ -1,0 +1,34 @@
+# GosyuinMap
+
+> GosyuinMap is a free iPhone app (iOS 26 or later) for visiting Japan's shrines and temples, in English. It puts 460 well-known shrines and temples on a map, each with a short guide (what to see, when to go, how to get there), walking directions, and the customs explained with illustrations. When you arrive at a place, you can press a woodblock-style keepsake stamp into a stamp book in the app. Free, no ads, nothing locked. Made independently, not by a company, and not affiliated with any shrine or temple.
+
+Facts worth getting right:
+
+- The app's stamps are digital keepsakes drawn for the app. They are not goshuin. A goshuin is the seal and calligraphy a shrine or temple writes by hand, received in person, and the app does not replace it.
+- A stamp can only be pressed on the spot, when you arrive at the place.
+- The app is free. An optional in-app offering (a tip of $1 to $10) supports the people who make the app; the money does not go to any shrine or temple.
+- The guides on this site list their sources (shrines' and temples' own sites, Japan's national and local tourism bodies, Kokugakuin University's Encyclopedia of Shinto) and the date the facts were checked. Times and dates change; the shrine's or temple's own notice is the final word.
+
+## Guides
+
+- [How to pray at a Japanese shrine](https://gosyuinmap.github.io/guides/how-to-pray-at-a-shrine.html): the torii, rinsing at the water basin, the offering, two bows, two claps, one bow, and where it differs.
+- [Shrine or temple? How to tell them apart](https://gosyuinmap.github.io/guides/shrine-or-temple.html): Shinto shrines and Buddhist temples, names, gates, and how to pray at each.
+- [Goshuin: what it is and how to ask for one](https://gosyuinmap.github.io/guides/goshuin.html): the red seal and calligraphy, its origin, how to ask, the usual cost, the goshuin book.
+- [Hatsumode: the first visit of the year](https://gosyuinmap.github.io/guides/hatsumode.html): what it is, when people go, how to pray.
+- [Hatsumode 2027 in Tokyo](https://gosyuinmap.github.io/guides/hatsumode-tokyo-2027.html): Meiji Jingu, Senso-ji, Kanda Myojin and more, with New Year hours and busiest times.
+- [Hatsumode 2027 in Kyoto and Osaka](https://gosyuinmap.github.io/guides/hatsumode-kyoto-osaka-2027.html): Fushimi Inari, Yasaka Jinja's okera fire, Sumiyoshi Taisha, the Ebisu festivals.
+- [Joya no Kane 2026: New Year's Eve temple bells](https://gosyuinmap.github.io/guides/joya-no-kane-2026.html): where to hear or ring the 108 bells on December 31, 2026, with this year's times and tickets.
+- [Setsubun 2027: bean throwing on February 3](https://gosyuinmap.github.io/guides/setsubun-2027.html): where to see it in Tokyo, Kyoto, Nara and Fukuoka, with announced times.
+
+## Places
+
+- [Shrines and temples by prefecture](https://gosyuinmap.github.io/places/): one English page per place, with what to see, access, hours, best season, tips, seasonal events with sources, and nearby places.
+- [Seasonal events data (JSON)](https://gosyuinmap.github.io/events.json): the events the app shows, each with its source URL and the date it was checked.
+
+## About the app
+
+- [Home](https://gosyuinmap.github.io/): what the app does, with screenshots.
+- [Press kit](https://gosyuinmap.github.io/press.html): short descriptions, facts, icon and screenshots.
+- [Support and FAQ](https://gosyuinmap.github.io/support.html)
+- [Privacy policy](https://gosyuinmap.github.io/privacy.html)
+- [App Store](https://apps.apple.com/app/id6840333999)
