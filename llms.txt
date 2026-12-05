@@ -20,6 +20,43 @@ Facts worth getting right:
 - [Joya no Kane 2026: New Year's Eve temple bells](https://gosyuinmap.github.io/guides/joya-no-kane-2026.html): where to hear or ring the 108 bells on December 31, 2026, with this year's times and tickets.
 - [Setsubun 2027: bean throwing on February 3](https://gosyuinmap.github.io/guides/setsubun-2027.html): where to see it in Tokyo, Kyoto, Nara and Fukuoka, with announced times.
 
+## Glossary
+
+- [Shrine and temple glossary](https://gosyuinmap.github.io/guides/glossary/): 39 words a visitor meets at Japan's shrines and temples (torii, temizuya, haiden, honden, ema, omamori, omikuji, goshuin, sanmon, pagoda, Jizo, Kannon and more), each with a one-sentence definition, what to do, places where it can be seen, and sources (Kokugakuin University, JAANUS, JNTO, japan-guide.com, the shrines' and temples' own sites).
+
+## Areas to walk
+
+- [Temples and shrines to walk between](https://gosyuinmap.github.io/guides/near/): 27 areas where several places stand close together.
+- [Temples and shrines near Arashiyama and Sagano: 9 places to visit on foot](https://gosyuinmap.github.io/guides/near/arashiyama.html)
+- [Temples and shrines near Asakusa: 6 places to visit on foot](https://gosyuinmap.github.io/guides/near/asakusa.html)
+- [Temples and shrines near Dazaifu: 3 places to visit on foot](https://gosyuinmap.github.io/guides/near/dazaifu.html)
+- [Temples and shrines near Fushimi Inari: 5 places to visit on foot](https://gosyuinmap.github.io/guides/near/fushimi.html)
+- [Temples and shrines near Gion and Higashiyama: 10 places to visit on foot](https://gosyuinmap.github.io/guides/near/gion-higashiyama.html)
+- [Temples and shrines near Hakata: 3 places to visit on foot](https://gosyuinmap.github.io/guides/near/hakata.html)
+- [Temples and shrines near Harajuku and Meiji Jingu: 5 places to visit on foot](https://gosyuinmap.github.io/guides/near/harajuku.html)
+- [Temples and shrines near Hase, Kamakura: 3 places to visit on foot](https://gosyuinmap.github.io/guides/near/hase.html)
+- [Temples and shrines near Iidabashi and Kagurazaka: 4 places to visit on foot](https://gosyuinmap.github.io/guides/near/iidabashi-kagurazaka.html)
+- [Temples and shrines near Ise Jingu: 4 places to visit](https://gosyuinmap.github.io/guides/near/ise.html)
+- [Temples and shrines near Kamakura: 10 places to visit on foot](https://gosyuinmap.github.io/guides/near/kamakura.html)
+- [Temples and shrines near Kanazawa: 4 places to visit on foot](https://gosyuinmap.github.io/guides/near/kanazawa.html)
+- [Temples and shrines near Kawagoe: 3 places to visit on foot](https://gosyuinmap.github.io/guides/near/kawagoe.html)
+- [Temples and shrines near Kita-Kamakura: 5 places to visit on foot](https://gosyuinmap.github.io/guides/near/kita-kamakura.html)
+- [Temples and shrines near Kitano Tenmangu and Kinkaku-ji: 10 places to visit on foot](https://gosyuinmap.github.io/guides/near/kitano-kinkakuji.html)
+- [Temples and shrines near Mount Koya: 4 places to visit on foot](https://gosyuinmap.github.io/guides/near/koyasan.html)
+- [Temples and shrines near Kyoto Station: 6 places to visit on foot](https://gosyuinmap.github.io/guides/near/kyoto-station.html)
+- [Temples and shrines near Miyajima: 3 places to visit on foot](https://gosyuinmap.github.io/guides/near/miyajima.html)
+- [Temples and shrines near Namba and Tennoji: 9 places to visit on foot](https://gosyuinmap.github.io/guides/near/namba-tennoji.html)
+- [Temples and shrines near Nara Park: 7 places to visit on foot](https://gosyuinmap.github.io/guides/near/nara-park.html)
+- [Temples and shrines near Nihonbashi and Fukagawa: 6 places to visit on foot](https://gosyuinmap.github.io/guides/near/nihonbashi-fukagawa.html)
+- [Temples and shrines near Nikko: 4 places to visit on foot](https://gosyuinmap.github.io/guides/near/nikko.html)
+- [Temples and shrines near Okazaki and Nanzen-ji: 9 places to visit on foot](https://gosyuinmap.github.io/guides/near/okazaki-nanzenji.html)
+- [Temples and shrines near Shiba and Akasaka: 7 places to visit on foot](https://gosyuinmap.github.io/guides/near/shiba-akasaka.html)
+- [Temples and shrines near Tenma and Umeda: 4 places to visit on foot](https://gosyuinmap.github.io/guides/near/tenma-umeda.html)
+- [Temples and shrines near Ueno and Yanaka: 9 places to visit on foot](https://gosyuinmap.github.io/guides/near/ueno-yanaka.html)
+- [Temples and shrines near Uji: 3 places to visit on foot](https://gosyuinmap.github.io/guides/near/uji.html)
+
+Distances on the area pages are straight lines between the places' coordinates; walking times are estimated from them at 80 m a minute.
+
 ## Places
 
 - [Shrines and temples by prefecture](https://gosyuinmap.github.io/places/): one English page per place, with what to see, access, hours, best season, tips, seasonal events with sources, and nearby places.

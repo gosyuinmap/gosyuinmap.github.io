@@ -341,3 +341,21 @@ p { margin: 0; }
 .doc dl.facts-list dt { font-weight: 700; }
 .doc dl.facts-list dd { margin: 0; color: var(--ink-soft); }
 @media (max-width: 480px) { .doc dl.facts-list { grid-template-columns: 1fr; gap: 2px; } .doc dl.facts-list dd { margin-bottom: 10px; } }
+/* Glossary (guides/glossary/) and area pages (guides/near/), written by scripts/site/glossary_pages.py and area_pages.py. */
+.glossary-list dt { margin-top: 18px; font-weight: 600; font-size: 18px; }
+.glossary-list dt span { font-weight: 400; color: var(--ink-soft); margin-left: 6px; font-size: 16px; }
+.glossary-list dd { margin: 4px 0 0; color: var(--ink-soft); }
+.area-list { list-style: none; padding-left: 0; display: grid; gap: 10px; }
+.doc .area-list li { margin: 0; }
+.area-list a {
+  display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; text-decoration: none; color: var(--ink);
+  background: var(--paper-raised); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px;
+}
+.area-list a:hover { border-color: var(--shu); }
+.area-list img { width: 56px; height: 56px; }
+.area-list b { display: block; line-height: 1.3; }
+.area-list small { display: block; color: var(--ink-soft); font-size: 14px; margin-top: 2px; }
+.area-list em { display: block; font-style: normal; font-size: 15px; margin-top: 4px; }
+.route-list li { margin: 8px 0; }
+.route-list .leg { display: block; font-size: 14px; color: var(--ink-soft); }
+.doc .place-near, .doc .place-grid, .doc .place-events, .doc .area-list { padding-left: 0; }
