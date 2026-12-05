@@ -12,7 +12,7 @@ GosyuinMap の公開用ページ一式（静的サイト）
   guides/         Google 検索の入口になる英語のガイド記事（2026-12-02）。index.html が一覧、how-to-pray-at-a-shrine.html、
                   hatsumode.html、shrine-or-temple.html。事実は寺社の公式、國學院大學、観光庁と JNTO などで確かめ、出典は各記事の末尾。
                   App Store へのリンクは ct=site_guide_<slug>。各頁に canonical、OG、構造化データ（Article）。直すときは頁の HTML を直接直す
-  places/         寺社ごとの英語の頁（2026-12-04、379 頁と index.html）。scripts/site/place_pages.py が書く。手で直さず、
+  places/         寺社ごとの英語の頁（2026-12-05、460 頁と index.html）。scripts/site/place_pages.py が書く。手で直さず、
                   アプリのデータ（ShrineData_*.swift、shrine_images.json、seasonal_events.json）を直してから再生成する。
                   写真は Commons の 960 px の縮小を一度だけ取得して 800 px の WebP にし、サイトから配る（他所から読み込まない）。
                   App Store へのリンクは ct=place_<slug>（40 字まで）、一覧は ct=site_places_index。sitemap.xml の末尾に全 URL
@@ -75,5 +75,5 @@ GosyuinMap の公開用ページ一式（静的サイト）
   末尾の「掲載手順」の囲みを外したことだけ。ポリシーを改めるときは、元のファイルとこのページの両方を直す。
 - 「App Store からダウンロード」のボタンは Apple の黒いバッジに似せて CSS と SVG で描いたもの（公式の画像はダウンロードが
   必要なので入れていない）。公開後は https://tools.applemediaservices.com/ から公式バッジを取得して差し替えるのが望ましい。
-- ページの文面は appstore/APP_STORE_METADATA.md の掲載文と同じ事実（379 か所、約 150 m、iOS 26 以降、英語、登録と広告なし）に
+- ページの文面は appstore/APP_STORE_METADATA.md の掲載文と同じ事実（460 か所、約 150 m、iOS 26 以降、英語、登録と広告なし）に
   揃えてある。どれかが変わったら両方を直す。

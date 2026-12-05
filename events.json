@@ -1047,22 +1047,12 @@
       "ja": "除夜の鐘"
     },
     "line": {
-      "en": "Watch only, about 10:20pm to 12:15am. Tickets ¥3,000, sold Dec 7-24.",
-      "ja": "見学のみ。22時20分ごろ〜翌0時15分ごろ。拝観券は3,000円で、12月7日〜24日に販売します。"
+      "en": "Watch only. Tickets ¥3,000: online until Dec 24, at the temple Dec 7-24.",
+      "ja": "見学のみ。拝観券は3,000円で、ウェブの事前申込は12月24日まで、寺の窓口では12月7日〜24日に販売します。"
     },
     "popular": false,
     "source": "https://www.chion-in.or.jp/special/joya",
-    "checked": "2026-12-02",
-    "times": [
-      {
-        "label": {
-          "en": "Bell",
-          "ja": "除夜の鐘"
-        },
-        "at": "2026-12-31T22:20:00+09:00",
-        "until": "2027-01-01T00:15:00+09:00"
-      }
-    ]
+    "checked": "2026-12-05"
   },
   {
     "id": "chion-in-joya-rehearsal-2026",
@@ -2680,5 +2670,382 @@
     "popular": false,
     "source": "https://www.todaiji.or.jp/annual/event/",
     "checked": "2026-12-02"
+  },
+  {
+    "id": "iwashimizu-hachimangu-setsubun-2027",
+    "slots": [
+      583
+    ],
+    "kind": "ritual",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "title": {
+      "en": "Setsubun Oni-yarai",
+      "ja": "鬼やらい神事"
+    },
+    "line": {
+      "en": "Usually peach-wood bows drive out oni, then beans for all.",
+      "ja": "例年、桃の弓と剣で鬼を払い、参拝者にも福豆。"
+    },
+    "popular": false,
+    "source": "https://iwashimizu.or.jp/event/schedule_detail.html?m=2",
+    "checked": "2026-12-03",
+    "times": [
+      {
+        "label": {
+          "en": "Yudate rite",
+          "ja": "湯立神事"
+        },
+        "at": "2027-01-31T12:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Oni-yarai",
+          "ja": "鬼やらい神事"
+        },
+        "at": "2027-01-31T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nishiarai-daishi-ume-2027",
+    "slots": [
+      402
+    ],
+    "kind": "bloom",
+    "start": "2027-02-01",
+    "end": "2027-02-28",
+    "title": {
+      "en": "Plum blossoms",
+      "ja": "梅"
+    },
+    "line": {
+      "en": "Usually in full bloom in mid-February, over 20 kinds of plum.",
+      "ja": "例年2月中旬に満開。紅白20種類以上の梅が咲きます。"
+    },
+    "popular": false,
+    "source": "https://www.nishiaraidaishi.or.jp/event-seasons/",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "mibu-dera-setsubun-2027",
+    "slots": [
+      346
+    ],
+    "kind": "ritual",
+    "start": "2027-02-02",
+    "end": "2027-02-04",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Usually clay plates smashed and a free kyogen play, from 17:00.",
+      "ja": "例年、炮烙割りと壬生狂言「節分」の無料公開（17時から）。"
+    },
+    "popular": false,
+    "source": "https://www.mibudera.com/setsubune.html",
+    "checked": "2026-12-03",
+    "times": [
+      {
+        "label": {
+          "en": "Yamabushi procession",
+          "ja": "山伏の練り供養"
+        },
+        "at": "2027-02-02T13:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Goma fire rite",
+          "ja": "大護摩祈祷"
+        },
+        "at": "2027-02-02T14:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Kyogen play Setsubun",
+          "ja": "壬生狂言「節分」"
+        },
+        "at": "2027-02-03T17:00:00+09:00",
+        "until": "2027-02-03T21:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shogo-in-setsubun-2027",
+    "slots": [
+      579
+    ],
+    "kind": "ritual",
+    "start": "2027-02-02",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分会"
+    },
+    "line": {
+      "en": "Usually oni repent and throw beans; yamabushi fire rite.",
+      "ja": "例年、改心した鬼も豆まきに。山伏の大護摩供。"
+    },
+    "popular": false,
+    "source": "https://www.shogoin.or.jp/annual/setubune/",
+    "checked": "2026-12-03",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "yoshida-jinja-setsubun-2027",
+    "slots": [
+      577
+    ],
+    "kind": "festival",
+    "start": "2027-02-02",
+    "end": "2027-02-04",
+    "title": {
+      "en": "Setsubun Festival",
+      "ja": "節分祭"
+    },
+    "line": {
+      "en": "Usually Feb 2 to 4: oni chased out, a fire for old talismans.",
+      "ja": "例年2月2日から4日。鬼やらいと、古いお札を焚く火炉祭。"
+    },
+    "popular": false,
+    "source": "https://www.yoshidajinja.com/setubunsai.htm",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "daihoon-ji-setsubun-2027",
+    "slots": [
+      581
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun (Okame)",
+      "ja": "おかめ福節分会"
+    },
+    "line": {
+      "en": "Oni chased out the old way, then beans thrown for luck.",
+      "ja": "古式の鬼追いの儀のあと、福豆まき。"
+    },
+    "popular": false,
+    "source": "https://daihoonji.jp/annual-events",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "jonan-gu-setsubun-2027",
+    "slots": [
+      585
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Archery rite and bean scattering on the kagura stage; free beans.",
+      "ja": "神楽殿で弓矢の儀と豆打の儀。観覧自由で、福豆を授かれます。"
+    },
+    "popular": false,
+    "source": "https://www.jonangu.com/festival1.html",
+    "checked": "2026-12-03",
+    "times": [
+      {
+        "label": {
+          "en": "Setsubun rite",
+          "ja": "節分祭"
+        },
+        "at": "2027-02-03T09:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nishiarai-daishi-setsubun-2027",
+    "slots": [
+      402
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Usually bean-throwing and a fire for old daruma dolls on Setsubun.",
+      "ja": "例年、節分の日に豆まきと、だるまのお焚き上げがあります。"
+    },
+    "popular": false,
+    "source": "https://www.nishiaraidaishi.or.jp/event-seasons/",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "rozan-ji-setsubun-2027",
+    "slots": [
+      578
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Usually red, blue and black oni dance, then beans are thrown.",
+      "ja": "例年、赤・青・黒の鬼がおどり、豆がまかれます。"
+    },
+    "popular": false,
+    "source": "https://www7a.biglobe.ne.jp/~rozanji/22setubun.html",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "umenomiya-taisha-plum-2027",
+    "slots": [
+      584
+    ],
+    "kind": "bloom",
+    "start": "2027-02-15",
+    "end": "2027-03-31",
+    "title": {
+      "en": "Plum blossoms",
+      "ja": "梅"
+    },
+    "line": {
+      "en": "About 450 plum trees; early ones mid-Feb to mid-Mar, late ones late Mar.",
+      "ja": "梅は約450本。早咲きは例年2月中旬〜3月中旬、遅咲きは3月下旬に咲きます。"
+    },
+    "popular": false,
+    "source": "http://www.umenomiya.or.jp/sinen/ume.html",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "jonan-gu-shidareume-2027",
+    "slots": [
+      585
+    ],
+    "kind": "festival",
+    "start": "2027-02-18",
+    "end": "2027-03-22",
+    "title": {
+      "en": "Weeping Plum and Camellia Festival",
+      "ja": "しだれ梅と椿まつり"
+    },
+    "line": {
+      "en": "150 weeping plums; usually best late Feb to early Mar.",
+      "ja": "しだれ梅150本。見頃は例年2月下旬〜3月上旬です。"
+    },
+    "popular": false,
+    "source": "https://www.jonangu.com/shidareume.html",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "zuishin-in-ume-2027",
+    "slots": [
+      586
+    ],
+    "kind": "bloom",
+    "start": "2027-03-06",
+    "end": "2027-03-28",
+    "title": {
+      "en": "Ono Plum Garden",
+      "ja": "小野梅園"
+    },
+    "line": {
+      "en": "Late-blooming hanezu plums; usually best mid to late March.",
+      "ja": "遅咲きの「はねずの梅」。見頃は例年3月中旬〜下旬です。"
+    },
+    "popular": false,
+    "source": "https://www.zuishinin.or.jp/2025/12/baien2026/",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "umenomiya-taisha-umeume-2027",
+    "slots": [
+      584
+    ],
+    "kind": "festival",
+    "start": "2027-03-07",
+    "end": "2027-03-07",
+    "title": {
+      "en": "Ume-Ume Matsuri",
+      "ja": "梅・産祭"
+    },
+    "line": {
+      "en": "Usually the first Sunday in March, with free sake and plum juice.",
+      "ja": "例年3月第1日曜。御神酒と神苑の梅の梅ジュースの無料接待があります。"
+    },
+    "popular": false,
+    "source": "http://www.umenomiya.or.jp/maturi/1.html",
+    "checked": "2026-12-03",
+    "times": [
+      {
+        "label": {
+          "en": "Festival rite",
+          "ja": "祭礼"
+        },
+        "at": "2027-03-07T09:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zuishin-in-hanezu-odori-2027",
+    "slots": [
+      586
+    ],
+    "kind": "festival",
+    "start": "2027-03-28",
+    "end": "2027-03-28",
+    "title": {
+      "en": "Hanezu Odori",
+      "ja": "はねず踊り"
+    },
+    "line": {
+      "en": "Usually the last Sunday of March; local girls dance the Komachi legend.",
+      "ja": "例年3月最終日曜。地元の少女たちが小町の伝説を踊ります。"
+    },
+    "popular": false,
+    "source": "https://www.zuishinin.or.jp/hanezuodori/",
+    "checked": "2026-12-03",
+    "times": [
+      {
+        "label": {
+          "en": "Hanezu Odori",
+          "ja": "はねず踊り"
+        },
+        "at": "2027-03-28T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Hanezu Odori",
+          "ja": "はねず踊り"
+        },
+        "at": "2027-03-28T12:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Hanezu Odori",
+          "ja": "はねず踊り"
+        },
+        "at": "2027-03-28T13:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Hanezu Odori",
+          "ja": "はねず踊り"
+        },
+        "at": "2027-03-28T15:00:00+09:00"
+      }
+    ]
   }
 ]
