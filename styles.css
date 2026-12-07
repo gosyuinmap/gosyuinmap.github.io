@@ -61,7 +61,8 @@ p { margin: 0; }
 .site-nav a:hover { color: var(--link); }
 .site-nav a[aria-current="page"] { color: var(--ink); }
 @media (max-width: 560px) {
-  .site-nav { gap: 16px; font-size: 14px; }
+  .site-header .wrap { padding-top: 12px; padding-bottom: 10px; row-gap: 8px; min-height: 0; }
+  .site-nav { gap: 20px; font-size: 14px; margin-left: 0; width: 100%; }
   .site-nav .optional { display: none; }
 }
 
