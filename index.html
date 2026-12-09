@@ -97,6 +97,12 @@ h2{font-size:clamp(32px,9vw,72px)}
 .store small{display:block;font-size:12px;line-height:1.1}
 .store b{display:block;font-size:24px;line-height:1.05;font-weight:600;letter-spacing:-0.02em}
 .store:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.alt{display:inline-block;margin-top:12px;font-size:15px;font-weight:600;color:inherit}
+.join{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:13px;background:var(--sumi);color:#fff;font-weight:700;font-size:17px;text-decoration:none;margin-top:20px}
+.join:focus-visible{outline:3px solid var(--sumi);outline-offset:3px}
+.steps{margin:16px 0 0;padding-left:1.3em;font-size:17px;color:var(--sumi-2);max-width:34em}
+.steps li{margin:6px 0}
+#android{scroll-margin-top:64px}
 .band--washi .store:focus-visible,.band--paper .store:focus-visible{outline-color:var(--sumi)}
 
 /* Phone */
@@ -195,7 +201,8 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
           <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
           <span><small>Download on the</small><b>App Store</b></span>
         </a>
-        <p class="small">Free, no ads. For iPhone.</p>
+        <p class="small">Free, no ads. On iPhone now.</p>
+        <a class="alt" href="#android" data-td-button="hero_android">On Android? Help us test it &rarr;</a>
       </div>
     </div>
     <div class="hero-art">
@@ -270,6 +277,21 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
   </div>
 </section>
 
+<section class="band--washi note" id="android" aria-labelledby="android-h">
+  <div class="inner note-grid">
+    <h2 id="android-h">On Android? Help us test it</h2>
+    <div>
+      <p>GosyuinMap is coming to Android. Before it can go on Google Play, at least 12 people have to try it for 14 days, and we would love you to be one of them. It is free, and you don't have to use it every day.</p>
+      <ol class="steps">
+        <li>Join the tester group with your Google account. Members can't see each other.</li>
+        <li>When the test opens, we post the Google Play link in the group.</li>
+        <li>Install it and keep it for 14 days. Tell us what you think, if you like.</li>
+      </ol>
+      <a class="join" data-td-button="android_section" href="https://groups.google.com/g/gosyuinmap-android-testers">Join the Android test</a>
+    </div>
+  </div>
+</section>
+
 <section class="band--sumi final" aria-labelledby="final">
   <div class="inner">
     <h2 id="final">Start with the shrine down the road</h2>
@@ -279,6 +301,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
         <span><small>Download on the</small><b>App Store</b></span>
       </a>
     </div>
+    <p class="trust">On Android? <a href="#android" style="color:#fff">Help us test it</a>.</p>
     <p class="trust">Free, no ads. Made independently, and not affiliated with any shrine or temple.</p>
   </div>
 </section>
@@ -296,7 +319,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
       <a href="https://www.instagram.com/gosyuinmap/">Instagram</a>
       <a href="https://www.youtube.com/@gosyuinmap">YouTube</a>
     </nav>
-    <p>© 2026 Takumi Yasuda. Apple, iPhone and App Store are trademarks of Apple Inc.</p>
+    <p>© 2026 Takumi Yasuda. Apple, iPhone and App Store are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC.</p>
   </div>
 </footer>
 
@@ -314,6 +337,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
 // docs/marketing/funnel.md. Design: design/lp-redesign/a (owner chose A, 2026-12-04).
 (function(){
   var m=/[?&]ct=([a-z0-9_]{1,40})(?:&|$)/.exec(location.search);
+  if(/Android/i.test(navigator.userAgent)){var g=document.querySelector(".getbar .get");if(g){g.removeAttribute("data-store");g.setAttribute("data-td-button","top_bar_android");g.href="https://groups.google.com/g/gosyuinmap-android-testers";g.textContent="Join test";}}
   if(m) document.querySelectorAll("[data-store]").forEach(function(a){a.href=a.href.replace("ct=site","ct="+m[1]);});
   var bar=document.querySelector(".getbar"), hero=document.querySelector(".hero .store");
   if(bar&&hero&&"IntersectionObserver" in window) new IntersectionObserver(function(e){bar.classList.toggle("on",!e[0].isIntersecting);}).observe(hero);

@@ -7,6 +7,8 @@
 //                       address), ct / utm_source / utm_campaign if present,
 //                       browser language.
 //   web.appstore_click  an App Store link pressed: page and button.
+//   web.android_tester_click  the Android tester group link pressed: page,
+//                       button, the arrival ct.
 //
 // No cookies, no localStorage. A random id lives in sessionStorage only, so
 // it is gone when the tab is closed. Nothing about the visitor is read beyond
@@ -147,8 +149,18 @@ function buttonName(a) {
 // Capture phase, so the signal leaves before the browser starts to navigate.
 // The hashed id is already worked out by the page view, so the request
 // starts within this click, and keepalive lets it finish after the page goes.
+function isAndroidTest(a) {
+  try { return new URL(a.href).hostname === "groups.google.com"; } catch (e) { return false; }
+}
+
 document.addEventListener("click", (event) => {
   const a = event.target.closest && event.target.closest("a[href]");
+  if (a && isAndroidTest(a)) {
+    const payload = { path: pagePath(), button: buttonName(a) };
+    if (arrivalCt) payload.ct = arrivalCt;
+    send("web.android_tester_click", payload);
+    return;
+  }
   if (!a || !isAppStore(a)) return;
   carryCampaign(a);
   const url = new URL(a.href);
