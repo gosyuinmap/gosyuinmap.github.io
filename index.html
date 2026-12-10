@@ -97,12 +97,27 @@ h2{font-size:clamp(32px,9vw,72px)}
 .store small{display:block;font-size:12px;line-height:1.1}
 .store b{display:block;font-size:24px;line-height:1.05;font-weight:600;letter-spacing:-0.02em}
 .store:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.alt{display:inline-block;margin-top:12px;font-size:15px;font-weight:600;color:inherit}
-.join{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:13px;background:var(--sumi);color:#fff;font-weight:700;font-size:17px;text-decoration:none;margin-top:20px}
-.join:focus-visible{outline:3px solid var(--sumi);outline-offset:3px}
-.steps{margin:16px 0 0;padding-left:1.3em;font-size:17px;color:var(--sumi-2);max-width:34em}
-.steps li{margin:6px 0}
-#android{scroll-margin-top:64px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ctas .store,.ctas .droid{min-width:240px;box-sizing:border-box}
+/* The Android button: the App Store badge's size and shape, outlined, so the two read as a pair */
+.droid{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 20px 0 16px;border-radius:13px;color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.75);box-sizing:border-box}
+.droid small{display:block;font-size:12px;line-height:1.1}
+.droid b{display:block;font-size:20px;line-height:1.1;font-weight:600;letter-spacing:-0.01em}
+.droid:hover{background:rgba(255,255,255,.08)}
+.droid:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.droid--solid{background:#fff;color:var(--ai);border-color:#fff}
+.droid--solid:hover{background:#F3ECDD}
+.eyebrow{display:inline-block;margin:0 0 14px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.12);font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.steps{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px;max-width:32em}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:17px;line-height:1.4;color:rgba(255,255,255,.9)}
+.steps li b{color:#fff}
+.steps .n{width:34px;height:34px;border-radius:7px;background:var(--shu);color:#fff;display:grid;place-items:center;font-weight:800;font-size:16px;transform:rotate(-3deg)}
+.droid-note{margin:14px 0 0;font-size:14px;color:rgba(255,255,255,.7)}
+/* An Android phone: thinner corners and a punch-hole camera, so it never reads as the iPhone above */
+.phone--droid{border-radius:30px;padding:6px;background:#2a2a2a}
+.phone--droid img{border-radius:24px}
+.phone--droid::after{content:"";position:absolute;top:14px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#111;box-shadow:0 0 0 2px #2a2a2a}
+#android{scroll-margin-top:56px}
 .band--washi .store:focus-visible,.band--paper .store:focus-visible{outline-color:var(--sumi)}
 
 /* Phone */
@@ -197,12 +212,14 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
       <h1>Press a stamp where you stand</h1>
       <p class="lede">Walk to Japan's shrines and temples. At each one, a woodblock stamp is waiting, and it only works when you're there.</p>
       <div class="cta">
+        <div class="ctas">
         <a class="store" data-store data-td-button="hero" href="https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&amp;ct=site&amp;mt=8">
           <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
           <span><small>Download on the</small><b>App Store</b></span>
         </a>
-        <p class="small">Free, no ads. On iPhone now.</p>
-        <a class="alt" href="#android" data-td-button="hero_android">On Android? Help us test it &rarr;</a>
+          <a class="droid" href="#android" data-td-button="hero_android"><span><small>On Android?</small><b>Join the early test</b></span></a>
+        </div>
+        <p class="small">Free, no ads.</p>
       </div>
     </div>
     <div class="hero-art">
@@ -277,18 +294,23 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
   </div>
 </section>
 
-<section class="band--washi note" id="android" aria-labelledby="android-h">
-  <div class="inner note-grid">
-    <h2 id="android-h">On Android? Help us test it</h2>
+<section class="band band--ai" id="android" aria-labelledby="android-h">
+  <div class="inner split flip">
     <div>
-      <p>GosyuinMap is coming to Android. Before it can go on Google Play, at least 12 people have to try it for 14 days, and we would love you to be one of them. It is free, and you don't have to use it every day.</p>
+      <p class="eyebrow">Android early access</p>
+      <h2 id="android-h">On Android? Be one of the first</h2>
+      <p class="lede">GosyuinMap is coming to Android: the same map, the same book, the same woodblock stamps. Google Play asks for 12 people to try it for 14 days before it can go public. We'd love you to be one of them.</p>
       <ol class="steps">
-        <li>Join the tester group with your Google account. Members can't see each other.</li>
-        <li>When the test opens, we post the Google Play link in the group.</li>
-        <li>Install it and keep it for 14 days. Tell us what you think, if you like.</li>
+        <li><span class="n">1</span><span><b>Join the tester group</b> with your Google account. Members can't see each other.</span></li>
+        <li><span class="n">2</span><span><b>Get the Google Play link</b> in the group when the test opens.</span></li>
+        <li><span class="n">3</span><span><b>Keep it for 14 days.</b> Use it when you like, and tell us what you think.</span></li>
       </ol>
-      <a class="join" data-td-button="android_section" href="https://groups.google.com/g/gosyuinmap-android-testers">Join the Android test</a>
+      <div class="cta" style="margin-top:26px">
+        <a class="droid droid--solid" data-td-button="android_section" href="https://groups.google.com/g/gosyuinmap-android-testers"><span><small>Free, takes a minute</small><b>Join the Android test</b></span></a>
+      </div>
+      <p class="droid-note">We use the group only to send the test link and test news.</p>
     </div>
+    <div class="phone-wrap"><div class="phone phone--droid"><img src="images/lp/android-press.webp" alt="The Android version: a stamp of Meiji Jingu just pressed into the book" width="720" height="1564" loading="lazy"></div></div>
   </div>
 </section>
 
@@ -296,12 +318,14 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
   <div class="inner">
     <h2 id="final">Start with the shrine down the road</h2>
     <div class="cta">
+      <div class="ctas">
       <a class="store" data-store data-td-button="closing" href="https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&amp;ct=site&amp;mt=8">
         <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
         <span><small>Download on the</small><b>App Store</b></span>
       </a>
+        <a class="droid" href="#android" data-td-button="closing_android"><span><small>On Android?</small><b>Join the early test</b></span></a>
+      </div>
     </div>
-    <p class="trust">On Android? <a href="#android" style="color:#fff">Help us test it</a>.</p>
     <p class="trust">Free, no ads. Made independently, and not affiliated with any shrine or temple.</p>
   </div>
 </section>
