@@ -150,7 +150,7 @@ function buttonName(a) {
 // The hashed id is already worked out by the page view, so the request
 // starts within this click, and keepalive lets it finish after the page goes.
 function isAndroidTest(a) {
-  try { return new URL(a.href).hostname === "groups.google.com"; } catch (e) { return false; }
+  try { const u = new URL(a.href); return u.hostname === "groups.google.com" || (u.hostname === "play.google.com" && u.pathname.startsWith("/apps/testing/")); } catch (e) { return false; }
 }
 
 document.addEventListener("click", (event) => {
