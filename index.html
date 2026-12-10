@@ -320,7 +320,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
         <li><span class="n">3</span><span><b>Keep it for 14 days.</b> Use it when you like, and tell us what you think.</span></li>
       </ol>
       <div class="cta" style="margin-top:26px">
-        <a class="join" data-td-button="android_section" href="https://groups.google.com/g/gosyuinmap-android-testers"><svg class="play-logo" width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path fill="#00D7FE" d="M1.2.6 13.4 12.8 1.2 25C.8 24.7.6 24.2.6 23.6V2C.6 1.4.8.9 1.2.6Z"/><path fill="#FFCE00" d="M17.5 16.9 13.4 12.8l4.1-4.1 4.9 2.8c1.4.8 1.4 2.1 0 2.9Z"/><path fill="#FF3A44" d="M17.5 16.9 13.4 12.8 1.2 25c.5.5 1.2.5 2.1 0Z"/><path fill="#00F076" d="M17.5 8.7 3.3.6C2.4.1 1.7.1 1.2.6l12.2 12.2Z"/></svg>Join the Android test</a>
+        <a class="join" data-td-button="android_section" href="https://groups.google.com/g/gosyuinmap-android-testers/about"><svg class="play-logo" width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path fill="#00D7FE" d="M1.2.6 13.4 12.8 1.2 25C.8 24.7.6 24.2.6 23.6V2C.6 1.4.8.9 1.2.6Z"/><path fill="#FFCE00" d="M17.5 16.9 13.4 12.8l4.1-4.1 4.9 2.8c1.4.8 1.4 2.1 0 2.9Z"/><path fill="#FF3A44" d="M17.5 16.9 13.4 12.8 1.2 25c.5.5 1.2.5 2.1 0Z"/><path fill="#00F076" d="M17.5 8.7 3.3.6C2.4.1 1.7.1 1.2.6l12.2 12.2Z"/></svg>Join the Android test</a>
       </div>
       <p class="droid-note">We use the group only to send the test link and test news.</p>
     </div>
@@ -379,7 +379,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
 // docs/marketing/funnel.md. Design: design/lp-redesign/a (owner chose A, 2026-12-04).
 (function(){
   var m=/[?&]ct=([a-z0-9_]{1,40})(?:&|$)/.exec(location.search);
-  if(/Android/i.test(navigator.userAgent)){var g=document.querySelector(".getbar .get");if(g){g.removeAttribute("data-store");g.setAttribute("data-td-button","top_bar_android");g.href="https://groups.google.com/g/gosyuinmap-android-testers";g.textContent="Join test";}}
+  if(/Android/i.test(navigator.userAgent)){var g=document.querySelector(".getbar .get");if(g){g.removeAttribute("data-store");g.setAttribute("data-td-button","top_bar_android");g.href="https://groups.google.com/g/gosyuinmap-android-testers/about";g.textContent="Join test";}}
   if(m) document.querySelectorAll("[data-store]").forEach(function(a){a.href=a.href.replace("ct=site","ct="+m[1]);});
   var bar=document.querySelector(".getbar"), hero=document.querySelector(".hero .store");
   if(bar&&hero&&"IntersectionObserver" in window) new IntersectionObserver(function(e){bar.classList.toggle("on",!e[0].isIntersecting);}).observe(hero);
