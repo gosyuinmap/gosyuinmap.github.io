@@ -35,6 +35,7 @@ Facts worth getting right:
 - [Where to buy a goshuin book (goshuincho)](https://gosyuinmap.github.io/guides/goshuin-book-where-to-buy.html): shrine and temple offices, the usual price, limited editions, what to do without a book.
 - [How to read a goshuin](https://gosyuinmap.github.io/guides/how-to-read-a-goshuin.html): the large red stamp, the brush writing, the date and hohai, and why designs differ.
 - [Goshuin etiquette](https://gosyuinmap.github.io/guides/goshuin-etiquette.html): pray first, ask at the office with your book open, pay the set amount, no other stamps in the book.
+- [Goshuin vs omamori](https://gosyuinmap.github.io/guides/goshuin-vs-omamori.html): a goshuin is a stamp and calligraphy written in your book as a record of the visit; an omamori is a charm you carry; where to get each.
 
 ## Glossary
 
