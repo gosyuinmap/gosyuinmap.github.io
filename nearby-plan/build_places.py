@@ -27,7 +27,7 @@ import argparse, json, math, os, sys, time, urllib.parse, urllib.request
 
 UA = "GosyuinMap-data-build/1.0 (https://gosyuinmap.github.io/)"
 OVERPASS = "https://overpass-api.de/api/interpreter"
-WIKIDATA = "https://www.wikidata.org/w/api.php"
+WIKIDATA = "https://query.wikidata.org/sparql"
 
 PREFS = ["Hokkaido","Aomori","Iwate","Miyagi","Akita","Yamagata","Fukushima","Ibaraki","Tochigi",
  "Gunma","Saitama","Chiba","Tokyo","Kanagawa","Niigata","Toyama","Ishikawa","Fukui","Yamanashi",
@@ -37,7 +37,11 @@ PREFS = ["Hokkaido","Aomori","Iwate","Miyagi","Akita","Yamagata","Fukushima","Ib
 
 # Words that mark a sub-shrine, a hall inside a temple, a grave etc. Those are not worth a
 # notification even if they have a wikidata id.
-SKIP_WORDS = ["摂社", "末社", "境内社", "遥拝所", "墓", "御旅所", "社務所", "納骨"]
+# Looked at by hand (2026-12-22). Closed to visitors (inside the Imperial Palace):
+SKIP_IDS = {"Q7797685"}
+# The English name is a district, a gorge or another building, not this place:
+WRONG_NAME = {"Q11528768", "Q9336171", "Q97162781", "Q131925937", "Q113364471"}
+SKIP_WORDS = ["摂社", "末社", "境内社", "遥拝所", "墓", "御旅所", "社務所", "納骨", "御廟", "廟所", "霊廟", "御陵", "天皇陵", "霊園"]
 
 
 def http(url, data=None, tries=4):
@@ -71,20 +75,35 @@ out center tags;"""
 
 
 def wikidata_lookup(qids, cache):
-    path = os.path.join(cache, "wikidata.json")
+    """English label, position, number of Wikipedia languages and whether it still exists,
+    400 items a query."""
+    path = os.path.join(cache, "wikidata-sparql.json")
     got = json.load(open(path)) if os.path.exists(path) else {}
     todo = [q for q in qids if q not in got]
-    for i in range(0, len(todo), 50):
-        batch = todo[i:i + 50]
-        url = WIKIDATA + "?" + urllib.parse.urlencode({
-            "action": "wbgetentities", "ids": "|".join(batch), "props": "labels|sitelinks",
-            "languages": "en|ja", "format": "json"})
-        js = json.loads(http(url))
-        for q, ent in js.get("entities", {}).items():
-            sl = ent.get("sitelinks", {})
-            wikis = [k for k in sl if k.endswith("wiki") and k not in ("commonswiki", "specieswiki")]
-            got[q] = {"en": ent.get("labels", {}).get("en", {}).get("value"),
-                      "langs": len(wikis), "enwiki": "enwiki" in sl}
+    for i in range(0, len(todo), 400):
+        batch = todo[i:i + 400]
+        ids = " ".join("wd:" + q for q in batch)
+
+        def ask(query):
+            js = json.loads(http(WIKIDATA + "?format=json", urllib.parse.urlencode({"query": query}).encode()))
+            for b in js["results"]["bindings"]:
+                row = {k: x["value"] for k, x in b.items()}
+                yield got[row["i"].rsplit("/", 1)[1]], row
+
+        for q in batch:
+            got[q] = {"en": None, "langs": 0, "enwiki": False, "at": None, "closed": False}
+        for item, row in ask("""SELECT ?i ?en ?at ?closed WHERE { VALUES ?i { %s }
+ OPTIONAL { ?i rdfs:label ?en. FILTER(LANG(?en) = "en") }
+ OPTIONAL { ?i wdt:P625 ?at } OPTIONAL { ?i wdt:P576 ?closed } }""" % ids):
+            item["en"] = row.get("en")
+            item["closed"] = "closed" in row
+            if row.get("at", "").startswith("Point("):
+                lon, lat = row["at"][6:-1].split()
+                item["at"] = [float(lat), float(lon)]
+        for item, row in ask("""SELECT ?i ?site WHERE { hint:Query hint:optimizer "None". VALUES ?i { %s }
+ ?a schema:about ?i; schema:isPartOf ?site. FILTER(CONTAINS(STR(?site), ".wikipedia.org")) }""" % ids):
+            item["langs"] += 1
+            item["enwiki"] = item["enwiki"] or row["site"] == "https://en.wikipedia.org/"
         json.dump(got, open(path, "w"), ensure_ascii=False)
         time.sleep(1)
     return got
@@ -112,7 +131,13 @@ def english_name(tags, wd):
 
 def build(elements_by_pref, wd, current, tier):
     seen_qid, out, dropped = {}, [], {"no_name": 0, "sub_or_grave": 0, "in_app": 0, "dupe": 0}
-    for pref, elements in elements_by_pref:
+    # Two places can carry the same wikidata id: the one nearest to its position keeps it.
+    def off(e):
+        at = (wd.get(e.get("tags", {}).get("wikidata", "").split(";")[0].strip()) or {}).get("at")
+        c = e if e.get("lat") else e.get("center", {})
+        return dist_m(c["lat"], c["lon"], *at) if at and c.get("lat") else 1e9
+    rows = sorted(((pref, e) for pref, els in elements_by_pref for e in els), key=lambda r: off(r[1]))
+    for pref, elements in ((pref, [e]) for pref, e in rows):
         for e in elements:
             t = e.get("tags", {})
             lat = e.get("lat") or e.get("center", {}).get("lat")
@@ -121,10 +146,12 @@ def build(elements_by_pref, wd, current, tier):
             if not ja or lat is None:
                 dropped["no_name"] += 1
                 continue
-            if any(w in ja for w in SKIP_WORDS):
+            if any(w in ja for w in SKIP_WORDS) or ja.endswith(("跡", "址")):
                 dropped["sub_or_grave"] += 1
                 continue
-            qid = t.get("wikidata")
+            qid = (t.get("wikidata") or "").split(";")[0].strip() or None
+            if qid and not qid[1:].isdigit():
+                qid = None
             # already one of the 460 curated places? (same Japanese name within 400 m, or anything within 60 m)
             hit = None
             for c in current:
@@ -150,9 +177,28 @@ def build(elements_by_pref, wd, current, tier):
                 "wikidata": qid, "wiki_langs": info["langs"] if info else 0,
                 "enwiki": bool(info and info["enwiki"]),
             })
+    # A wikidata tag is sometimes a general item ("Hachiman shrine") or another place with the
+    # same name. Trust its English name and languages only when its own position is within 1 km;
+    # the same item on places far apart is a general one.
+    for p in out:
+        info = wd.get(p["wikidata"]) or {}
+        at = info.get("at")
+        p["checked"] = bool(at) and dist_m(p["lat"], p["lon"], at[0], at[1]) <= 1000
+        if not p["checked"]:
+            p["wiki_langs"], p["enwiki"] = 0, False
+            if p["name_source"] == "wikidata":
+                p["name"], p["name_source"] = None, None
+    out = [p for p in out if not (wd.get(p["wikidata"]) or {}).get("closed")]
+    for p in out:
+        if p["name"]:
+            p["name"] = " ".join(p["name"].split())
+            japanese = any("\u3040" <= c <= "\u9fff" or "\uff00" <= c <= "\uffef" for c in p["name"])
+            if japanese or p["wikidata"] in WRONG_NAME:
+                p["name"], p["name_source"] = None, None
+    out = [p for p in out if p["wikidata"] not in SKIP_IDS]
     # notify tier: an English name and an article in 2+ Wikipedia languages (or English Wikipedia)
     for p in out:
-        p["notify"] = bool(p["name"]) and (p["enwiki"] or p["wiki_langs"] >= 2)
+        p["notify"] = p.pop("checked") and bool(p["name"]) and (p["enwiki"] or p["wiki_langs"] >= 2)
     out.sort(key=lambda p: (-p["wiki_langs"], p["region"], p["name_ja"]))
     return out, dropped
 
@@ -180,7 +226,7 @@ def main():
             print(f"{name}: {len(js['elements'])}", file=sys.stderr)
             by_pref.append((name, js["elements"]))
 
-    qids = sorted({e["tags"]["wikidata"] for _, els in by_pref for e in els if e.get("tags", {}).get("wikidata")})
+    qids = sorted({e["tags"]["wikidata"] for _, els in by_pref for e in els if e.get("tags", {}).get("wikidata", "")[1:].isdigit()})
     wd = json.load(open(a.wikidata_file)) if a.wikidata_file else wikidata_lookup(qids, cache)
     places, dropped = build(by_pref, wd, current, a.tier)
 

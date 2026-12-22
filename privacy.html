@@ -51,7 +51,7 @@
   <!-- ============ ENGLISH ============ -->
   <h1 id="en">Privacy Policy</h1>
   <p class="meta">GosyuinMap</p>
-  <p class="meta">Last updated: 10 December 2026</p>
+  <p class="meta">Last updated: 22 December 2026</p>
   <p class="lang-jump"><a href="#ja" lang="ja">日本語はこちら</a></p>
 
   <p>GosyuinMap ("the app", "we") is designed with privacy as a first principle.
@@ -77,8 +77,10 @@
     <li>Only if you turn on "Tell me when I'm near a shrine" (it is off until
     you do): to send you a notification when you come near a shrine or temple
     not yet in your stamp book, even when the app is closed. For this the app
-    asks for "Always" location access, and iOS watches the areas around the 15
-    nearest such places on your iPhone (region monitoring). The notification is
+    asks for "Always" location access, and iOS watches the areas around up to 18
+    nearest such places on your iPhone (region monitoring), only while you are in Japan.
+    From version 1.0.11 there are at most 2 notifications a day (you can choose 1, 2 or 3 in
+    the app's Settings) and none between 21:00 and 8:00 Japan time. The notification is
     created on your iPhone; there are no push notifications and nothing is sent
     to us. You can turn it off in the app's Settings or in iOS Settings at any time.</li>
   </ul>
@@ -104,7 +106,7 @@
   copy holds which place it is, when you pressed it, how the seal sat on the
   page (its small offset and tilt) and, if you pressed it during a seasonal
   event such as New Year visits or plum blossom season, which season and year
-  (from version 1.0.4); for the Want to Go list, which places are on
+  (from version 1.0.4), and for a place from the extra list its name (from version 1.0.11); for the Want to Go list, which places are on
   it, when each was added and when the list last changed. It does not hold your
   location, your offering record or your device name. Apple stores this copy
   under your Apple Account. We cannot see or access it, and it never passes
@@ -152,6 +154,11 @@
     location. As with any internet request, Wikimedia sees your IP address.
     Tapping a photo's credit opens its page on Wikimedia Commons in your
     browser. The Wikimedia Foundation's privacy policy applies.</li>
+    <li><strong>More shrines and temples (OpenStreetMap)</strong> (from version
+    1.0.11, iPhone). The smaller pins on the map come from OpenStreetMap
+    (<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>,
+    Open Database License), with some English names from Wikidata. They ship inside the app;
+    no request is made for them.</li>
     <li><strong>Seasonal events (GitHub Pages)</strong> (from version 1.0.3). The
     app ships with a list of seasonal events, such as New Year visits and temple
     bells, and once each time it starts it asks our website
@@ -188,7 +195,9 @@
     <li><strong>Opening a shrine page:</strong> the prefecture of that shrine (its
     region where the app lists fewer than five shrines in the prefecture), how it
     was opened (map, search, catalog, introduction or your Want to Go list), and
-    whether it is already in your book.</li>
+    whether it is already in your book. From version 1.0.11 it also says whether the place is
+    one of our own or from the extra list (OpenStreetMap); for an extra place the
+    prefecture is not sent.</li>
     <li><strong>Walks:</strong> starting one (from a place page, the catalog,
     your Want to Go list or a seasonal story),
     arriving (whether the place was already in your book), and tapping the walk's
@@ -198,7 +207,7 @@
     counted up to 50, whether you pressed or turned the phone over, and whether
     the place was on your Want to Go list, and from version 1.0.4 the season
     it was pressed in, if any: New Year, Setsubun or plum blossom, never the
-    place); a new
+    place); a stamp of an extra place collected (from version 1.0.11, nothing else); a new
     companion joining (which one).</li>
     <li><strong>Sharing:</strong> a stamp picture shared or not (where you started,
     the picture's format, whether it was sent, the kind of app: Instagram,
@@ -219,8 +228,10 @@
     have and whether it was the first, second or third request. iOS or Google Play decides whether it actually appears; we do not learn whether you rated.</li>
     <li><strong>Nearby notifications:</strong> your answer when turning them on
     and where; turning them off (in the app or in iOS Settings); one sent
-    (roughly how many stamps you have); one opened (roughly how many minutes
-    later); a stamp collected within ten minutes of one (whether it was
+    (roughly how many stamps you have, and from version 1.0.11 whether the place is one of our
+    own or from the extra list, never which place); one opened (roughly how many minutes
+    later); one held back (because you were moving fast, had chosen "Not today" or had
+    reached the daily limit); "Not today" chosen; a stamp collected within ten minutes of one (whether it was
     opened).</li>
     <li><strong>Offerings:</strong> the offering page or Support page shown
     (where, roughly how many stamps you have, and whether it was the first,
@@ -290,7 +301,7 @@
   <!-- ============ 日本語 ============ -->
   <h1 lang="ja" id="ja">プライバシーポリシー</h1>
   <p class="meta" lang="ja">御朱印マップ（GosyuinMap）</p>
-  <p class="meta" lang="ja">最終更新日：2026年12月10日</p>
+  <p class="meta" lang="ja">最終更新日：2026年12月22日</p>
 
   <p lang="ja">御朱印マップ（以下「本アプリ」）は、プライバシーをいちばんに考えて作っています。
   本ポリシーでは、本アプリが使うデータとその扱いを説明します。要点は次のとおりです。
@@ -310,7 +321,8 @@
     <li>神社やお寺に着いたときに、デジタルのスタンプを集められるようにするため。</li>
     <li>「神社の近くに来たら知らせる」をオンにした場合だけ（オンにするまでは使いません）：アプリを閉じていても、
     まだスタンプ帳にない神社やお寺の近くに来たときにお知らせするため。このために「常に」の位置情報の許可をお願いし、
-    そうした場所のうち近くの15か所の周りを、iOS が iPhone の中で見守ります（領域の監視）。お知らせは iPhone の中で作られ、プッシュ通知は使わず、
+    そうした場所のうち近くの最大18か所の周りを、日本にいる間だけ、iOS が iPhone の中で見守ります（領域の監視）。
+    バージョン1.0.11からは、お知らせは1日2回まで（アプリの設定で1回、2回、3回から選べます）で、日本時間の21時から8時までは届きません。お知らせは iPhone の中で作られ、プッシュ通知は使わず、
     当方には何も送られません。アプリの設定か iOS の設定で、いつでもオフにできます。</li>
   </ul>
   <p lang="ja"><strong>Android 版では</strong>、位置情報の「アプリの使用中のみ許可」（正確な位置）をお願いします。「神社の近くに来たら知らせる」をオンにしたときだけ、アプリを閉じているときや使っていないときもお知らせできるよう「常に許可」（バックグラウンドの位置情報）をお願いします。Android 版では、近くの15か所の周りを、スマホの中の Google Play 開発者サービスが見守ります（ジオフェンス）。お知らせはスマホの中で作られ、当方には何も送られません。道案内の間は進み具合を消えない通知で表示し、案内が終わるまで画面が消えていても位置情報を読みます。</p>
@@ -323,7 +335,7 @@
   <p lang="ja"><strong>iCloud へのバックアップ</strong>（バージョン1.0.3から）。iCloud にサインインしている場合は、
   スタンプの一覧と行きたいリストのコピーを、ご自身の iCloud にも置きます（Apple の iCloud キーバリューストレージを使います）。
   アプリを入れ直したときや iPhone を替えたときに、元に戻せるようにするためです。コピーに入るのは、スタンプについては
-  どの場所か、押した日時、印がページにどう押されたか（わずかなずれと傾き）、初詣や梅の季節など季節の行事の期間に押した場合はその季節と年（バージョン1.0.4から）、行きたいリストについてはどの場所が入っているか、
+  どの場所か、押した日時、印がページにどう押されたか（わずかなずれと傾き）、初詣や梅の季節など季節の行事の期間に押した場合はその季節と年（バージョン1.0.4から）、追加の場所ではその名前（バージョン1.0.11から）、行きたいリストについてはどの場所が入っているか、
   それぞれを足した日時、リストを最後に変えた日時です。位置情報、応援の記録、端末の名前は入りません。
   このコピーは Apple がお使いの Apple アカウントのもとで保管します。当方は見ることも取り出すこともできず、当方を経由することもありません。
   バックアップは、オフにしない限りオンのままです。オフにするには、「スタンプ帳」タブ、歯車のアイコン、「バックアップ」の
@@ -355,6 +367,9 @@
     ほかのインターネット通信と同じく、Wikimedia には IP アドレスが伝わります。
     写真のクレジットをタップすると、Wikimedia Commons のその写真のページがブラウザで開きます。
     ウィキメディア財団のプライバシーポリシーが適用されます。</li>
+    <li><strong>そのほかの神社とお寺（OpenStreetMap）</strong>（バージョン1.0.11から、iPhone 版）。地図の小さなピンは OpenStreetMap の情報です
+    （<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>、Open Database License）。英語名の一部は Wikidata によります。
+    アプリの中に入っていて、このための通信はしません。</li>
     <li><strong>季節の行事（GitHub Pages）</strong>（バージョン1.0.3から）。本アプリには初詣や除夜の鐘など季節の行事の一覧が入っていて、
     起動のたびに1回、当方の Web サイト（gosyuinmap.github.io、GitHub Pages で公開）にその一覧の最新版を取りに行きます。
     アプリを更新しなくても日付を直せるようにするためです。ファイルを1つ受け取るだけの素のリクエストで、クッキー、識別子、位置情報、スタンプに関する情報は何も送りません。
@@ -374,15 +389,15 @@
     <li><strong>アプリを開いた</strong>（1日1回まで）：おおよそのスタンプ数（0、1、2〜4、5〜9、10〜24、25以上）、行きたいリストのおおよその件数（0、1、2〜4、5〜9、10以上）、位置情報を許可しているか、端末の言語（2文字）。</li>
     <li><strong>初回案内：</strong>始まったこと、表示された各段、練習の押印（長押ししたか、ボタンか端末を伏せたか）、「日本にいる」か「旅行の計画中」かと、アプリの一覧から選んだ街、そのあとの地図の開き方、どの段でどう抜けたかと、かかったおおよその時間。</li>
     <li><strong>位置情報の確認への答え：</strong>許可したかどうか、初回案内の途中だったか。</li>
-    <li><strong>神社のページを開いた：</strong>その神社の都道府県（アプリに入っている神社がその県に5か所未満なら地方）、開き方（地図、検索、一覧、初回案内、行きたいリスト）、すでにスタンプ帳にあるか。</li>
+    <li><strong>神社のページを開いた：</strong>その神社の都道府県（アプリに入っている神社がその県に5か所未満なら地方）、開き方（地図、検索、一覧、初回案内、行きたいリスト）、すでにスタンプ帳にあるか。バージョン1.0.11からは、当方が選んだ場所か、追加の場所（OpenStreetMap）かも付きます。追加の場所では都道府県は送りません。</li>
     <li><strong>道案内：</strong>始めた（場所のページ、一覧、行きたいリスト、季節の読み物のどこからか）、着いた（すでにスタンプ帳にあったか）、ロック画面の案内のカード（Android 版では通知）を押した（歩いている途中か、着いたあとか）。</li>
-    <li><strong>スタンプ：</strong>お誘いが出た（何がきっかけか、おおよそのスタンプ数）、集めた（いま何個目か。50まで数えます。押したか端末を伏せたか、その場所が行きたいリストにあったか。バージョン1.0.4からは、季節の行事の期間に押した場合にその季節（初詣、節分、梅）も付きます。どの場所かは入りません）、新しいおともが加わった（どのおともか）。</li>
+    <li><strong>スタンプ：</strong>お誘いが出た（何がきっかけか、おおよそのスタンプ数）、集めた（いま何個目か。50まで数えます。押したか端末を伏せたか、その場所が行きたいリストにあったか。バージョン1.0.4からは、季節の行事の期間に押した場合にその季節（初詣、節分、梅）も付きます。どの場所かは入りません）、追加の場所のスタンプを集めた（バージョン1.0.11から。ほかには何も付きません）、新しいおともが加わった（どのおともか）。</li>
     <li><strong>共有：</strong>スタンプの画像を共有した・しなかった（どこから始めたか、画像の形、送ったか、共有先のアプリの種類：Instagram、Snapchat、LINE、X、Threads、メッセージ、画像を保存、その他、画像の2つの見た目のどちらか）、リンクをコピーした（どこで）。</li>
     <li><strong>ガイド：</strong>開いたガイドの記事。</li>
     <li><strong>行きたいリスト</strong>（バージョン1.0.2から）：場所を足した・外した（場所のページ、まだの場所、検索、リストのどこからか）、リストを開いた（検索から、または日本から遠いときに出るカードから）。それぞれにリストのおおよその件数が付きます。どの場所かは入りません。</li>
     <li><strong>季節の読み物</strong>（バージョン1.0.3から）：地図に出る1行の季節のお知らせが出た・押された・閉じられた、季節の読み物を開いた（地図のお知らせ、「知る」タブ、検索のどこからか）、読み物から場所へ歩き始めた。どれも付くのはどの読み物か（たとえば初詣）だけで、どの場所かは入りません。</li>
     <li><strong>評価のお願い</strong>（バージョン1.0.3から）：評価のお願いを出すよう iOS または Google Play に頼んだこと。おおよそのスタンプ数と、1回目・2回目・3回目のどれかが付きます。実際に出すかどうかは iOS や Google Play が決めるため、評価していただいたかどうかは当方にはわかりません。</li>
-    <li><strong>近くのお知らせ：</strong>オンにするときの答えとその場所、オフにした（アプリか iOS の設定か）、お知らせを送った（おおよそのスタンプ数）、お知らせを開いた（おおよそ何分後か）、お知らせから10分以内にスタンプを集めた（お知らせを開いたか）。</li>
+    <li><strong>近くのお知らせ：</strong>オンにするときの答えとその場所、オフにした（アプリか iOS の設定か）、お知らせを送った（おおよそのスタンプ数。バージョン1.0.11からは、当方が選んだ場所か追加の場所かも付きます。どの場所かは入りません）、お知らせを見送った（速く移動していた、「今日はもういい」を選んでいた、1日の上限に達した、のどれか）、「今日はもういい」を選んだ、お知らせを開いた（おおよそ何分後か）、お知らせから10分以内にスタンプを集めた（お知らせを開いたか）。</li>
     <li><strong>応援：</strong>スタンプのあとの応援のページか「GosyuinMap を応援」のページが出た（どこで、おおよそのスタンプ数、1回目・2回目・3回目のお願いか）、「GosyuinMap を応援」のページへの入口が出た・押された（どの入口か、おおよそのスタンプ数、すでに応援してくださった方か）、購入を始めた・完了した・完了しなかった（どこで、1、2〜3、4〜5、6〜10回分というおおまかな区分、「ほか」で選んだか、取り消し・承認待ち・失敗のどれか、完了したものはアプリの中か後からか、何回目か）、応援せずにページを離れた（「今はしない」「今後表示しない」、下に払って閉じた、のどれかと、おおよそのスタンプ数）、購入の復元（結果）、選んだ印の仕上げ。金額、通貨、支払いの情報は送りません。</li>
     <li><strong>デザインの比較：</strong>共有画像の2つの見た目のどちらが端末に割り当てられたか。</li>
   </ul>
