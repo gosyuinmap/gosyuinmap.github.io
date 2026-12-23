@@ -1,0 +1,3 @@
+places-extra.json and places-stamped.json contain information from OpenStreetMap, which is
+made available under the Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+© OpenStreetMap contributors. English names partly from Wikidata (CC0).

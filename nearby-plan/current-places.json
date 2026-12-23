@@ -1,0 +1,6833 @@
+[
+{
+"slug": "naritasan-shinshoji",
+"name": "Naritasan Shinshoji",
+"name_ja": "成田山新勝寺",
+"kind": "temple",
+"lat": 35.78603,
+"lon": 140.31833,
+"slot": 85
+},
+{
+"slug": "katori-jingu",
+"name": "Katori Jingu",
+"name_ja": "香取神宮",
+"kind": "shrine",
+"lat": 35.88611,
+"lon": 140.52889,
+"slot": 86
+},
+{
+"slug": "sogo-reido-tosho-ji",
+"name": "Sogo Reido (Tosho-ji)",
+"name_ja": "宗吾霊堂 東勝寺",
+"kind": "temple",
+"lat": 35.76153,
+"lon": 140.27958,
+"slot": 746
+},
+{
+"slug": "awa-jinja",
+"name": "Awa Jinja",
+"name_ja": "安房神社",
+"kind": "shrine",
+"lat": 34.92244,
+"lon": 139.83674,
+"slot": 87
+},
+{
+"slug": "tamasaki-jinja",
+"name": "Tamasaki Jinja",
+"name_ja": "玉前神社",
+"kind": "shrine",
+"lat": 35.37604,
+"lon": 140.36049,
+"slot": 94
+},
+{
+"slug": "nihon-ji-nokogiriyama",
+"name": "Nihon-ji (Nokogiriyama)",
+"name_ja": "日本寺",
+"kind": "temple",
+"lat": 35.15641,
+"lon": 139.83211,
+"slot": 95
+},
+{
+"slug": "tanjoji",
+"name": "Tanjoji",
+"name_ja": "誕生寺",
+"kind": "temple",
+"lat": 35.118,
+"lon": 140.1986,
+"slot": 96
+},
+{
+"slug": "chiba-jinja",
+"name": "Chiba Jinja",
+"name_ja": "千葉神社",
+"kind": "shrine",
+"lat": 35.61181,
+"lon": 140.12383,
+"slot": 88
+},
+{
+"slug": "inage-sengen-jinja",
+"name": "Inage Sengen Jinja",
+"name_ja": "稲毛浅間神社",
+"kind": "shrine",
+"lat": 35.6366,
+"lon": 140.0824,
+"slot": 91
+},
+{
+"slug": "kemigawa-jinja",
+"name": "Kemigawa Jinja",
+"name_ja": "検見川神社",
+"kind": "shrine",
+"lat": 35.65351,
+"lon": 140.06627,
+"slot": 100
+},
+{
+"slug": "katsushika-hachimangu",
+"name": "Katsushika Hachimangu",
+"name_ja": "葛飾八幡宮",
+"kind": "shrine",
+"lat": 35.7241,
+"lon": 139.93083,
+"slot": 89
+},
+{
+"slug": "nakayama-hokekyoji",
+"name": "Nakayama Hokekyoji",
+"name_ja": "法華経寺",
+"kind": "temple",
+"lat": 35.72083,
+"lon": 139.94927,
+"slot": 90
+},
+{
+"slug": "mamasan-guho-ji",
+"name": "Mamasan Guho-ji",
+"name_ja": "弘法寺",
+"kind": "temple",
+"lat": 35.73988,
+"lon": 139.90785,
+"slot": 97
+},
+{
+"slug": "funabashi-daijingu",
+"name": "Funabashi Daijingu",
+"name_ja": "船橋大神宮",
+"kind": "shrine",
+"lat": 35.69622,
+"lon": 139.99299,
+"slot": 92
+},
+{
+"slug": "matsudo-jinja",
+"name": "Matsudo Jinja",
+"name_ja": "松戸神社",
+"kind": "shrine",
+"lat": 35.78067,
+"lon": 139.89779,
+"slot": 93
+},
+{
+"slug": "kashiwa-jinja",
+"name": "Kashiwa Jinja",
+"name_ja": "柏神社",
+"kind": "shrine",
+"lat": 35.85996,
+"lon": 139.97369,
+"slot": 98
+},
+{
+"slug": "kasamori-kannon-kasamori-ji",
+"name": "Kasamori Kannon (Kasamori-ji)",
+"name_ja": "笠森寺",
+"kind": "temple",
+"lat": 35.39956,
+"lon": 140.19893,
+"slot": 121
+},
+{
+"slug": "sakuragi-jinja",
+"name": "Sakuragi Jinja",
+"name_ja": "櫻木神社",
+"kind": "shrine",
+"lat": 35.93779,
+"lon": 139.87484,
+"slot": 122
+},
+{
+"slug": "ninna-ji",
+"name": "Ninna-ji",
+"name_ja": "仁和寺",
+"kind": "temple",
+"lat": 35.03107,
+"lon": 135.71382,
+"slot": 292
+},
+{
+"slug": "daikaku-ji",
+"name": "Daikaku-ji",
+"name_ja": "旧嵯峨御所 大覚寺",
+"kind": "temple",
+"lat": 35.02812,
+"lon": 135.67834,
+"slot": 294
+},
+{
+"slug": "manshu-in",
+"name": "Manshu-in",
+"name_ja": "曼殊院門跡",
+"kind": "temple",
+"lat": 35.04868,
+"lon": 135.80315,
+"slot": 295
+},
+{
+"slug": "shoren-in",
+"name": "Shoren-in",
+"name_ja": "青蓮院門跡",
+"kind": "temple",
+"lat": 35.0073,
+"lon": 135.78318,
+"slot": 296
+},
+{
+"slug": "sennyu-ji",
+"name": "Sennyu-ji",
+"name_ja": "泉涌寺",
+"kind": "temple",
+"lat": 34.97805,
+"lon": 135.78035,
+"slot": 297
+},
+{
+"slug": "bishamon-do",
+"name": "Bishamon-do",
+"name_ja": "毘沙門堂門跡",
+"kind": "temple",
+"lat": 35.00135,
+"lon": 135.81921,
+"slot": 298
+},
+{
+"slug": "gango-ji",
+"name": "Gango-ji",
+"name_ja": "元興寺",
+"kind": "temple",
+"lat": 34.67782,
+"lon": 135.83134,
+"slot": 301
+},
+{
+"slug": "shin-yakushi-ji",
+"name": "Shin-Yakushi-ji",
+"name_ja": "新薬師寺",
+"kind": "temple",
+"lat": 34.67586,
+"lon": 135.84616,
+"slot": 302
+},
+{
+"slug": "tamukeyama-hachimangu",
+"name": "Tamukeyama Hachimangu",
+"name_ja": "手向山八幡宮",
+"kind": "shrine",
+"lat": 34.68797,
+"lon": 135.84468,
+"slot": 303
+},
+{
+"slug": "oarai-isosaki-jinja",
+"name": "Oarai Isosaki Jinja",
+"name_ja": "大洗磯前神社",
+"kind": "shrine",
+"lat": 36.31585,
+"lon": 140.58746,
+"slot": 304
+},
+{
+"slug": "tsukubasan-jinja",
+"name": "Tsukubasan Jinja",
+"name_ja": "筑波山神社",
+"kind": "shrine",
+"lat": 36.21368,
+"lon": 140.10129,
+"slot": 305
+},
+{
+"slug": "shorinzan-daruma-ji",
+"name": "Shorinzan Daruma-ji",
+"name_ja": "少林山達磨寺",
+"kind": "temple",
+"lat": 36.32964,
+"lon": 138.95727,
+"slot": 306
+},
+{
+"slug": "takkoku-no-iwaya-bishamondo",
+"name": "Takkoku no Iwaya Bishamondo",
+"name_ja": "達谷窟毘沙門堂",
+"kind": "temple",
+"lat": 38.96841,
+"lon": 141.05889,
+"slot": 308
+},
+{
+"slug": "otaru-sumiyoshi-jinja",
+"name": "Otaru Sumiyoshi Jinja",
+"name_ja": "小樽総鎮守 住吉神社",
+"kind": "shrine",
+"lat": 43.18281,
+"lon": 141.00274,
+"slot": 310
+},
+{
+"slug": "sakurayama-hachimangu",
+"name": "Sakurayama Hachimangu",
+"name_ja": "櫻山八幡宮",
+"kind": "shrine",
+"lat": 36.14824,
+"lon": 137.26089,
+"slot": 312
+},
+{
+"slug": "hida-ichinomiya-minashi-jinja",
+"name": "Hida Ichinomiya Minashi Jinja",
+"name_ja": "飛騨一宮水無神社",
+"kind": "shrine",
+"lat": 36.08523,
+"lon": 137.251949,
+"slot": 313
+},
+{
+"slug": "sofuku-ji",
+"name": "Sofuku-ji",
+"name_ja": "崇福寺",
+"kind": "temple",
+"lat": 32.74256,
+"lon": 129.88352,
+"slot": 319
+},
+{
+"slug": "miyajidake-jinja",
+"name": "Miyajidake Jinja",
+"name_ja": "宮地嶽神社",
+"kind": "shrine",
+"lat": 33.78002,
+"lon": 130.48588,
+"slot": 320
+},
+{
+"slug": "naminoue-gu",
+"name": "Naminoue-gu",
+"name_ja": "波上宮",
+"kind": "shrine",
+"lat": 26.22067,
+"lon": 127.6711,
+"slot": 322
+},
+{
+"slug": "hakuto-jinja",
+"name": "Hakuto Jinja",
+"name_ja": "白兎神社",
+"kind": "shrine",
+"lat": 35.52422,
+"lon": 134.11518,
+"slot": 323
+},
+{
+"slug": "chichibu-imamiya-jinja",
+"name": "Chichibu Imamiya Jinja",
+"name_ja": "秩父今宮神社",
+"kind": "shrine",
+"lat": 35.99494,
+"lon": 139.08026,
+"slot": 329
+},
+{
+"slug": "katsuo-ji",
+"name": "Katsuo-ji",
+"name_ja": "勝尾寺",
+"kind": "temple",
+"lat": 34.86587,
+"lon": 135.49108,
+"slot": 330
+},
+{
+"slug": "ishikiri-tsurugiya-jinja",
+"name": "Ishikiri Tsurugiya Jinja",
+"name_ja": "石切劔箭神社",
+"kind": "shrine",
+"lat": 34.682,
+"lon": 135.64624,
+"slot": 331
+},
+{
+"slug": "hiro-jinja",
+"name": "Hiro Jinja",
+"name_ja": "飛瀧神社",
+"kind": "shrine",
+"lat": 33.6742,
+"lon": 135.88766,
+"slot": 333
+},
+{
+"slug": "ise-jingu-geku",
+"name": "Ise Jingu (Geku)",
+"name_ja": "豊受大神宮",
+"kind": "shrine",
+"lat": 34.48722,
+"lon": 136.70292,
+"slot": 334
+},
+{
+"slug": "tsubaki-okami-yashiro",
+"name": "Tsubaki Okami Yashiro",
+"name_ja": "椿大神社",
+"kind": "shrine",
+"lat": 34.96448,
+"lon": 136.452,
+"slot": 335
+},
+{
+"slug": "zeniarai-benzaiten",
+"name": "Zeniarai Benzaiten",
+"name_ja": "銭洗弁財天宇賀福神社",
+"kind": "shrine",
+"lat": 35.32576,
+"lon": 139.54226,
+"slot": 336
+},
+{
+"slug": "joruri-ji",
+"name": "Joruri-ji",
+"name_ja": "浄瑠璃寺",
+"kind": "temple",
+"lat": 34.71563,
+"lon": 135.87266,
+"slot": 341
+},
+{
+"slug": "kozan-ji",
+"name": "Kozan-ji",
+"name_ja": "高山寺",
+"kind": "temple",
+"lat": 35.06012,
+"lon": 135.67855,
+"slot": 342
+},
+{
+"slug": "ujigami-jinja",
+"name": "Ujigami Jinja",
+"name_ja": "宇治上神社",
+"kind": "shrine",
+"lat": 34.89208,
+"lon": 135.81145,
+"slot": 343
+},
+{
+"slug": "matsunoo-taisha",
+"name": "Matsunoo Taisha",
+"name_ja": "松尾大社",
+"kind": "shrine",
+"lat": 34.99994,
+"lon": 135.68502,
+"slot": 344
+},
+{
+"slug": "rokkaku-do",
+"name": "Rokkaku-do",
+"name_ja": "六角堂 頂法寺",
+"kind": "temple",
+"lat": 35.00767,
+"lon": 135.76025,
+"slot": 345
+},
+{
+"slug": "mibu-dera",
+"name": "Mibu-dera",
+"name_ja": "壬生寺",
+"kind": "temple",
+"lat": 35.00161,
+"lon": 135.74339,
+"slot": 346
+},
+{
+"slug": "sanzen-in",
+"name": "Sanzen-in",
+"name_ja": "三千院",
+"kind": "temple",
+"lat": 35.11983,
+"lon": 135.83477,
+"slot": 347
+},
+{
+"slug": "jakko-in",
+"name": "Jakko-in",
+"name_ja": "寂光院",
+"kind": "temple",
+"lat": 35.1241,
+"lon": 135.82107,
+"slot": 348
+},
+{
+"slug": "adashino-nenbutsu-ji",
+"name": "Adashino Nenbutsu-ji",
+"name_ja": "化野念仏寺",
+"kind": "temple",
+"lat": 35.02692,
+"lon": 135.66463,
+"slot": 349
+},
+{
+"slug": "otagi-nenbutsu-ji",
+"name": "Otagi Nenbutsu-ji",
+"name_ja": "愛宕念仏寺",
+"kind": "temple",
+"lat": 35.03136,
+"lon": 135.6611,
+"slot": 350
+},
+{
+"slug": "yoshimine-dera",
+"name": "Yoshimine-dera",
+"name_ja": "善峯寺",
+"kind": "temple",
+"lat": 34.93804,
+"lon": 135.64452,
+"slot": 351
+},
+{
+"slug": "hokoku-jinja",
+"name": "Hokoku Jinja",
+"name_ja": "豊國神社",
+"kind": "shrine",
+"lat": 34.68429,
+"lon": 135.52691,
+"slot": 353
+},
+{
+"slug": "abe-no-seimei-jinja",
+"name": "Abe no Seimei Jinja",
+"name_ja": "安倍晴明神社",
+"kind": "shrine",
+"lat": 34.63176,
+"lon": 135.5092,
+"slot": 354
+},
+{
+"slug": "harima-sosha",
+"name": "Harima Sosha",
+"name_ja": "播磨國總社射楯兵主神社",
+"kind": "shrine",
+"lat": 34.83401,
+"lon": 134.69693,
+"slot": 355
+},
+{
+"slug": "omi-jingu",
+"name": "Omi Jingu",
+"name_ja": "近江神宮",
+"kind": "shrine",
+"lat": 35.03244,
+"lon": 135.85131,
+"slot": 358
+},
+{
+"slug": "niutsuhime-jinja",
+"name": "Niutsuhime Jinja",
+"name_ja": "丹生都比売神社",
+"kind": "shrine",
+"lat": 34.263066,
+"lon": 135.521972,
+"slot": 359
+},
+{
+"slug": "futami-okitama-jinja",
+"name": "Futami Okitama Jinja",
+"name_ja": "二見興玉神社",
+"kind": "shrine",
+"lat": 34.50895,
+"lon": 136.78784,
+"slot": 361
+},
+{
+"slug": "shuzen-ji",
+"name": "Shuzen-ji",
+"name_ja": "修禅寺",
+"kind": "temple",
+"lat": 34.97153,
+"lon": 138.92757,
+"slot": 364
+},
+{
+"slug": "kai-zenko-ji",
+"name": "Kai Zenko-ji",
+"name_ja": "甲斐善光寺",
+"kind": "temple",
+"lat": 35.66596,
+"lon": 138.59292,
+"slot": 365
+},
+{
+"slug": "anraku-ji",
+"name": "Anraku-ji",
+"name_ja": "安楽寺",
+"kind": "temple",
+"lat": 36.35214,
+"lon": 138.15315,
+"slot": 366
+},
+{
+"slug": "imizu-jinja",
+"name": "Imizu Jinja",
+"name_ja": "射水神社",
+"kind": "shrine",
+"lat": 36.748529,
+"lon": 137.021163,
+"slot": 367
+},
+{
+"slug": "keta-taisha",
+"name": "Keta Taisha",
+"name_ja": "氣多大社",
+"kind": "shrine",
+"lat": 36.92598,
+"lon": 136.76748,
+"slot": 368
+},
+{
+"slug": "oya-ji",
+"name": "Oya-ji",
+"name_ja": "大谷寺",
+"kind": "temple",
+"lat": 36.59673,
+"lon": 139.82058,
+"slot": 371
+},
+{
+"slug": "tokiwa-jinja",
+"name": "Tokiwa Jinja",
+"name_ja": "常磐神社",
+"kind": "shrine",
+"lat": 36.37497,
+"lon": 140.45592,
+"slot": 372
+},
+{
+"slug": "hanitsu-jinja",
+"name": "Hanitsu Jinja",
+"name_ja": "土津神社",
+"kind": "shrine",
+"lat": 37.570748,
+"lon": 140.100565,
+"slot": 373
+},
+{
+"slug": "shinzan-jinja",
+"name": "Shinzan Jinja",
+"name_ja": "真山神社",
+"kind": "shrine",
+"lat": 39.92711,
+"lon": 139.76689,
+"slot": 374
+},
+{
+"slug": "fujisaki-hachimangu",
+"name": "Fujisaki Hachimangu",
+"name_ja": "藤崎八旛宮",
+"kind": "shrine",
+"lat": 32.8083,
+"lon": 130.71864,
+"slot": 377
+},
+{
+"slug": "tsurugane-jinja",
+"name": "Tsurugane Jinja",
+"name_ja": "鶴嶺神社",
+"kind": "shrine",
+"lat": 31.61822,
+"lon": 130.57635,
+"slot": 379
+},
+{
+"slug": "futenma-gu",
+"name": "Futenma-gu",
+"name_ja": "普天満宮",
+"kind": "shrine",
+"lat": 26.29276,
+"lon": 127.77723,
+"slot": 381
+},
+{
+"slug": "chikurin-ji",
+"name": "Chikurin-ji",
+"name_ja": "五台山 竹林寺",
+"kind": "temple",
+"lat": 33.54669,
+"lon": 133.57744,
+"slot": 384
+},
+{
+"slug": "nishiarai-daishi",
+"name": "Nishiarai Daishi",
+"name_ja": "西新井大師總持寺",
+"kind": "temple",
+"lat": 35.78025,
+"lon": 139.7802,
+"slot": 402
+},
+{
+"slug": "otori-jinja-asakusa",
+"name": "Otori Jinja Asakusa",
+"name_ja": "鷲神社",
+"kind": "shrine",
+"lat": 35.72253,
+"lon": 139.79169,
+"slot": 408
+},
+{
+"slug": "ushijima-jinja",
+"name": "Ushijima Jinja",
+"name_ja": "牛嶋神社",
+"kind": "shrine",
+"lat": 35.71287,
+"lon": 139.80476,
+"slot": 409
+},
+{
+"slug": "kasai-jinja",
+"name": "Kasai Jinja",
+"name_ja": "葛西神社",
+"kind": "shrine",
+"lat": 35.77135,
+"lon": 139.87859,
+"slot": 414
+},
+{
+"slug": "tsukiji-hongwanji",
+"name": "Tsukiji Hongwanji",
+"name_ja": "築地本願寺",
+"kind": "temple",
+"lat": 35.66658,
+"lon": 139.77213,
+"slot": 417
+},
+{
+"slug": "shitaya-jinja",
+"name": "Shitaya Jinja",
+"name_ja": "下谷神社",
+"kind": "shrine",
+"lat": 35.710751,
+"lon": 139.781298,
+"slot": 423
+},
+{
+"slug": "yugyo-ji",
+"name": "Yugyo-ji",
+"name_ja": "遊行寺 清浄光寺",
+"kind": "temple",
+"lat": 35.34844,
+"lon": 139.48866,
+"slot": 424
+},
+{
+"slug": "kamakura-gu",
+"name": "Kamakura-gu",
+"name_ja": "鎌倉宮",
+"kind": "shrine",
+"lat": 35.32611,
+"lon": 139.56666,
+"slot": 426
+},
+{
+"slug": "susaki-jinja-tateyama",
+"name": "Susaki Jinja (Tateyama)",
+"name_ja": "洲崎神社",
+"kind": "shrine",
+"lat": 34.968028,
+"lon": 139.758195,
+"slot": 438
+},
+{
+"slug": "utsunomiya-futaarayama-jinja",
+"name": "Utsunomiya Futaarayama Jinja",
+"name_ja": "宇都宮二荒山神社",
+"kind": "shrine",
+"lat": 36.562261,
+"lon": 139.885585,
+"slot": 446
+},
+{
+"slug": "chuzen-ji",
+"name": "Chuzen-ji",
+"name_ja": "中禅寺",
+"kind": "temple",
+"lat": 36.73092,
+"lon": 139.49167,
+"slot": 449
+},
+{
+"slug": "nasu-yuzen-jinja",
+"name": "Nasu Yuzen Jinja",
+"name_ja": "那須温泉神社",
+"kind": "shrine",
+"lat": 37.09997,
+"lon": 139.999,
+"slot": 450
+},
+{
+"slug": "ikaho-jinja",
+"name": "Ikaho Jinja",
+"name_ja": "伊香保神社",
+"kind": "shrine",
+"lat": 36.49595,
+"lon": 138.91588,
+"slot": 451
+},
+{
+"slug": "kameari-katori-jinja",
+"name": "Kameari Katori Jinja",
+"name_ja": "亀有香取神社",
+"kind": "shrine",
+"lat": 35.76583,
+"lon": 139.85123,
+"slot": 463
+},
+{
+"slug": "kawagoe-kumano-jinja",
+"name": "Kawagoe Kumano Jinja",
+"name_ja": "川越熊野神社",
+"kind": "shrine",
+"lat": 35.91912,
+"lon": 139.4831,
+"slot": 466
+},
+{
+"slug": "shirahata-jinja-fujisawa",
+"name": "Shirahata Jinja (Fujisawa)",
+"name_ja": "藤沢 白旗神社",
+"kind": "shrine",
+"lat": 35.35055,
+"lon": 139.47862,
+"slot": 468
+},
+{
+"slug": "komagome-fuji-jinja",
+"name": "Komagome Fuji Jinja",
+"name_ja": "駒込富士神社",
+"kind": "shrine",
+"lat": 35.7312141,
+"lon": 139.7511561,
+"slot": 471
+},
+{
+"slug": "izusan-jinja",
+"name": "Izusan Jinja",
+"name_ja": "伊豆山神社",
+"kind": "shrine",
+"lat": 35.11551,
+"lon": 139.08247,
+"slot": 480
+},
+{
+"slug": "musashi-ichinomiya-hikawa-jinja",
+"name": "Musashi Ichinomiya Hikawa Jinja",
+"name_ja": "武蔵一宮氷川神社",
+"kind": "shrine",
+"lat": 35.9167,
+"lon": 139.6294,
+"slot": 219
+},
+{
+"slug": "chichibu-jinja",
+"name": "Chichibu Jinja",
+"name_ja": "秩父神社",
+"kind": "shrine",
+"lat": 35.9975,
+"lon": 139.08417,
+"slot": 220
+},
+{
+"slug": "kinsho-ji",
+"name": "Kinsho-ji",
+"name_ja": "金昌寺",
+"kind": "temple",
+"lat": 36.00658,
+"lon": 139.11348,
+"slot": 743
+},
+{
+"slug": "shimabu-ji",
+"name": "Shimabu-ji",
+"name_ja": "四萬部寺",
+"kind": "temple",
+"lat": 36.02728,
+"lon": 139.12071,
+"slot": 744
+},
+{
+"slug": "jigen-ji",
+"name": "Jigen-ji",
+"name_ja": "慈眼寺",
+"kind": "temple",
+"lat": 35.99239,
+"lon": 139.08271,
+"slot": 745
+},
+{
+"slug": "mitsumine-jinja",
+"name": "Mitsumine Jinja",
+"name_ja": "三峯神社",
+"kind": "shrine",
+"lat": 35.9254,
+"lon": 138.93039,
+"slot": 221
+},
+{
+"slug": "hodosan-jinja",
+"name": "Hodosan Jinja",
+"name_ja": "寳登山神社",
+"kind": "shrine",
+"lat": 36.09315,
+"lon": 139.10311,
+"slot": 222
+},
+{
+"slug": "kitain",
+"name": "Kitain",
+"name_ja": "喜多院",
+"kind": "temple",
+"lat": 35.91749,
+"lon": 139.489,
+"slot": 223
+},
+{
+"slug": "kawagoe-hikawa-jinja",
+"name": "Kawagoe Hikawa Jinja",
+"name_ja": "川越氷川神社",
+"kind": "shrine",
+"lat": 35.92756,
+"lon": 139.48856,
+"slot": 224
+},
+{
+"slug": "kawagoe-hachimangu",
+"name": "Kawagoe Hachimangu",
+"name_ja": "川越八幡宮",
+"kind": "shrine",
+"lat": 35.91126,
+"lon": 139.48462,
+"slot": 738
+},
+{
+"slug": "naka-in",
+"name": "Naka-in",
+"name_ja": "星野山 中院",
+"kind": "temple",
+"lat": 35.91488,
+"lon": 139.49038,
+"slot": 739
+},
+{
+"slug": "miyoshino-jinja",
+"name": "Miyoshino Jinja",
+"name_ja": "三芳野神社",
+"kind": "shrine",
+"lat": 35.92422,
+"lon": 139.49245,
+"slot": 740
+},
+{
+"slug": "naritasan-kawagoe-betsuin",
+"name": "Naritasan Kawagoe Betsuin",
+"name_ja": "成田山川越別院",
+"kind": "temple",
+"lat": 35.91926,
+"lon": 139.48855,
+"slot": 742
+},
+{
+"slug": "nikko-futarasan-jinja",
+"name": "Nikko Futarasan Jinja",
+"name_ja": "日光二荒山神社",
+"kind": "shrine",
+"lat": 36.75846,
+"lon": 139.59638,
+"slot": 225
+},
+{
+"slug": "banna-ji",
+"name": "Banna-ji",
+"name_ja": "鑁阿寺",
+"kind": "temple",
+"lat": 36.33758,
+"lon": 139.45226,
+"slot": 226
+},
+{
+"slug": "haruna-jinja",
+"name": "Haruna Jinja",
+"name_ja": "榛名神社",
+"kind": "shrine",
+"lat": 36.45849,
+"lon": 138.85222,
+"slot": 227
+},
+{
+"slug": "myogi-jinja",
+"name": "Myogi Jinja",
+"name_ja": "妙義神社",
+"kind": "shrine",
+"lat": 36.30047,
+"lon": 138.76246,
+"slot": 228
+},
+{
+"slug": "kashima-jingu",
+"name": "Kashima Jingu",
+"name_ja": "鹿島神宮",
+"kind": "shrine",
+"lat": 35.9685,
+"lon": 140.6317,
+"slot": 229
+},
+{
+"slug": "ikisu-jinja",
+"name": "Ikisu Jinja",
+"name_ja": "息栖神社",
+"kind": "shrine",
+"lat": 35.88581,
+"lon": 140.62514,
+"slot": 230
+},
+{
+"slug": "kasama-inari-jinja",
+"name": "Kasama Inari Jinja",
+"name_ja": "笠間稲荷神社",
+"kind": "shrine",
+"lat": 36.38602,
+"lon": 140.25418,
+"slot": 231
+},
+{
+"slug": "rinno-ji",
+"name": "Rinno-ji",
+"name_ja": "輪王寺",
+"kind": "temple",
+"lat": 36.754,
+"lon": 139.603,
+"slot": 232
+},
+{
+"slug": "taiyuin",
+"name": "Taiyuin",
+"name_ja": "大猷院",
+"kind": "temple",
+"lat": 36.75777,
+"lon": 139.59422,
+"slot": 488
+},
+{
+"slug": "futarasan-jinja-chugushi",
+"name": "Futarasan Jinja Chugushi",
+"name_ja": "日光二荒山神社中宮祠",
+"kind": "shrine",
+"lat": 36.74151,
+"lon": 139.48745,
+"slot": 489
+},
+{
+"slug": "takinoo-jinja",
+"name": "Takinoo Jinja",
+"name_ja": "滝尾神社",
+"kind": "shrine",
+"lat": 36.76537,
+"lon": 139.59204,
+"slot": 762
+},
+{
+"slug": "kosen-ji",
+"name": "Kosen-ji",
+"name_ja": "光泉寺",
+"kind": "temple",
+"lat": 36.62181,
+"lon": 138.59529,
+"slot": 505
+},
+{
+"slug": "nukisaki-jinja",
+"name": "Nukisaki Jinja",
+"name_ja": "一之宮貫前神社",
+"kind": "shrine",
+"lat": 36.25496,
+"lon": 138.85785,
+"slot": 506
+},
+{
+"slug": "chuson-ji",
+"name": "Chuson-ji",
+"name_ja": "中尊寺",
+"kind": "temple",
+"lat": 39.00159,
+"lon": 141.10273,
+"slot": 233
+},
+{
+"slug": "motsu-ji",
+"name": "Motsu-ji",
+"name_ja": "毛越寺",
+"kind": "temple",
+"lat": 38.98782,
+"lon": 141.10802,
+"slot": 234
+},
+{
+"slug": "zuigan-ji",
+"name": "Zuigan-ji",
+"name_ja": "瑞巌寺",
+"kind": "temple",
+"lat": 38.37218,
+"lon": 141.0596,
+"slot": 235
+},
+{
+"slug": "shiogama-jinja",
+"name": "Shiogama Jinja",
+"name_ja": "鹽竈神社",
+"kind": "shrine",
+"lat": 38.31917,
+"lon": 141.01194,
+"slot": 236
+},
+{
+"slug": "dewa-sanzan-jinja-hagurosan",
+"name": "Dewa Sanzan Jinja (Hagurosan)",
+"name_ja": "出羽三山神社",
+"kind": "shrine",
+"lat": 38.7026,
+"lon": 139.98141,
+"slot": 237
+},
+{
+"slug": "risshaku-ji-yamadera",
+"name": "Risshaku-ji (Yamadera)",
+"name_ja": "立石寺",
+"kind": "temple",
+"lat": 38.31324,
+"lon": 140.43462,
+"slot": 238
+},
+{
+"slug": "iwakiyama-jinja",
+"name": "Iwakiyama Jinja",
+"name_ja": "岩木山神社",
+"kind": "shrine",
+"lat": 40.62185,
+"lon": 140.34069,
+"slot": 239
+},
+{
+"slug": "uesugi-jinja",
+"name": "Uesugi Jinja",
+"name_ja": "上杉神社",
+"kind": "shrine",
+"lat": 37.90924,
+"lon": 140.10415,
+"slot": 240
+},
+{
+"slug": "isasumi-jinja",
+"name": "Isasumi Jinja",
+"name_ja": "伊佐須美神社",
+"kind": "shrine",
+"lat": 37.45667,
+"lon": 139.84056,
+"slot": 241
+},
+{
+"slug": "nanko-jinja",
+"name": "Nanko Jinja",
+"name_ja": "南湖神社",
+"kind": "shrine",
+"lat": 37.11288,
+"lon": 140.21902,
+"slot": 242
+},
+{
+"slug": "osaki-hachimangu",
+"name": "Osaki Hachimangu",
+"name_ja": "大崎八幡宮",
+"kind": "shrine",
+"lat": 38.2722,
+"lon": 140.845,
+"slot": 243
+},
+{
+"slug": "taiheizan-miyoshi-jinja",
+"name": "Taiheizan Miyoshi Jinja",
+"name_ja": "太平山三吉神社",
+"kind": "shrine",
+"lat": 39.72612,
+"lon": 140.14433,
+"slot": 244
+},
+{
+"slug": "saisho-in",
+"name": "Saisho-in",
+"name_ja": "最勝院",
+"kind": "temple",
+"lat": 40.59658,
+"lon": 140.46864,
+"slot": 514
+},
+{
+"slug": "enzo-ji",
+"name": "Enzo-ji",
+"name_ja": "圓藏寺",
+"kind": "temple",
+"lat": 37.53354,
+"lon": 139.72485,
+"slot": 515
+},
+{
+"slug": "godaido",
+"name": "Godaido",
+"name_ja": "瑞巌寺五大堂",
+"kind": "temple",
+"lat": 38.36969,
+"lon": 141.06422,
+"slot": 607
+},
+{
+"slug": "hokkaido-jingu",
+"name": "Hokkaido Jingu",
+"name_ja": "北海道神宮",
+"kind": "shrine",
+"lat": 43.05424,
+"lon": 141.30771,
+"slot": 246
+},
+{
+"slug": "hakodate-hachimangu",
+"name": "Hakodate Hachimangu",
+"name_ja": "函館八幡宮",
+"kind": "shrine",
+"lat": 41.7539,
+"lon": 140.7101,
+"slot": 247
+},
+{
+"slug": "obihiro-jinja",
+"name": "Obihiro Jinja",
+"name_ja": "帯廣神社",
+"kind": "shrine",
+"lat": 42.93214,
+"lon": 143.20884,
+"slot": 248
+},
+{
+"slug": "kamikawa-jinja",
+"name": "Kamikawa Jinja",
+"name_ja": "上川神社",
+"kind": "shrine",
+"lat": 43.75236,
+"lon": 142.36476,
+"slot": 249
+},
+{
+"slug": "funadama-jinja",
+"name": "Funadama Jinja",
+"name_ja": "船魂神社",
+"kind": "shrine",
+"lat": 41.76342,
+"lon": 140.71005,
+"slot": 516
+},
+{
+"slug": "hokkaido-jingu-tongu",
+"name": "Hokkaido Jingu Tongu",
+"name_ja": "北海道神宮頓宮",
+"kind": "shrine",
+"lat": 43.05998,
+"lon": 141.36143,
+"slot": 608
+},
+{
+"slug": "hisaizu-jinja",
+"name": "Hisaizu Jinja",
+"name_ja": "久伊豆神社",
+"kind": "shrine",
+"lat": 35.95962,
+"lon": 139.703,
+"slot": 250
+},
+{
+"slug": "tsuki-jinja",
+"name": "Tsuki Jinja",
+"name_ja": "調神社",
+"kind": "shrine",
+"lat": 35.85355,
+"lon": 139.65569,
+"slot": 251
+},
+{
+"slug": "kozen-ji-matsumae",
+"name": "Kozen-ji (Matsumae)",
+"name_ja": "松前 光善寺",
+"kind": "temple",
+"lat": 41.431609,
+"lon": 140.105765,
+"slot": 843
+},
+{
+"slug": "tsutsujigaoka-tenmangu",
+"name": "Tsutsujigaoka Tenmangu",
+"name_ja": "榴岡天満宮",
+"kind": "shrine",
+"lat": 38.260809,
+"lon": 140.893269,
+"slot": 845
+},
+{
+"slug": "eboshiyama-hachimangu",
+"name": "Eboshiyama Hachimangu",
+"name_ja": "烏帽子山八幡宮",
+"kind": "shrine",
+"lat": 38.051387,
+"lon": 140.167307,
+"slot": 842
+},
+{
+"slug": "shonai-jinja",
+"name": "Shonai Jinja",
+"name_ja": "荘内神社",
+"kind": "shrine",
+"lat": 38.728275,
+"lon": 139.82451,
+"slot": 848
+},
+{
+"slug": "fukuju-ji-miharu",
+"name": "Fukuju-ji (Miharu)",
+"name_ja": "慧日山 福聚寺",
+"kind": "temple",
+"lat": 37.43885,
+"lon": 140.490588,
+"slot": 841
+},
+{
+"slug": "kaiseizan-daijingu",
+"name": "Kaiseizan Daijingu",
+"name_ja": "開成山大神宮",
+"kind": "shrine",
+"lat": 37.397639,
+"lon": 140.353167,
+"slot": 847
+},
+{
+"slug": "rakuho-ji-amabiki-kannon",
+"name": "Rakuho-ji (Amabiki Kannon)",
+"name_ja": "雨引観音 楽法寺",
+"kind": "temple",
+"lat": 36.330847,
+"lon": 140.120543,
+"slot": 823
+},
+{
+"slug": "isobe-inamura-jinja",
+"name": "Isobe Inamura Jinja",
+"name_ja": "櫻川磯部稲村神社",
+"kind": "shrine",
+"lat": 36.368292,
+"lon": 140.140938,
+"slot": 828
+},
+{
+"slug": "toko-ji-ishito-kabazakura",
+"name": "Toko-ji (Ishito Kabazakura)",
+"name_ja": "石戸 東光寺",
+"kind": "temple",
+"lat": 36.006389,
+"lon": 139.512778,
+"slot": 822
+},
+{
+"slug": "sapporo-fushimi-inari-jinja",
+"name": "Sapporo Fushimi Inari Jinja",
+"name_ja": "札幌伏見稲荷神社",
+"kind": "shrine",
+"lat": 43.03497,
+"lon": 141.32537,
+"slot": 938
+},
+{
+"slug": "koryu-ji-hakodate",
+"name": "Koryu-ji (Hakodate)",
+"name_ja": "高龍寺",
+"kind": "temple",
+"lat": 41.76862,
+"lon": 140.69961,
+"slot": 939
+},
+{
+"slug": "yukura-jinja",
+"name": "Yukura Jinja",
+"name_ja": "湯倉神社",
+"kind": "shrine",
+"lat": 41.78208,
+"lon": 140.79102,
+"slot": 940
+},
+{
+"slug": "kameda-hachimangu",
+"name": "Kameda Hachimangu",
+"name_ja": "亀田八幡宮",
+"kind": "shrine",
+"lat": 41.79154,
+"lon": 140.73624,
+"slot": 941
+},
+{
+"slug": "ryugu-jinja-otaru",
+"name": "Ryugu Jinja (Otaru)",
+"name_ja": "龍宮神社",
+"kind": "shrine",
+"lat": 43.20045,
+"lon": 140.99224,
+"slot": 942
+},
+{
+"slug": "biei-jinja",
+"name": "Biei Jinja",
+"name_ja": "美瑛神社",
+"kind": "shrine",
+"lat": 43.58829,
+"lon": 142.47666,
+"slot": 943
+},
+{
+"slug": "usu-zenko-ji",
+"name": "Usu Zenko-ji",
+"name_ja": "有珠善光寺",
+"kind": "temple",
+"lat": 42.52098,
+"lon": 140.78028,
+"slot": 944
+},
+{
+"slug": "takadachi-gikeido",
+"name": "Takadachi Gikeido",
+"name_ja": "高館義経堂",
+"kind": "temple",
+"lat": 38.99732,
+"lon": 141.11358,
+"slot": 945
+},
+{
+"slug": "morioka-hachimangu",
+"name": "Morioka Hachimangu",
+"name_ja": "盛岡八幡宮",
+"kind": "shrine",
+"lat": 39.69535,
+"lon": 141.16402,
+"slot": 946
+},
+{
+"slug": "hoon-ji-morioka",
+"name": "Hoon-ji (Morioka)",
+"name_ja": "報恩寺",
+"kind": "temple",
+"lat": 39.71218,
+"lon": 141.15631,
+"slot": 947
+},
+{
+"slug": "okama-jinja",
+"name": "Okama Jinja",
+"name_ja": "御釜神社",
+"kind": "shrine",
+"lat": 38.31609,
+"lon": 141.01791,
+"slot": 948
+},
+{
+"slug": "rinno-ji-sendai",
+"name": "Rinno-ji (Sendai)",
+"name_ja": "金剛寳山 輪王寺",
+"kind": "temple",
+"lat": 38.28321,
+"lon": 140.85873,
+"slot": 950
+},
+{
+"slug": "sendai-toshogu",
+"name": "Sendai Toshogu",
+"name_ja": "仙台東照宮",
+"kind": "shrine",
+"lat": 38.28023,
+"lon": 140.88511,
+"slot": 951
+},
+{
+"slug": "sendai-daikannon-daikanmitsu-ji",
+"name": "Sendai Daikannon (Daikanmitsu-ji)",
+"name_ja": "仙台大観音 大観密寺",
+"kind": "temple",
+"lat": 38.3005,
+"lon": 140.82363,
+"slot": 952
+},
+{
+"slug": "takekoma-jinja",
+"name": "Takekoma Jinja",
+"name_ja": "竹駒神社",
+"kind": "shrine",
+"lat": 38.10498,
+"lon": 140.86194,
+"slot": 953
+},
+{
+"slug": "churen-ji",
+"name": "Churen-ji",
+"name_ja": "湯殿山 注連寺",
+"kind": "temple",
+"lat": 38.60268,
+"lon": 139.88706,
+"slot": 955
+},
+{
+"slug": "zenpo-ji-tsuruoka",
+"name": "Zenpo-ji (Tsuruoka)",
+"name_ja": "龍王尊 善寳寺",
+"kind": "temple",
+"lat": 38.77244,
+"lon": 139.76777,
+"slot": 957
+},
+{
+"slug": "jion-ji-sagae",
+"name": "Jion-ji (Sagae)",
+"name_ja": "瑞宝山 本山慈恩寺",
+"kind": "temple",
+"lat": 38.41028,
+"lon": 140.25081,
+"slot": 958
+},
+{
+"slug": "takayama-inari-jinja",
+"name": "Takayama Inari Jinja",
+"name_ja": "高山稲荷神社",
+"kind": "shrine",
+"lat": 40.93735,
+"lon": 140.31307,
+"slot": 996
+},
+{
+"slug": "uto-jinja",
+"name": "Uto Jinja",
+"name_ja": "善知鳥神社",
+"kind": "shrine",
+"lat": 40.82665,
+"lon": 140.74275,
+"slot": 997
+},
+{
+"slug": "seiryu-ji-showa-daibutsu",
+"name": "Seiryu-ji (Showa Daibutsu)",
+"name_ja": "青龍寺昭和大仏",
+"kind": "temple",
+"lat": 40.82098,
+"lon": 140.81545,
+"slot": 998
+},
+{
+"slug": "saruka-jinja",
+"name": "Saruka Jinja",
+"name_ja": "猿賀神社",
+"kind": "shrine",
+"lat": 40.61666,
+"lon": 140.56292,
+"slot": 999
+},
+{
+"slug": "chosho-ji-hirosaki",
+"name": "Chosho-ji (Hirosaki)",
+"name_ja": "長勝寺",
+"kind": "temple",
+"lat": 40.5987,
+"lon": 140.4506,
+"slot": 1001
+},
+{
+"slug": "kabushima-jinja",
+"name": "Kabushima Jinja",
+"name_ja": "蕪嶋神社",
+"kind": "shrine",
+"lat": 40.53855,
+"lon": 141.55757,
+"slot": 1002
+},
+{
+"slug": "kushihiki-hachimangu",
+"name": "Kushihiki Hachimangu",
+"name_ja": "櫛引八幡宮",
+"kind": "shrine",
+"lat": 40.4902,
+"lon": 141.4349,
+"slot": 1003
+},
+{
+"slug": "towada-jinja",
+"name": "Towada Jinja",
+"name_ja": "十和田神社",
+"kind": "shrine",
+"lat": 40.43315,
+"lon": 140.89235,
+"slot": 1004
+},
+{
+"slug": "akagami-jinja-goshado",
+"name": "Akagami Jinja Goshado",
+"name_ja": "赤神神社 五社堂",
+"kind": "shrine",
+"lat": 39.870701,
+"lon": 139.750838,
+"slot": 1005
+},
+{
+"slug": "gozanoishi-jinja",
+"name": "Gozanoishi Jinja",
+"name_ja": "御座石神社",
+"kind": "shrine",
+"lat": 39.751611,
+"lon": 140.650481,
+"slot": 1006
+},
+{
+"slug": "chokaisan-omonoimi-jinja-fukura",
+"name": "Chokaisan Omonoimi Jinja (Fukura)",
+"name_ja": "鳥海山大物忌神社 吹浦口ノ宮",
+"kind": "shrine",
+"lat": 39.074743,
+"lon": 139.878872,
+"slot": 1009
+},
+{
+"slug": "soma-nakamura-jinja",
+"name": "Soma Nakamura Jinja",
+"name_ja": "相馬中村神社",
+"kind": "shrine",
+"lat": 37.797275,
+"lon": 140.913059,
+"slot": 1011
+},
+{
+"slug": "shingu-kumano-jinja-nagatoko",
+"name": "Shingu Kumano Jinja (Nagatoko)",
+"name_ja": "新宮熊野神社長床",
+"kind": "shrine",
+"lat": 37.619057,
+"lon": 139.830599,
+"slot": 1012
+},
+{
+"slug": "eryu-ji-tachiki-kannon",
+"name": "Eryu-ji (Tachiki Kannon)",
+"name_ja": "金塔山 恵隆寺 立木観音",
+"kind": "temple",
+"lat": 37.574838,
+"lon": 139.799369,
+"slot": 1013
+},
+{
+"slug": "aizu-sazaedo",
+"name": "Aizu Sazaedo",
+"name_ja": "会津さざえ堂 円通三匝堂",
+"kind": "temple",
+"lat": 37.5045,
+"lon": 139.953926,
+"slot": 1014
+},
+{
+"slug": "takakura-jinja-ouchi-juku",
+"name": "Takakura Jinja (Ouchi-juku)",
+"name_ja": "高倉神社",
+"kind": "shrine",
+"lat": 37.33556,
+"lon": 139.857,
+"slot": 1015
+},
+{
+"slug": "tsutsukowake-jinja-baba",
+"name": "Tsutsukowake Jinja (Baba)",
+"name_ja": "都々古別神社",
+"kind": "shrine",
+"lat": 37.031725,
+"lon": 140.376336,
+"slot": 1017
+},
+{
+"slug": "seitenkyu",
+"name": "Seitenkyu",
+"name_ja": "聖天宮",
+"kind": "temple",
+"lat": 35.96346,
+"lon": 139.4273,
+"slot": 252
+},
+{
+"slug": "atsuta-jingu",
+"name": "Atsuta Jingu",
+"name_ja": "熱田神宮",
+"kind": "shrine",
+"lat": 35.12734,
+"lon": 136.90869,
+"slot": 191
+},
+{
+"slug": "toyokawa-inari",
+"name": "Toyokawa Inari",
+"name_ja": "豊川稲荷",
+"kind": "shrine",
+"lat": 34.82454,
+"lon": 137.39204,
+"slot": 192
+},
+{
+"slug": "osu-kannon",
+"name": "Osu Kannon",
+"name_ja": "大須観音",
+"kind": "temple",
+"lat": 35.1598,
+"lon": 136.9,
+"slot": 193
+},
+{
+"slug": "masumida-jinja",
+"name": "Masumida Jinja",
+"name_ja": "真清田神社",
+"kind": "shrine",
+"lat": 35.3075,
+"lon": 136.80194,
+"slot": 194
+},
+{
+"slug": "tsushima-jinja",
+"name": "Tsushima Jinja",
+"name_ja": "津島神社",
+"kind": "shrine",
+"lat": 35.17833,
+"lon": 136.71861,
+"slot": 195
+},
+{
+"slug": "inuyama-naritasan",
+"name": "Inuyama Naritasan",
+"name_ja": "犬山成田山",
+"kind": "temple",
+"lat": 35.38912,
+"lon": 136.94929,
+"slot": 196
+},
+{
+"slug": "nittai-ji",
+"name": "Nittai-ji",
+"name_ja": "覚王山 日泰寺",
+"kind": "temple",
+"lat": 35.17158,
+"lon": 136.95502,
+"slot": 562
+},
+{
+"slug": "haritsuna-jinja",
+"name": "Haritsuna Jinja",
+"name_ja": "針綱神社",
+"kind": "shrine",
+"lat": 35.38733,
+"lon": 136.93984,
+"slot": 563
+},
+{
+"slug": "fujisan-hongu-sengen-taisha",
+"name": "Fujisan Hongu Sengen Taisha",
+"name_ja": "富士山本宮浅間大社",
+"kind": "shrine",
+"lat": 35.2275,
+"lon": 138.61028,
+"slot": 197
+},
+{
+"slug": "yamamiya-sengen-jinja",
+"name": "Yamamiya Sengen Jinja",
+"name_ja": "山宮浅間神社",
+"kind": "shrine",
+"lat": 35.27118,
+"lon": 138.63697,
+"slot": 766
+},
+{
+"slug": "murayama-sengen-jinja",
+"name": "Murayama Sengen Jinja",
+"name_ja": "村山浅間神社",
+"kind": "shrine",
+"lat": 35.26145,
+"lon": 138.66617,
+"slot": 767
+},
+{
+"slug": "suyama-sengen-jinja",
+"name": "Suyama Sengen Jinja",
+"name_ja": "須山浅間神社",
+"kind": "shrine",
+"lat": 35.25456,
+"lon": 138.84897,
+"slot": 768
+},
+{
+"slug": "higashiguchi-hongu-fuji-sengen-jinja",
+"name": "Higashiguchi Hongu Fuji Sengen Jinja",
+"name_ja": "東口本宮 冨士浅間神社",
+"kind": "shrine",
+"lat": 35.36264,
+"lon": 138.86341,
+"slot": 765
+},
+{
+"slug": "kunozan-toshogu",
+"name": "Kunozan Toshogu",
+"name_ja": "久能山東照宮",
+"kind": "shrine",
+"lat": 34.96474,
+"lon": 138.46764,
+"slot": 198
+},
+{
+"slug": "mishima-taisha",
+"name": "Mishima Taisha",
+"name_ja": "三嶋大社",
+"kind": "shrine",
+"lat": 35.12194,
+"lon": 138.91889,
+"slot": 199
+},
+{
+"slug": "hattasan-sonei-ji",
+"name": "Hattasan Sonei-ji",
+"name_ja": "法多山尊永寺",
+"kind": "temple",
+"lat": 34.73777,
+"lon": 137.97722,
+"slot": 200
+},
+{
+"slug": "kinomiya-jinja",
+"name": "Kinomiya Jinja",
+"name_ja": "來宮神社",
+"kind": "shrine",
+"lat": 35.10045,
+"lon": 139.06782,
+"slot": 201
+},
+{
+"slug": "miho-jinja-shizuoka",
+"name": "Miho Jinja (Shizuoka)",
+"name_ja": "御穂神社",
+"kind": "shrine",
+"lat": 35.00009,
+"lon": 138.52085,
+"slot": 513
+},
+{
+"slug": "hie-jinja-takayama",
+"name": "Hie Jinja Takayama",
+"name_ja": "飛驒山王宮日枝神社",
+"kind": "shrine",
+"lat": 36.13321,
+"lon": 137.26145,
+"slot": 496
+},
+{
+"slug": "hida-kokubunji",
+"name": "Hida Kokubunji",
+"name_ja": "飛騨国分寺",
+"kind": "temple",
+"lat": 36.14348,
+"lon": 137.25386,
+"slot": 497
+},
+{
+"slug": "shirakawa-hachiman-jinja",
+"name": "Shirakawa Hachiman Jinja",
+"name_ja": "白川八幡神社",
+"kind": "shrine",
+"lat": 36.25486,
+"lon": 136.9057,
+"slot": 564
+},
+{
+"slug": "zenko-ji",
+"name": "Zenko-ji",
+"name_ja": "善光寺",
+"kind": "temple",
+"lat": 36.66167,
+"lon": 138.18778,
+"slot": 202
+},
+{
+"slug": "togakushi-jinja",
+"name": "Togakushi Jinja",
+"name_ja": "戸隠神社",
+"kind": "shrine",
+"lat": 36.74278,
+"lon": 138.08528,
+"slot": 203
+},
+{
+"slug": "suwa-taisha",
+"name": "Suwa Taisha",
+"name_ja": "諏訪大社",
+"kind": "shrine",
+"lat": 35.99806,
+"lon": 138.11944,
+"slot": 204
+},
+{
+"slug": "takeda-jinja",
+"name": "Takeda Jinja",
+"name_ja": "武田神社",
+"kind": "shrine",
+"lat": 35.68688,
+"lon": 138.57747,
+"slot": 205
+},
+{
+"slug": "minobusan-kuon-ji",
+"name": "Minobusan Kuon-ji",
+"name_ja": "身延山久遠寺",
+"kind": "temple",
+"lat": 35.38153,
+"lon": 138.42624,
+"slot": 206
+},
+{
+"slug": "yahiko-jinja",
+"name": "Yahiko Jinja",
+"name_ja": "彌彦神社",
+"kind": "shrine",
+"lat": 37.70658,
+"lon": 138.82608,
+"slot": 207
+},
+{
+"slug": "kitaguchi-hongu-fuji-sengen-jinja",
+"name": "Kitaguchi Hongu Fuji Sengen Jinja",
+"name_ja": "北口本宮冨士浅間神社",
+"kind": "shrine",
+"lat": 35.47078,
+"lon": 138.79242,
+"slot": 208
+},
+{
+"slug": "hotaka-jinja",
+"name": "Hotaka Jinja",
+"name_ja": "穗髙神社",
+"kind": "shrine",
+"lat": 36.33867,
+"lon": 137.8843,
+"slot": 209
+},
+{
+"slug": "hakusan-jinja-niigata",
+"name": "Hakusan Jinja (Niigata)",
+"name_ja": "白山神社",
+"kind": "shrine",
+"lat": 37.91566,
+"lon": 139.03755,
+"slot": 210
+},
+{
+"slug": "arakura-fuji-sengen-jinja",
+"name": "Arakura Fuji Sengen Jinja",
+"name_ja": "新倉富士浅間神社",
+"kind": "shrine",
+"lat": 35.50031,
+"lon": 138.80013,
+"slot": 507
+},
+{
+"slug": "kawaguchi-asama-jinja",
+"name": "Kawaguchi Asama Jinja",
+"name_ja": "河口浅間神社",
+"kind": "shrine",
+"lat": 35.53107,
+"lon": 138.775,
+"slot": 508
+},
+{
+"slug": "fuji-omuro-sengen-jinja",
+"name": "Fuji Omuro Sengen Jinja",
+"name_ja": "冨士御室浅間神社",
+"kind": "shrine",
+"lat": 35.51054,
+"lon": 138.746,
+"slot": 509
+},
+{
+"slug": "fujisan-shimomiya-omuro-sengen-jinja",
+"name": "Fujisan Shimomiya Omuro Sengen Jinja",
+"name_ja": "冨士山下宮小室浅間神社",
+"kind": "shrine",
+"lat": 35.49455,
+"lon": 138.80357,
+"slot": 769
+},
+{
+"slug": "yamanaka-suwa-jinja",
+"name": "Yamanaka Suwa Jinja",
+"name_ja": "山中諏訪神社",
+"kind": "shrine",
+"lat": 35.42789,
+"lon": 138.84874,
+"slot": 770
+},
+{
+"slug": "yohashira-jinja",
+"name": "Yohashira Jinja",
+"name_ja": "四柱神社",
+"kind": "shrine",
+"lat": 36.2349,
+"lon": 137.97036,
+"slot": 510
+},
+{
+"slug": "gansho-in",
+"name": "Gansho-in",
+"name_ja": "岩松院",
+"kind": "temple",
+"lat": 36.69846,
+"lon": 138.33388,
+"slot": 511
+},
+{
+"slug": "kumano-kotai-jinja",
+"name": "Kumano Kotai Jinja",
+"name_ja": "熊野皇大神社",
+"kind": "shrine",
+"lat": 36.36967,
+"lon": 138.65621,
+"slot": 512
+},
+{
+"slug": "eihei-ji",
+"name": "Eihei-ji",
+"name_ja": "永平寺",
+"kind": "temple",
+"lat": 36.05306,
+"lon": 136.35556,
+"slot": 211
+},
+{
+"slug": "kehi-jingu",
+"name": "Kehi Jingu",
+"name_ja": "氣比神宮",
+"kind": "shrine",
+"lat": 35.655,
+"lon": 136.0747,
+"slot": 212
+},
+{
+"slug": "shirayama-hime-jinja",
+"name": "Shirayama Hime Jinja",
+"name_ja": "白山比咩神社",
+"kind": "shrine",
+"lat": 36.43486,
+"lon": 136.63614,
+"slot": 213
+},
+{
+"slug": "oyama-jinja",
+"name": "Oyama Jinja",
+"name_ja": "尾山神社",
+"kind": "shrine",
+"lat": 36.56639,
+"lon": 136.65528,
+"slot": 214
+},
+{
+"slug": "kanazawa-jinja",
+"name": "Kanazawa Jinja",
+"name_ja": "金澤神社",
+"kind": "shrine",
+"lat": 36.56048,
+"lon": 136.66286,
+"slot": 215
+},
+{
+"slug": "nata-dera",
+"name": "Nata-dera",
+"name_ja": "那谷寺",
+"kind": "temple",
+"lat": 36.31341,
+"lon": 136.42039,
+"slot": 216
+},
+{
+"slug": "zuiryu-ji",
+"name": "Zuiryu-ji",
+"name_ja": "瑞龍寺",
+"kind": "temple",
+"lat": 36.7356,
+"lon": 137.0105,
+"slot": 217
+},
+{
+"slug": "takaoka-daibutsu-daibutsu-ji",
+"name": "Takaoka Daibutsu (Daibutsu-ji)",
+"name_ja": "高岡大仏",
+"kind": "temple",
+"lat": 36.74559,
+"lon": 137.01713,
+"slot": 218
+},
+{
+"slug": "ishiura-jinja",
+"name": "Ishiura Jinja",
+"name_ja": "石浦神社",
+"kind": "shrine",
+"lat": 36.56117,
+"lon": 136.65983,
+"slot": 494
+},
+{
+"slug": "myoryu-ji",
+"name": "Myoryu-ji",
+"name_ja": "妙立寺",
+"kind": "temple",
+"lat": 36.55536,
+"lon": 136.64903,
+"slot": 495
+},
+{
+"slug": "jisso-ji-yamataka-jindai-zakura",
+"name": "Jisso-ji (Yamataka Jindai-zakura)",
+"name_ja": "山高 実相寺",
+"kind": "temple",
+"lat": 35.780778,
+"lon": 138.367444,
+"slot": 824
+},
+{
+"slug": "jiun-ji-koshu",
+"name": "Jiun-ji (Koshu)",
+"name_ja": "塩山 慈雲寺",
+"kind": "temple",
+"lat": 35.718435,
+"lon": 138.756245,
+"slot": 825
+},
+{
+"slug": "kozen-ji-komagane",
+"name": "Kozen-ji (Komagane)",
+"name_ja": "光前寺",
+"kind": "temple",
+"lat": 35.734825,
+"lon": 137.895469,
+"slot": 826
+},
+{
+"slug": "watatsu-jinja",
+"name": "Watatsu Jinja",
+"name_ja": "度津神社",
+"kind": "shrine",
+"lat": 37.860274,
+"lon": 138.330756,
+"slot": 1018
+},
+{
+"slug": "oyama-jinja-maedate-shadan",
+"name": "Oyama Jinja Maedate Shadan",
+"name_ja": "雄山神社 前立社壇",
+"kind": "shrine",
+"lat": 36.60766,
+"lon": 137.31467,
+"slot": 1019
+},
+{
+"slug": "takase-jinja",
+"name": "Takase Jinja",
+"name_ja": "高瀬神社",
+"kind": "shrine",
+"lat": 36.57186,
+"lon": 136.94826,
+"slot": 1020
+},
+{
+"slug": "kai-ichinomiya-asama-jinja",
+"name": "Kai Ichinomiya Asama Jinja",
+"name_ja": "甲斐国一宮 浅間神社",
+"kind": "shrine",
+"lat": 35.647769,
+"lon": 138.697456,
+"slot": 1021
+},
+{
+"slug": "nangu-taisha",
+"name": "Nangu Taisha",
+"name_ja": "南宮大社",
+"kind": "shrine",
+"lat": 35.360784,
+"lon": 136.524963,
+"slot": 1022
+},
+{
+"slug": "okuni-jinja",
+"name": "Okuni Jinja",
+"name_ja": "小國神社",
+"kind": "shrine",
+"lat": 34.84735,
+"lon": 137.89944,
+"slot": 1023
+},
+{
+"slug": "toga-jinja",
+"name": "Toga Jinja",
+"name_ja": "砥鹿神社",
+"kind": "shrine",
+"lat": 34.84765,
+"lon": 137.42118,
+"slot": 1025
+},
+{
+"slug": "meiji-jingu",
+"name": "Meiji Jingu",
+"name_ja": "明治神宮",
+"kind": "shrine",
+"lat": 35.6764,
+"lon": 139.6993,
+"slot": 1
+},
+{
+"slug": "senso-ji",
+"name": "Senso-ji",
+"name_ja": "浅草寺",
+"kind": "temple",
+"lat": 35.7148,
+"lon": 139.7967,
+"slot": 2
+},
+{
+"slug": "yasukuni-jinja",
+"name": "Yasukuni Jinja",
+"name_ja": "靖國神社",
+"kind": "shrine",
+"lat": 35.69396,
+"lon": 139.74269,
+"slot": 3
+},
+{
+"slug": "kanda-myojin",
+"name": "Kanda Myojin",
+"name_ja": "神田明神",
+"kind": "shrine",
+"lat": 35.702,
+"lon": 139.7681,
+"slot": 4
+},
+{
+"slug": "hie-jinja",
+"name": "Hie Jinja",
+"name_ja": "日枝神社",
+"kind": "shrine",
+"lat": 35.675,
+"lon": 139.7399,
+"slot": 5
+},
+{
+"slug": "nezu-jinja",
+"name": "Nezu Jinja",
+"name_ja": "根津神社",
+"kind": "shrine",
+"lat": 35.72028,
+"lon": 139.76083,
+"slot": 6
+},
+{
+"slug": "tokyo-daijingu",
+"name": "Tokyo Daijingu",
+"name_ja": "東京大神宮",
+"kind": "shrine",
+"lat": 35.7,
+"lon": 139.7469,
+"slot": 7
+},
+{
+"slug": "yushima-tenmangu",
+"name": "Yushima Tenmangu",
+"name_ja": "湯島天満宮",
+"kind": "shrine",
+"lat": 35.708,
+"lon": 139.7684,
+"slot": 8
+},
+{
+"slug": "gotoku-ji",
+"name": "Gotoku-ji",
+"name_ja": "豪徳寺",
+"kind": "temple",
+"lat": 35.64878,
+"lon": 139.64742,
+"slot": 9
+},
+{
+"slug": "zojo-ji",
+"name": "Zojo-ji",
+"name_ja": "増上寺",
+"kind": "temple",
+"lat": 35.65748,
+"lon": 139.74838,
+"slot": 10
+},
+{
+"slug": "tomioka-hachimangu",
+"name": "Tomioka Hachimangu",
+"name_ja": "富岡八幡宮",
+"kind": "shrine",
+"lat": 35.67175,
+"lon": 139.79958,
+"slot": 11
+},
+{
+"slug": "atago-jinja",
+"name": "Atago Jinja",
+"name_ja": "愛宕神社",
+"kind": "shrine",
+"lat": 35.66477,
+"lon": 139.74842,
+"slot": 12
+},
+{
+"slug": "hanazono-jinja",
+"name": "Hanazono Jinja",
+"name_ja": "花園神社",
+"kind": "shrine",
+"lat": 35.69355,
+"lon": 139.70518,
+"slot": 13
+},
+{
+"slug": "asakusa-jinja",
+"name": "Asakusa Jinja",
+"name_ja": "浅草神社",
+"kind": "shrine",
+"lat": 35.71514,
+"lon": 139.79744,
+"slot": 14
+},
+{
+"slug": "sengaku-ji",
+"name": "Sengaku-ji",
+"name_ja": "泉岳寺",
+"kind": "temple",
+"lat": 35.63772,
+"lon": 139.7363,
+"slot": 15
+},
+{
+"slug": "jindai-ji",
+"name": "Jindai-ji",
+"name_ja": "深大寺",
+"kind": "temple",
+"lat": 35.66752,
+"lon": 139.55047,
+"slot": 16
+},
+{
+"slug": "nogi-jinja",
+"name": "Nogi Jinja",
+"name_ja": "乃木神社",
+"kind": "shrine",
+"lat": 35.66889,
+"lon": 139.72806,
+"slot": 17
+},
+{
+"slug": "akasaka-hikawa-jinja",
+"name": "Akasaka Hikawa Jinja",
+"name_ja": "赤坂氷川神社",
+"kind": "shrine",
+"lat": 35.66824,
+"lon": 139.73555,
+"slot": 18
+},
+{
+"slug": "shibamata-taishakuten",
+"name": "Shibamata Taishakuten",
+"name_ja": "柴又帝釈天",
+"kind": "temple",
+"lat": 35.75833,
+"lon": 139.87833,
+"slot": 51
+},
+{
+"slug": "ikegami-honmon-ji",
+"name": "Ikegami Honmon-ji",
+"name_ja": "池上本門寺",
+"kind": "temple",
+"lat": 35.57889,
+"lon": 139.70517,
+"slot": 52
+},
+{
+"slug": "oji-jinja",
+"name": "Oji Jinja",
+"name_ja": "王子神社",
+"kind": "shrine",
+"lat": 35.7533,
+"lon": 139.7359,
+"slot": 53
+},
+{
+"slug": "oji-inari-jinja",
+"name": "Oji Inari Jinja",
+"name_ja": "王子稲荷神社",
+"kind": "shrine",
+"lat": 35.75606,
+"lon": 139.73337,
+"slot": 54
+},
+{
+"slug": "toyokawa-inari-tokyo-betsuin",
+"name": "Toyokawa Inari Tokyo Betsuin",
+"name_ja": "豊川稲荷東京別院",
+"kind": "shrine",
+"lat": 35.6765,
+"lon": 139.73281,
+"slot": 55
+},
+{
+"slug": "shiba-toshogu",
+"name": "Shiba Toshogu",
+"name_ja": "芝東照宮",
+"kind": "shrine",
+"lat": 35.6551,
+"lon": 139.7486,
+"slot": 56
+},
+{
+"slug": "namiyoke-inari-jinja",
+"name": "Namiyoke Inari Jinja",
+"name_ja": "波除神社",
+"kind": "shrine",
+"lat": 35.66351,
+"lon": 139.77156,
+"slot": 57
+},
+{
+"slug": "okunitama-jinja",
+"name": "Okunitama Jinja",
+"name_ja": "大國魂神社",
+"kind": "shrine",
+"lat": 35.66758,
+"lon": 139.479,
+"slot": 58
+},
+{
+"slug": "musashi-mitake-jinja",
+"name": "Musashi Mitake Jinja",
+"name_ja": "武蔵御嶽神社",
+"kind": "shrine",
+"lat": 35.78283,
+"lon": 139.14993,
+"slot": 59
+},
+{
+"slug": "kishimojin-do-zoshigaya",
+"name": "Kishimojin-do (Zoshigaya)",
+"name_ja": "鬼子母神",
+"kind": "temple",
+"lat": 35.72209,
+"lon": 139.71338,
+"slot": 60
+},
+{
+"slug": "tennoji",
+"name": "Tennoji",
+"name_ja": "天王寺",
+"kind": "temple",
+"lat": 35.72679,
+"lon": 139.77118,
+"slot": 61
+},
+{
+"slug": "fukagawa-fudo-do",
+"name": "Fukagawa Fudo-do",
+"name_ja": "深川不動堂",
+"kind": "temple",
+"lat": 35.67278,
+"lon": 139.79778,
+"slot": 62
+},
+{
+"slug": "suitengu",
+"name": "Suitengu",
+"name_ja": "水天宮",
+"kind": "shrine",
+"lat": 35.68361,
+"lon": 139.785,
+"slot": 63
+},
+{
+"slug": "togo-jinja",
+"name": "Togo Jinja",
+"name_ja": "東郷神社",
+"kind": "shrine",
+"lat": 35.67111,
+"lon": 139.70722,
+"slot": 64
+},
+{
+"slug": "takao-san-yakuo-in",
+"name": "Takao-san Yakuo-in",
+"name_ja": "高尾山薬王院",
+"kind": "temple",
+"lat": 35.6259,
+"lon": 139.2502,
+"slot": 65
+},
+{
+"slug": "konno-hachimangu",
+"name": "Konno Hachimangu",
+"name_ja": "金王八幡宮",
+"kind": "shrine",
+"lat": 35.65757,
+"lon": 139.70625,
+"slot": 66
+},
+{
+"slug": "imado-jinja",
+"name": "Imado Jinja",
+"name_ja": "今戸神社",
+"kind": "shrine",
+"lat": 35.71933,
+"lon": 139.80354,
+"slot": 67
+},
+{
+"slug": "toranomon-kotohiragu",
+"name": "Toranomon Kotohiragu",
+"name_ja": "金刀比羅宮",
+"kind": "shrine",
+"lat": 35.66955,
+"lon": 139.74801,
+"slot": 68
+},
+{
+"slug": "matsuchiyama-shoden",
+"name": "Matsuchiyama Shoden",
+"name_ja": "待乳山聖天",
+"kind": "temple",
+"lat": 35.7174,
+"lon": 139.80298,
+"slot": 69
+},
+{
+"slug": "kameido-tenjin-sha",
+"name": "Kameido Tenjin-sha",
+"name_ja": "亀戸天神社",
+"kind": "shrine",
+"lat": 35.70278,
+"lon": 139.82056,
+"slot": 70
+},
+{
+"slug": "koami-jinja",
+"name": "Koami Jinja",
+"name_ja": "小網神社",
+"kind": "shrine",
+"lat": 35.68412,
+"lon": 139.78045,
+"slot": 71
+},
+{
+"slug": "yushima-seido",
+"name": "Yushima Seido",
+"name_ja": "湯島聖堂",
+"kind": "temple",
+"lat": 35.70083,
+"lon": 139.76639,
+"slot": 72
+},
+{
+"slug": "shiba-daijingu",
+"name": "Shiba Daijingu",
+"name_ja": "芝大神宮",
+"kind": "shrine",
+"lat": 35.6576,
+"lon": 139.7531,
+"slot": 101
+},
+{
+"slug": "hakusan-jinja",
+"name": "Hakusan Jinja",
+"name_ja": "白山神社",
+"kind": "shrine",
+"lat": 35.72196,
+"lon": 139.75066,
+"slot": 102
+},
+{
+"slug": "shinagawa-jinja",
+"name": "Shinagawa Jinja",
+"name_ja": "品川神社",
+"kind": "shrine",
+"lat": 35.61848,
+"lon": 139.73962,
+"slot": 103
+},
+{
+"slug": "ryusen-ji-meguro-fudo",
+"name": "Ryusen-ji (Meguro Fudo)",
+"name_ja": "瀧泉寺",
+"kind": "temple",
+"lat": 35.6286,
+"lon": 139.7081,
+"slot": 104
+},
+{
+"slug": "gokoku-ji",
+"name": "Gokoku-ji",
+"name_ja": "護国寺",
+"kind": "temple",
+"lat": 35.72175,
+"lon": 139.72566,
+"slot": 105
+},
+{
+"slug": "fukutoku-jinja",
+"name": "Fukutoku Jinja",
+"name_ja": "福徳神社",
+"kind": "shrine",
+"lat": 35.68722,
+"lon": 139.77442,
+"slot": 106
+},
+{
+"slug": "akagi-jinja",
+"name": "Akagi Jinja",
+"name_ja": "赤城神社",
+"kind": "shrine",
+"lat": 35.70461,
+"lon": 139.7361,
+"slot": 107
+},
+{
+"slug": "anamori-inari-jinja",
+"name": "Anamori Inari Jinja",
+"name_ja": "穴守稲荷神社",
+"kind": "shrine",
+"lat": 35.55053,
+"lon": 139.74989,
+"slot": 108
+},
+{
+"slug": "takahatafudo-kongoji",
+"name": "Takahatafudo Kongoji",
+"name_ja": "高幡不動尊金剛寺",
+"kind": "temple",
+"lat": 35.66207,
+"lon": 139.41057,
+"slot": 109
+},
+{
+"slug": "ueno-toshogu",
+"name": "Ueno Toshogu",
+"name_ja": "上野東照宮",
+"kind": "shrine",
+"lat": 35.7154,
+"lon": 139.77063,
+"slot": 110
+},
+{
+"slug": "koganji",
+"name": "Koganji",
+"name_ja": "高岩寺",
+"kind": "temple",
+"lat": 35.73575,
+"lon": 139.73549,
+"slot": 111
+},
+{
+"slug": "juniso-kumano-jinja",
+"name": "Juniso Kumano Jinja",
+"name_ja": "熊野神社",
+"kind": "shrine",
+"lat": 35.69024,
+"lon": 139.68833,
+"slot": 112
+},
+{
+"slug": "zenkoku-ji-kagurazaka-bishamonten",
+"name": "Zenkoku-ji (Kagurazaka Bishamonten)",
+"name_ja": "神楽坂毘沙門天 善國寺",
+"kind": "temple",
+"lat": 35.70149,
+"lon": 139.73927,
+"slot": 606
+},
+{
+"slug": "kiyomizu-kannon-do",
+"name": "Kiyomizu Kannon-do",
+"name_ja": "清水観音堂",
+"kind": "temple",
+"lat": 35.71272,
+"lon": 139.77354,
+"slot": 500
+},
+{
+"slug": "shinobazunoike-benten-do",
+"name": "Shinobazunoike Benten-do",
+"name_ja": "不忍池辯天堂",
+"kind": "temple",
+"lat": 35.71213,
+"lon": 139.77116,
+"slot": 501
+},
+{
+"slug": "eko-in",
+"name": "Eko-in",
+"name_ja": "回向院",
+"kind": "temple",
+"lat": 35.69334,
+"lon": 139.79204,
+"slot": 502
+},
+{
+"slug": "kan-ei-ji",
+"name": "Kan'ei-ji",
+"name_ja": "東叡山寛永寺",
+"kind": "temple",
+"lat": 35.721431,
+"lon": 139.774386,
+"slot": 720
+},
+{
+"slug": "zensho-an",
+"name": "Zensho-an",
+"name_ja": "全生庵",
+"kind": "temple",
+"lat": 35.724214,
+"lon": 139.7668493,
+"slot": 723
+},
+{
+"slug": "onoterusaki-jinja",
+"name": "Onoterusaki Jinja",
+"name_ja": "小野照崎神社",
+"kind": "shrine",
+"lat": 35.7219292,
+"lon": 139.7836706,
+"slot": 725
+},
+{
+"slug": "iriya-kishimojin-shingen-ji",
+"name": "Iriya Kishimojin (Shingen-ji)",
+"name_ja": "入谷鬼子母神 真源寺",
+"kind": "temple",
+"lat": 35.719879,
+"lon": 139.7827173,
+"slot": 726
+},
+{
+"slug": "kichijo-ji-komagome",
+"name": "Kichijo-ji (Komagome)",
+"name_ja": "諏訪山吉祥寺",
+"kind": "temple",
+"lat": 35.72829,
+"lon": 139.754594,
+"slot": 727
+},
+{
+"slug": "torikoe-jinja",
+"name": "Torikoe Jinja",
+"name_ja": "鳥越神社",
+"kind": "shrine",
+"lat": 35.70204,
+"lon": 139.78563,
+"slot": 728
+},
+{
+"slug": "kuramae-jinja",
+"name": "Kuramae Jinja",
+"name_ja": "藏前神社",
+"kind": "shrine",
+"lat": 35.70486,
+"lon": 139.79189,
+"slot": 729
+},
+{
+"slug": "higashi-hongan-ji-asakusa",
+"name": "Higashi Hongan-ji (Asakusa)",
+"name_ja": "浅草 東本願寺",
+"kind": "temple",
+"lat": 35.71176,
+"lon": 139.78954,
+"slot": 730
+},
+{
+"slug": "sogen-ji-kappa-dera",
+"name": "Sogen-ji (Kappa-dera)",
+"name_ja": "かっぱ寺 曹源寺",
+"kind": "temple",
+"lat": 35.7152,
+"lon": 139.78651,
+"slot": 731
+},
+{
+"slug": "mimeguri-jinja",
+"name": "Mimeguri Jinja",
+"name_ja": "三囲神社",
+"kind": "shrine",
+"lat": 35.715,
+"lon": 139.80679,
+"slot": 733
+},
+{
+"slug": "shirahige-jinja-sumida",
+"name": "Shirahige Jinja (Sumida)",
+"name_ja": "向島 白鬚神社",
+"kind": "shrine",
+"lat": 35.72529,
+"lon": 139.8131,
+"slot": 734
+},
+{
+"slug": "susanoo-jinja-minami-senju",
+"name": "Susanoo Jinja (Minami-Senju)",
+"name_ja": "素盞雄神社",
+"kind": "shrine",
+"lat": 35.73714,
+"lon": 139.79622,
+"slot": 735
+},
+{
+"slug": "ishihama-jinja",
+"name": "Ishihama Jinja",
+"name_ja": "石浜神社",
+"kind": "shrine",
+"lat": 35.72977,
+"lon": 139.80838,
+"slot": 736
+},
+{
+"slug": "chomei-ji-mukojima",
+"name": "Chomei-ji (Mukojima)",
+"name_ja": "向島 長命寺",
+"kind": "temple",
+"lat": 35.71785,
+"lon": 139.809014,
+"slot": 817
+},
+{
+"slug": "fudo-in-hashiba-fudoson",
+"name": "Fudo-in (Hashiba Fudoson)",
+"name_ja": "橋場不動尊",
+"kind": "temple",
+"lat": 35.72702,
+"lon": 139.80791,
+"slot": 1052
+},
+{
+"slug": "yoshiwara-jinja",
+"name": "Yoshiwara Jinja",
+"name_ja": "吉原神社",
+"kind": "shrine",
+"lat": 35.72286,
+"lon": 139.79331,
+"slot": 1053
+},
+{
+"slug": "yasaki-inari-jinja",
+"name": "Yasaki Inari Jinja",
+"name_ja": "矢先稲荷神社",
+"kind": "shrine",
+"lat": 35.71351,
+"lon": 139.78756,
+"slot": 1054
+},
+{
+"slug": "suga-jinja-yotsuya",
+"name": "Suga Jinja (Yotsuya)",
+"name_ja": "四谷須賀神社",
+"kind": "shrine",
+"lat": 35.68536,
+"lon": 139.72259,
+"slot": 1055
+},
+{
+"slug": "oiwa-inari-tamiya-jinja",
+"name": "Oiwa Inari Tamiya Jinja",
+"name_ja": "於岩稲荷田宮神社",
+"kind": "shrine",
+"lat": 35.68548,
+"lon": 139.72087,
+"slot": 1056
+},
+{
+"slug": "ichigaya-kamegaoka-hachimangu",
+"name": "Ichigaya Kamegaoka Hachimangu",
+"name_ja": "市谷亀岡八幡宮",
+"kind": "shrine",
+"lat": 35.69274,
+"lon": 139.73372,
+"slot": 1057
+},
+{
+"slug": "hirakawa-tenmangu",
+"name": "Hirakawa Tenmangu",
+"name_ja": "平河天満宮",
+"kind": "shrine",
+"lat": 35.68242,
+"lon": 139.74095,
+"slot": 1058
+},
+{
+"slug": "tonomine-naito-jinja",
+"name": "Tonomine Naito Jinja",
+"name_ja": "多武峯内藤神社",
+"kind": "shrine",
+"lat": 35.68501,
+"lon": 139.71529,
+"slot": 1059
+},
+{
+"slug": "tayasu-chingo-inari-jinja",
+"name": "Tayasu Chingo Inari Jinja",
+"name_ja": "田安鎮護稲荷神社",
+"kind": "shrine",
+"lat": 35.68877,
+"lon": 139.71608,
+"slot": 1060
+},
+{
+"slug": "daikyo-jinja",
+"name": "Daikyo Jinja",
+"name_ja": "大京神社",
+"kind": "shrine",
+"lat": 35.68551,
+"lon": 139.71838,
+"slot": 1061
+},
+{
+"slug": "toyosaka-inari-daimyojin",
+"name": "Toyosaka Inari Daimyojin",
+"name_ja": "豊栄稲荷大明神",
+"kind": "shrine",
+"lat": 35.6835,
+"lon": 139.73799,
+"slot": 1062
+},
+{
+"slug": "toyouke-inari",
+"name": "Toyouke Inari",
+"name_ja": "豊受稲荷",
+"kind": "shrine",
+"lat": 35.68407,
+"lon": 139.73683,
+"slot": 1063
+},
+{
+"slug": "nakamori-inari-jinja",
+"name": "Nakamori Inari Jinja",
+"name_ja": "中守稲荷神社",
+"kind": "shrine",
+"lat": 35.69694,
+"lon": 139.72638,
+"slot": 1064
+},
+{
+"slug": "fushimi-inari-taisha",
+"name": "Fushimi Inari Taisha",
+"name_ja": "伏見稲荷大社",
+"kind": "shrine",
+"lat": 34.9671,
+"lon": 135.7727,
+"slot": 27
+},
+{
+"slug": "kinkaku-ji-golden-pavilion",
+"name": "Kinkaku-ji (Golden Pavilion)",
+"name_ja": "鹿苑寺",
+"kind": "temple",
+"lat": 35.0395,
+"lon": 135.7285,
+"slot": 28
+},
+{
+"slug": "kiyomizu-dera",
+"name": "Kiyomizu-dera",
+"name_ja": "清水寺",
+"kind": "temple",
+"lat": 34.9948,
+"lon": 135.7851,
+"slot": 29
+},
+{
+"slug": "yasaka-jinja",
+"name": "Yasaka Jinja",
+"name_ja": "八坂神社",
+"kind": "shrine",
+"lat": 35.0036,
+"lon": 135.7785,
+"slot": 30
+},
+{
+"slug": "shimogamo-jinja",
+"name": "Shimogamo Jinja",
+"name_ja": "下鴨神社",
+"kind": "shrine",
+"lat": 35.03889,
+"lon": 135.7725,
+"slot": 31
+},
+{
+"slug": "kamigamo-jinja",
+"name": "Kamigamo Jinja",
+"name_ja": "賀茂別雷神社",
+"kind": "shrine",
+"lat": 35.06028,
+"lon": 135.75278,
+"slot": 32
+},
+{
+"slug": "kitano-tenmangu",
+"name": "Kitano Tenmangu",
+"name_ja": "北野天満宮",
+"kind": "shrine",
+"lat": 35.03111,
+"lon": 135.73528,
+"slot": 33
+},
+{
+"slug": "heian-jingu",
+"name": "Heian Jingu",
+"name_ja": "平安神宮",
+"kind": "shrine",
+"lat": 35.01667,
+"lon": 135.78222,
+"slot": 34
+},
+{
+"slug": "sumiyoshi-taisha",
+"name": "Sumiyoshi Taisha",
+"name_ja": "住吉大社",
+"kind": "shrine",
+"lat": 34.6128,
+"lon": 135.49294,
+"slot": 36
+},
+{
+"slug": "osaka-tenmangu",
+"name": "Osaka Tenmangu",
+"name_ja": "大阪天満宮",
+"kind": "shrine",
+"lat": 34.69602,
+"lon": 135.51262,
+"slot": 37
+},
+{
+"slug": "namba-yasaka-jinja",
+"name": "Namba Yasaka Jinja",
+"name_ja": "難波八阪神社",
+"kind": "shrine",
+"lat": 34.66162,
+"lon": 135.49671,
+"slot": 38
+},
+{
+"slug": "imamiya-ebisu-jinja",
+"name": "Imamiya Ebisu Jinja",
+"name_ja": "今宮戎神社",
+"kind": "shrine",
+"lat": 34.6553,
+"lon": 135.5025,
+"slot": 39
+},
+{
+"slug": "shitennoji",
+"name": "Shitennoji",
+"name_ja": "四天王寺",
+"kind": "temple",
+"lat": 34.6544,
+"lon": 135.5163,
+"slot": 40
+},
+{
+"slug": "kasuga-taisha",
+"name": "Kasuga Taisha",
+"name_ja": "春日大社",
+"kind": "shrine",
+"lat": 34.681,
+"lon": 135.8484,
+"slot": 41
+},
+{
+"slug": "todai-ji",
+"name": "Todai-ji",
+"name_ja": "東大寺",
+"kind": "temple",
+"lat": 34.6888,
+"lon": 135.8398,
+"slot": 42
+},
+{
+"slug": "yakushi-ji",
+"name": "Yakushi-ji",
+"name_ja": "薬師寺",
+"kind": "temple",
+"lat": 34.66836,
+"lon": 135.78431,
+"slot": 43
+},
+{
+"slug": "kofuku-ji",
+"name": "Kofuku-ji",
+"name_ja": "興福寺",
+"kind": "temple",
+"lat": 34.68325,
+"lon": 135.83117,
+"slot": 44
+},
+{
+"slug": "ginkaku-ji",
+"name": "Ginkaku-ji",
+"name_ja": "慈照寺",
+"kind": "temple",
+"lat": 35.027,
+"lon": 135.7983,
+"slot": 132
+},
+{
+"slug": "tofuku-ji",
+"name": "Tofuku-ji",
+"name_ja": "東福寺",
+"kind": "temple",
+"lat": 34.97705,
+"lon": 135.77409,
+"slot": 134
+},
+{
+"slug": "nanzen-ji",
+"name": "Nanzen-ji",
+"name_ja": "南禅寺",
+"kind": "temple",
+"lat": 35.01181,
+"lon": 135.79123,
+"slot": 135
+},
+{
+"slug": "ryoan-ji",
+"name": "Ryoan-ji",
+"name_ja": "龍安寺",
+"kind": "temple",
+"lat": 35.0345,
+"lon": 135.7185,
+"slot": 136
+},
+{
+"slug": "tenryu-ji",
+"name": "Tenryu-ji",
+"name_ja": "天龍寺",
+"kind": "temple",
+"lat": 35.01596,
+"lon": 135.67377,
+"slot": 137
+},
+{
+"slug": "daitoku-ji",
+"name": "Daitoku-ji",
+"name_ja": "大徳寺",
+"kind": "temple",
+"lat": 35.04391,
+"lon": 135.746,
+"slot": 138
+},
+{
+"slug": "myoshin-ji",
+"name": "Myoshin-ji",
+"name_ja": "妙心寺",
+"kind": "temple",
+"lat": 35.02306,
+"lon": 135.72028,
+"slot": 139
+},
+{
+"slug": "kennin-ji",
+"name": "Kennin-ji",
+"name_ja": "建仁寺",
+"kind": "temple",
+"lat": 35.00099,
+"lon": 135.77366,
+"slot": 140
+},
+{
+"slug": "nishi-hongan-ji",
+"name": "Nishi Hongan-ji",
+"name_ja": "西本願寺",
+"kind": "temple",
+"lat": 34.99205,
+"lon": 135.75161,
+"slot": 141
+},
+{
+"slug": "higashi-hongan-ji",
+"name": "Higashi Hongan-ji",
+"name_ja": "東本願寺",
+"kind": "temple",
+"lat": 34.9912,
+"lon": 135.7583,
+"slot": 142
+},
+{
+"slug": "kifune-jinja",
+"name": "Kifune Jinja",
+"name_ja": "貴船神社",
+"kind": "shrine",
+"lat": 35.12206,
+"lon": 135.76282,
+"slot": 148
+},
+{
+"slug": "kurama-dera",
+"name": "Kurama-dera",
+"name_ja": "鞍馬寺",
+"kind": "temple",
+"lat": 35.1183,
+"lon": 135.7706,
+"slot": 149
+},
+{
+"slug": "byodo-in",
+"name": "Byodo-in",
+"name_ja": "平等院",
+"kind": "temple",
+"lat": 34.8894,
+"lon": 135.8076,
+"slot": 150
+},
+{
+"slug": "daigo-ji",
+"name": "Daigo-ji",
+"name_ja": "醍醐寺",
+"kind": "temple",
+"lat": 34.9511,
+"lon": 135.8206,
+"slot": 151
+},
+{
+"slug": "sanjusangendo",
+"name": "Sanjusangendo",
+"name_ja": "三十三間堂",
+"kind": "temple",
+"lat": 34.98893,
+"lon": 135.77235,
+"slot": 152
+},
+{
+"slug": "to-ji",
+"name": "To-ji",
+"name_ja": "東寺",
+"kind": "temple",
+"lat": 34.9803,
+"lon": 135.7477,
+"slot": 153
+},
+{
+"slug": "eikan-do",
+"name": "Eikan-do",
+"name_ja": "永観堂",
+"kind": "temple",
+"lat": 35.0148,
+"lon": 135.7936,
+"slot": 154
+},
+{
+"slug": "kodai-ji",
+"name": "Kodai-ji",
+"name_ja": "高台寺",
+"kind": "temple",
+"lat": 35.00065,
+"lon": 135.78105,
+"slot": 155
+},
+{
+"slug": "chion-in",
+"name": "Chion-in",
+"name_ja": "知恩院",
+"kind": "temple",
+"lat": 35.00522,
+"lon": 135.78338,
+"slot": 481
+},
+{
+"slug": "nonomiya-jinja",
+"name": "Nonomiya Jinja",
+"name_ja": "野宮神社",
+"kind": "shrine",
+"lat": 35.01775,
+"lon": 135.67416,
+"slot": 482
+},
+{
+"slug": "seimei-jinja",
+"name": "Seimei Jinja",
+"name_ja": "晴明神社",
+"kind": "shrine",
+"lat": 35.02775,
+"lon": 135.75103,
+"slot": 483
+},
+{
+"slug": "yasui-konpiragu",
+"name": "Yasui Konpiragu",
+"name_ja": "安井金比羅宮",
+"kind": "shrine",
+"lat": 34.99992,
+"lon": 135.77578,
+"slot": 484
+},
+{
+"slug": "mimuroto-ji",
+"name": "Mimuroto-ji",
+"name_ja": "三室戸寺",
+"kind": "temple",
+"lat": 34.90051,
+"lon": 135.81919,
+"slot": 555
+},
+{
+"slug": "nishiki-tenmangu",
+"name": "Nishiki Tenmangu",
+"name_ja": "錦天満宮",
+"kind": "shrine",
+"lat": 35.00504,
+"lon": 135.76741,
+"slot": 556
+},
+{
+"slug": "yoshida-jinja",
+"name": "Yoshida Jinja",
+"name_ja": "吉田神社",
+"kind": "shrine",
+"lat": 35.0254,
+"lon": 135.78474,
+"slot": 577
+},
+{
+"slug": "rozan-ji",
+"name": "Rozan-ji",
+"name_ja": "廬山寺",
+"kind": "temple",
+"lat": 35.02458,
+"lon": 135.76797,
+"slot": 578
+},
+{
+"slug": "shogo-in",
+"name": "Shogo-in",
+"name_ja": "聖護院門跡",
+"kind": "temple",
+"lat": 35.01905,
+"lon": 135.78064,
+"slot": 579
+},
+{
+"slug": "daihoon-ji-senbon-shakado",
+"name": "Daihoon-ji (Senbon Shakado)",
+"name_ja": "千本釈迦堂大報恩寺",
+"kind": "temple",
+"lat": 35.03184,
+"lon": 135.73984,
+"slot": 581
+},
+{
+"slug": "umenomiya-taisha",
+"name": "Umenomiya Taisha",
+"name_ja": "梅宮大社",
+"kind": "shrine",
+"lat": 35.00414,
+"lon": 135.6949,
+"slot": 584
+},
+{
+"slug": "jonan-gu",
+"name": "Jonan-gu",
+"name_ja": "城南宮",
+"kind": "shrine",
+"lat": 34.95107,
+"lon": 135.74655,
+"slot": 585
+},
+{
+"slug": "zuishin-in",
+"name": "Zuishin-in",
+"name_ja": "隨心院",
+"kind": "temple",
+"lat": 34.95907,
+"lon": 135.8168,
+"slot": 586
+},
+{
+"slug": "iwashimizu-hachimangu",
+"name": "Iwashimizu Hachimangu",
+"name_ja": "石清水八幡宮",
+"kind": "shrine",
+"lat": 34.87969,
+"lon": 135.70006,
+"slot": 583
+},
+{
+"slug": "hokan-ji-yasaka-pagoda",
+"name": "Hokan-ji (Yasaka Pagoda)",
+"name_ja": "八坂の塔 法観寺",
+"kind": "temple",
+"lat": 34.99856,
+"lon": 135.77925,
+"slot": 589
+},
+{
+"slug": "rokuharamitsu-ji",
+"name": "Rokuharamitsu-ji",
+"name_ja": "六波羅蜜寺",
+"kind": "temple",
+"lat": 34.99711,
+"lon": 135.77336,
+"slot": 590
+},
+{
+"slug": "honen-in",
+"name": "Honen-in",
+"name_ja": "法然院",
+"kind": "temple",
+"lat": 35.02397,
+"lon": 135.79742,
+"slot": 591
+},
+{
+"slug": "gio-ji",
+"name": "Gio-ji",
+"name_ja": "祇王寺",
+"kind": "temple",
+"lat": 35.02351,
+"lon": 135.6668,
+"slot": 592
+},
+{
+"slug": "hirano-jinja",
+"name": "Hirano Jinja",
+"name_ja": "平野神社",
+"kind": "shrine",
+"lat": 35.03261,
+"lon": 135.73203,
+"slot": 593
+},
+{
+"slug": "okazaki-jinja",
+"name": "Okazaki Jinja",
+"name_ja": "岡崎神社",
+"kind": "shrine",
+"lat": 35.0175,
+"lon": 135.78878,
+"slot": 594
+},
+{
+"slug": "chion-ji-kireto-monju",
+"name": "Chion-ji (Kireto Monju)",
+"name_ja": "切戸の文殊 智恩寺",
+"kind": "temple",
+"lat": 35.55858,
+"lon": 135.1838,
+"slot": 596
+},
+{
+"slug": "chishaku-in",
+"name": "Chishaku-in",
+"name_ja": "智積院",
+"kind": "temple",
+"lat": 34.98808,
+"lon": 135.77639,
+"slot": 650
+},
+{
+"slug": "toyokuni-jinja-kyoto",
+"name": "Toyokuni Jinja (Kyoto)",
+"name_ja": "豊国神社",
+"kind": "shrine",
+"lat": 34.99156,
+"lon": 135.77245,
+"slot": 651
+},
+{
+"slug": "shinnyo-do",
+"name": "Shinnyo-do",
+"name_ja": "真如堂 真正極楽寺",
+"kind": "temple",
+"lat": 35.02129,
+"lon": 135.7897,
+"slot": 652
+},
+{
+"slug": "konkai-komyo-ji-kurodani",
+"name": "Konkai Komyo-ji (Kurodani)",
+"name_ja": "くろ谷 金戒光明寺",
+"kind": "temple",
+"lat": 35.01956,
+"lon": 135.78754,
+"slot": 653
+},
+{
+"slug": "kaju-ji",
+"name": "Kaju-ji",
+"name_ja": "勧修寺",
+"kind": "temple",
+"lat": 34.96119,
+"lon": 135.80755,
+"slot": 654
+},
+{
+"slug": "shisen-do",
+"name": "Shisen-do",
+"name_ja": "詩仙堂 丈山寺",
+"kind": "temple",
+"lat": 35.04375,
+"lon": 135.79621,
+"slot": 655
+},
+{
+"slug": "imamiya-jinja",
+"name": "Imamiya Jinja",
+"name_ja": "今宮神社",
+"kind": "shrine",
+"lat": 35.04595,
+"lon": 135.74204,
+"slot": 657
+},
+{
+"slug": "genko-an",
+"name": "Genko-an",
+"name_ja": "源光庵",
+"kind": "temple",
+"lat": 35.05483,
+"lon": 135.73168,
+"slot": 658
+},
+{
+"slug": "goo-jinja",
+"name": "Goo Jinja",
+"name_ja": "護王神社",
+"kind": "shrine",
+"lat": 35.02222,
+"lon": 135.75869,
+"slot": 659
+},
+{
+"slug": "shiramine-jingu",
+"name": "Shiramine Jingu",
+"name_ja": "白峯神宮",
+"kind": "shrine",
+"lat": 35.03023,
+"lon": 135.75316,
+"slot": 660
+},
+{
+"slug": "shokoku-ji",
+"name": "Shokoku-ji",
+"name_ja": "相国寺",
+"kind": "temple",
+"lat": 35.03271,
+"lon": 135.76217,
+"slot": 661
+},
+{
+"slug": "honno-ji",
+"name": "Honno-ji",
+"name_ja": "本能寺",
+"kind": "temple",
+"lat": 35.01033,
+"lon": 135.76822,
+"slot": 662
+},
+{
+"slug": "jojakko-ji",
+"name": "Jojakko-ji",
+"name_ja": "常寂光寺",
+"kind": "temple",
+"lat": 35.01962,
+"lon": 135.66868,
+"slot": 663
+},
+{
+"slug": "seiryo-ji-saga-shakado",
+"name": "Seiryo-ji (Saga Shakado)",
+"name_ja": "嵯峨釈迦堂 清凉寺",
+"kind": "temple",
+"lat": 35.02353,
+"lon": 135.67429,
+"slot": 664
+},
+{
+"slug": "horin-ji-arashiyama",
+"name": "Horin-ji (Arashiyama)",
+"name_ja": "嵯峨 法輪寺",
+"kind": "temple",
+"lat": 35.01,
+"lon": 135.67722,
+"slot": 665
+},
+{
+"slug": "kurumazaki-jinja",
+"name": "Kurumazaki Jinja",
+"name_ja": "車折神社",
+"kind": "shrine",
+"lat": 35.01619,
+"lon": 135.68896,
+"slot": 666
+},
+{
+"slug": "suzumushi-dera-kegon-ji",
+"name": "Suzumushi-dera (Kegon-ji)",
+"name_ja": "鈴虫寺 華厳寺",
+"kind": "temple",
+"lat": 34.99351,
+"lon": 135.68501,
+"slot": 667
+},
+{
+"slug": "komyo-ji",
+"name": "Komyo-ji",
+"name_ja": "長岡京 光明寺",
+"kind": "temple",
+"lat": 34.93842,
+"lon": 135.6752,
+"slot": 668
+},
+{
+"slug": "gokonomiya-jinja",
+"name": "Gokonomiya Jinja",
+"name_ja": "御香宮神社",
+"kind": "shrine",
+"lat": 34.93476,
+"lon": 135.7675,
+"slot": 669
+},
+{
+"slug": "fujinomori-jinja",
+"name": "Fujinomori Jinja",
+"name_ja": "藤森神社",
+"kind": "shrine",
+"lat": 34.95132,
+"lon": 135.77171,
+"slot": 670
+},
+{
+"slug": "sekiho-ji",
+"name": "Sekiho-ji",
+"name_ja": "石峰寺",
+"kind": "temple",
+"lat": 34.96472,
+"lon": 135.77486,
+"slot": 671
+},
+{
+"slug": "manpuku-ji",
+"name": "Manpuku-ji",
+"name_ja": "黄檗山萬福寺",
+"kind": "temple",
+"lat": 34.91384,
+"lon": 135.80763,
+"slot": 672
+},
+{
+"slug": "kosho-ji",
+"name": "Kosho-ji",
+"name_ja": "宇治 興聖寺",
+"kind": "temple",
+"lat": 34.89034,
+"lon": 135.81354,
+"slot": 673
+},
+{
+"slug": "tamatsukuri-inari",
+"name": "Tamatsukuri Inari",
+"name_ja": "玉造稲荷神社",
+"kind": "shrine",
+"lat": 34.67806,
+"lon": 135.53,
+"slot": 160
+},
+{
+"slug": "hozen-ji",
+"name": "Hozen-ji",
+"name_ja": "法善寺",
+"kind": "temple",
+"lat": 34.66787,
+"lon": 135.50261,
+"slot": 161
+},
+{
+"slug": "domyoji-tenmangu",
+"name": "Domyoji Tenmangu",
+"name_ja": "道明寺天満宮",
+"kind": "shrine",
+"lat": 34.56926,
+"lon": 135.61759,
+"slot": 162
+},
+{
+"slug": "hiraoka-jinja",
+"name": "Hiraoka Jinja",
+"name_ja": "枚岡神社",
+"kind": "shrine",
+"lat": 34.66995,
+"lon": 135.65069,
+"slot": 163
+},
+{
+"slug": "ikukunitama-jinja",
+"name": "Ikukunitama Jinja",
+"name_ja": "生國魂神社",
+"kind": "shrine",
+"lat": 34.66528,
+"lon": 135.51268,
+"slot": 485
+},
+{
+"slug": "tsuyu-no-tenjinsha",
+"name": "Tsuyu no Tenjinsha",
+"name_ja": "露天神社",
+"kind": "shrine",
+"lat": 34.69933,
+"lon": 135.50082,
+"slot": 557
+},
+{
+"slug": "isshin-ji",
+"name": "Isshin-ji",
+"name_ja": "一心寺",
+"kind": "temple",
+"lat": 34.65307,
+"lon": 135.51082,
+"slot": 600
+},
+{
+"slug": "sukunahikona-jinja",
+"name": "Sukunahikona Jinja",
+"name_ja": "少彦名神社",
+"kind": "shrine",
+"lat": 34.68881,
+"lon": 135.50603,
+"slot": 674
+},
+{
+"slug": "ikasuri-jinja",
+"name": "Ikasuri Jinja",
+"name_ja": "坐摩神社",
+"kind": "shrine",
+"lat": 34.68094,
+"lon": 135.49847,
+"slot": 675
+},
+{
+"slug": "namba-jinja",
+"name": "Namba Jinja",
+"name_ja": "難波神社",
+"kind": "shrine",
+"lat": 34.67882,
+"lon": 135.49997,
+"slot": 676
+},
+{
+"slug": "taiyu-ji",
+"name": "Taiyu-ji",
+"name_ja": "太融寺",
+"kind": "temple",
+"lat": 34.70181,
+"lon": 135.50432,
+"slot": 677
+},
+{
+"slug": "shoman-in-aizendo",
+"name": "Shoman-in Aizendo",
+"name_ja": "愛染堂 勝鬘院",
+"kind": "temple",
+"lat": 34.65739,
+"lon": 135.51259,
+"slot": 678
+},
+{
+"slug": "sanko-jinja",
+"name": "Sanko Jinja",
+"name_ja": "三光神社",
+"kind": "shrine",
+"lat": 34.67305,
+"lon": 135.52939,
+"slot": 679
+},
+{
+"slug": "otori-taisha",
+"name": "Otori Taisha",
+"name_ja": "大鳥大社",
+"kind": "shrine",
+"lat": 34.5369,
+"lon": 135.46076,
+"slot": 680
+},
+{
+"slug": "nanshu-ji",
+"name": "Nanshu-ji",
+"name_ja": "南宗寺",
+"kind": "temple",
+"lat": 34.56905,
+"lon": 135.46857,
+"slot": 681
+},
+{
+"slug": "kanshin-ji",
+"name": "Kanshin-ji",
+"name_ja": "観心寺",
+"kind": "temple",
+"lat": 34.43739,
+"lon": 135.59858,
+"slot": 682
+},
+{
+"slug": "fujii-dera",
+"name": "Fujii-dera",
+"name_ja": "葛井寺",
+"kind": "temple",
+"lat": 34.57004,
+"lon": 135.5966,
+"slot": 683
+},
+{
+"slug": "horyu-ji",
+"name": "Horyu-ji",
+"name_ja": "法隆寺",
+"kind": "temple",
+"lat": 34.6145,
+"lon": 135.7345,
+"slot": 166
+},
+{
+"slug": "toshodai-ji",
+"name": "Toshodai-ji",
+"name_ja": "唐招提寺",
+"kind": "temple",
+"lat": 34.67559,
+"lon": 135.78483,
+"slot": 168
+},
+{
+"slug": "hase-dera",
+"name": "Hase-dera",
+"name_ja": "長谷寺",
+"kind": "temple",
+"lat": 34.53583,
+"lon": 135.90694,
+"slot": 169
+},
+{
+"slug": "tanzan-jinja",
+"name": "Tanzan Jinja",
+"name_ja": "談山神社",
+"kind": "shrine",
+"lat": 34.46583,
+"lon": 135.86167,
+"slot": 170
+},
+{
+"slug": "asuka-dera",
+"name": "Asuka-dera",
+"name_ja": "飛鳥寺",
+"kind": "temple",
+"lat": 34.47865,
+"lon": 135.82018,
+"slot": 171
+},
+{
+"slug": "muro-ji",
+"name": "Muro-ji",
+"name_ja": "室生寺",
+"kind": "temple",
+"lat": 34.53789,
+"lon": 136.04062,
+"slot": 172
+},
+{
+"slug": "omiwa-jinja",
+"name": "Omiwa Jinja",
+"name_ja": "大神神社",
+"kind": "shrine",
+"lat": 34.52878,
+"lon": 135.85302,
+"slot": 486
+},
+{
+"slug": "kinpusen-ji",
+"name": "Kinpusen-ji",
+"name_ja": "金峯山寺",
+"kind": "temple",
+"lat": 34.36838,
+"lon": 135.85885,
+"slot": 561
+},
+{
+"slug": "isonokami-jingu",
+"name": "Isonokami Jingu",
+"name_ja": "石上神宮",
+"kind": "shrine",
+"lat": 34.59781,
+"lon": 135.85202,
+"slot": 597
+},
+{
+"slug": "himuro-jinja",
+"name": "Himuro Jinja",
+"name_ja": "氷室神社",
+"kind": "shrine",
+"lat": 34.68441,
+"lon": 135.83786,
+"slot": 598
+},
+{
+"slug": "saidai-ji",
+"name": "Saidai-ji",
+"name_ja": "西大寺",
+"kind": "temple",
+"lat": 34.69363,
+"lon": 135.77946,
+"slot": 599
+},
+{
+"slug": "chugu-ji",
+"name": "Chugu-ji",
+"name_ja": "中宮寺",
+"kind": "temple",
+"lat": 34.61453,
+"lon": 135.73954,
+"slot": 684
+},
+{
+"slug": "horin-ji-ikaruga",
+"name": "Horin-ji (Ikaruga)",
+"name_ja": "斑鳩 法輪寺",
+"kind": "temple",
+"lat": 34.62249,
+"lon": 135.73888,
+"slot": 685
+},
+{
+"slug": "hokki-ji",
+"name": "Hokki-ji",
+"name_ja": "法起寺",
+"kind": "temple",
+"lat": 34.62305,
+"lon": 135.74621,
+"slot": 686
+},
+{
+"slug": "yoshimizu-jinja",
+"name": "Yoshimizu Jinja",
+"name_ja": "吉水神社",
+"kind": "shrine",
+"lat": 34.36728,
+"lon": 135.86193,
+"slot": 687
+},
+{
+"slug": "nyoirin-ji",
+"name": "Nyoirin-ji",
+"name_ja": "如意輪寺",
+"kind": "temple",
+"lat": 34.36429,
+"lon": 135.868,
+"slot": 688
+},
+{
+"slug": "oka-dera",
+"name": "Oka-dera",
+"name_ja": "岡寺 龍蓋寺",
+"kind": "temple",
+"lat": 34.4718,
+"lon": 135.82832,
+"slot": 690
+},
+{
+"slug": "tachibana-dera",
+"name": "Tachibana-dera",
+"name_ja": "橘寺",
+"kind": "temple",
+"lat": 34.47008,
+"lon": 135.81748,
+"slot": 691
+},
+{
+"slug": "abe-monju-in",
+"name": "Abe Monju-in",
+"name_ja": "安倍文殊院",
+"kind": "temple",
+"lat": 34.50376,
+"lon": 135.84175,
+"slot": 692
+},
+{
+"slug": "kashihara-jingu",
+"name": "Kashihara Jingu",
+"name_ja": "橿原神宮",
+"kind": "shrine",
+"lat": 34.48852,
+"lon": 135.78588,
+"slot": 693
+},
+{
+"slug": "enryaku-ji",
+"name": "Enryaku-ji",
+"name_ja": "延暦寺",
+"kind": "temple",
+"lat": 35.0702,
+"lon": 135.8411,
+"slot": 173
+},
+{
+"slug": "miidera",
+"name": "Miidera",
+"name_ja": "三井寺",
+"kind": "temple",
+"lat": 35.0134,
+"lon": 135.85286,
+"slot": 174
+},
+{
+"slug": "taga-taisha",
+"name": "Taga Taisha",
+"name_ja": "多賀大社",
+"kind": "shrine",
+"lat": 35.22417,
+"lon": 136.29056,
+"slot": 175
+},
+{
+"slug": "hiyoshi-taisha",
+"name": "Hiyoshi Taisha",
+"name_ja": "日吉大社",
+"kind": "shrine",
+"lat": 35.07344,
+"lon": 135.86497,
+"slot": 176
+},
+{
+"slug": "ishiyama-dera",
+"name": "Ishiyama-dera",
+"name_ja": "石山寺",
+"kind": "temple",
+"lat": 34.96042,
+"lon": 135.90562,
+"slot": 177
+},
+{
+"slug": "ukimido-mangetsu-ji",
+"name": "Ukimido (Mangetsu-ji)",
+"name_ja": "海門山満月寺浮御堂",
+"kind": "temple",
+"lat": 35.10985,
+"lon": 135.92158,
+"slot": 558
+},
+{
+"slug": "shirahige-jinja",
+"name": "Shirahige Jinja",
+"name_ja": "白鬚神社",
+"kind": "shrine",
+"lat": 35.27448,
+"lon": 136.01107,
+"slot": 559
+},
+{
+"slug": "chikubushima-hogon-ji",
+"name": "Chikubushima Hogon-ji",
+"name_ja": "竹生島宝厳寺",
+"kind": "temple",
+"lat": 35.42145,
+"lon": 136.14329,
+"slot": 560
+},
+{
+"slug": "himure-hachimangu",
+"name": "Himure Hachimangu",
+"name_ja": "日牟禮八幡宮",
+"kind": "shrine",
+"lat": 35.14122,
+"lon": 136.0897,
+"slot": 603
+},
+{
+"slug": "ikuta-jinja",
+"name": "Ikuta Jinja",
+"name_ja": "生田神社",
+"kind": "shrine",
+"lat": 34.695,
+"lon": 135.19056,
+"slot": 178
+},
+{
+"slug": "nagata-jinja",
+"name": "Nagata Jinja",
+"name_ja": "長田神社",
+"kind": "shrine",
+"lat": 34.67139,
+"lon": 135.14694,
+"slot": 179
+},
+{
+"slug": "engyoji",
+"name": "Engyoji",
+"name_ja": "圓教寺",
+"kind": "temple",
+"lat": 34.89114,
+"lon": 134.65814,
+"slot": 180
+},
+{
+"slug": "taisan-ji",
+"name": "Taisan-ji",
+"name_ja": "太山寺",
+"kind": "temple",
+"lat": 34.6966,
+"lon": 135.0672,
+"slot": 181
+},
+{
+"slug": "nishinomiya-jinja",
+"name": "Nishinomiya Jinja",
+"name_ja": "西宮神社",
+"kind": "shrine",
+"lat": 34.73573,
+"lon": 135.33458,
+"slot": 182
+},
+{
+"slug": "suma-dera",
+"name": "Suma-dera",
+"name_ja": "須磨寺",
+"kind": "temple",
+"lat": 34.64975,
+"lon": 135.11179,
+"slot": 183
+},
+{
+"slug": "minatogawa-jinja",
+"name": "Minatogawa Jinja",
+"name_ja": "湊川神社",
+"kind": "shrine",
+"lat": 34.68158,
+"lon": 135.17549,
+"slot": 553
+},
+{
+"slug": "kinosaki-onsen-ji",
+"name": "Kinosaki Onsen-ji",
+"name_ja": "末代山温泉寺",
+"kind": "temple",
+"lat": 35.62424,
+"lon": 134.80051,
+"slot": 554
+},
+{
+"slug": "arima-onsen-ji",
+"name": "Arima Onsen-ji",
+"name_ja": "有馬 温泉寺",
+"kind": "temple",
+"lat": 34.79582,
+"lon": 135.24822,
+"slot": 601
+},
+{
+"slug": "kumano-hongu-taisha",
+"name": "Kumano Hongu Taisha",
+"name_ja": "熊野本宮大社",
+"kind": "shrine",
+"lat": 33.84,
+"lon": 135.77389,
+"slot": 184
+},
+{
+"slug": "kumano-nachi-taisha",
+"name": "Kumano Nachi Taisha",
+"name_ja": "熊野那智大社",
+"kind": "shrine",
+"lat": 33.66861,
+"lon": 135.89056,
+"slot": 185
+},
+{
+"slug": "kumano-hayatama-taisha",
+"name": "Kumano Hayatama Taisha",
+"name_ja": "熊野速玉大社",
+"kind": "shrine",
+"lat": 33.73195,
+"lon": 135.98372,
+"slot": 186
+},
+{
+"slug": "koyasan-kongobu-ji",
+"name": "Koyasan Kongobu-ji",
+"name_ja": "金剛峯寺",
+"kind": "temple",
+"lat": 34.21403,
+"lon": 135.58433,
+"slot": 187
+},
+{
+"slug": "koyasan-okunoin",
+"name": "Koyasan Okunoin",
+"name_ja": "高野山奥之院",
+"kind": "temple",
+"lat": 34.22299,
+"lon": 135.60574,
+"slot": 188
+},
+{
+"slug": "kimiidera",
+"name": "Kimiidera",
+"name_ja": "紀三井寺",
+"kind": "temple",
+"lat": 34.18508,
+"lon": 135.1901,
+"slot": 189
+},
+{
+"slug": "kokawa-dera",
+"name": "Kokawa-dera",
+"name_ja": "粉河寺",
+"kind": "temple",
+"lat": 34.28096,
+"lon": 135.40591,
+"slot": 190
+},
+{
+"slug": "kamikura-jinja",
+"name": "Kamikura Jinja",
+"name_ja": "神倉神社",
+"kind": "shrine",
+"lat": 33.7222,
+"lon": 135.98281,
+"slot": 551
+},
+{
+"slug": "koyasan-danjo-garan",
+"name": "Koyasan Danjo Garan",
+"name_ja": "高野山壇上伽藍",
+"kind": "temple",
+"lat": 34.21344,
+"lon": 135.57996,
+"slot": 552
+},
+{
+"slug": "kongo-sanmai-in",
+"name": "Kongo Sanmai-in",
+"name_ja": "高野山 金剛三昧院",
+"kind": "temple",
+"lat": 34.21012,
+"lon": 135.58698,
+"slot": 610
+},
+{
+"slug": "honman-ji",
+"name": "Honman-ji",
+"name_ja": "本満寺",
+"kind": "temple",
+"lat": 35.03202,
+"lon": 135.767898,
+"slot": 780
+},
+{
+"slug": "uho-in-nishijin-shoten",
+"name": "Uho-in (Nishijin Shoten)",
+"name_ja": "西陣聖天 雨宝院",
+"kind": "temple",
+"lat": 35.03241,
+"lon": 135.746451,
+"slot": 782
+},
+{
+"slug": "kumano-nyakuoji-jinja",
+"name": "Kumano Nyakuoji Jinja",
+"name_ja": "熊野若王子神社",
+"kind": "shrine",
+"lat": 35.015734,
+"lon": 135.796311,
+"slot": 787
+},
+{
+"slug": "nison-in",
+"name": "Nison-in",
+"name_ja": "二尊院",
+"kind": "temple",
+"lat": 35.02125,
+"lon": 135.667897,
+"slot": 789
+},
+{
+"slug": "jurin-ji-narihira-dera",
+"name": "Jurin-ji (Narihira-dera)",
+"name_ja": "なりひら寺 十輪寺",
+"kind": "temple",
+"lat": 34.944249,
+"lon": 135.656981,
+"slot": 792
+},
+{
+"slug": "shoji-ji",
+"name": "Shoji-ji",
+"name_ja": "花の寺 勝持寺",
+"kind": "temple",
+"lat": 34.96071,
+"lon": 135.651781,
+"slot": 793
+},
+{
+"slug": "oharano-jinja",
+"name": "Oharano Jinja",
+"name_ja": "大原野神社",
+"kind": "shrine",
+"lat": 34.960371,
+"lon": 135.656254,
+"slot": 794
+},
+{
+"slug": "josho-koji",
+"name": "Josho-koji",
+"name_ja": "常照皇寺",
+"kind": "temple",
+"lat": 35.20093,
+"lon": 135.685293,
+"slot": 795
+},
+{
+"slug": "myoren-ji",
+"name": "Myoren-ji",
+"name_ja": "妙蓮寺",
+"kind": "temple",
+"lat": 35.034588,
+"lon": 135.750009,
+"slot": 796
+},
+{
+"slug": "senbon-enma-do-injo-ji",
+"name": "Senbon Enma-do (Injo-ji)",
+"name_ja": "千本ゑんま堂 引接寺",
+"kind": "temple",
+"lat": 35.035191,
+"lon": 135.740573,
+"slot": 799
+},
+{
+"slug": "sakuranomiya",
+"name": "Sakuranomiya",
+"name_ja": "櫻宮",
+"kind": "shrine",
+"lat": 34.700871,
+"lon": 135.52355,
+"slot": 808
+},
+{
+"slug": "sakuramoto-bo",
+"name": "Sakuramoto-bo",
+"name_ja": "櫻本坊",
+"kind": "temple",
+"lat": 34.361173,
+"lon": 135.863284,
+"slot": 801
+},
+{
+"slug": "kinpu-jinja",
+"name": "Kinpu Jinja",
+"name_ja": "金峯神社",
+"kind": "shrine",
+"lat": 34.342749,
+"lon": 135.881893,
+"slot": 803
+},
+{
+"slug": "butsuryu-ji",
+"name": "Butsuryu-ji",
+"name_ja": "佛隆寺",
+"kind": "temple",
+"lat": 34.515197,
+"lon": 136.009669,
+"slot": 805
+},
+{
+"slug": "ono-dera",
+"name": "Ono-dera",
+"name_ja": "大野寺",
+"kind": "temple",
+"lat": 34.562685,
+"lon": 136.015676,
+"slot": 806
+},
+{
+"slug": "tsubosaka-dera",
+"name": "Tsubosaka-dera",
+"name_ja": "壷阪寺 南法華寺",
+"kind": "temple",
+"lat": 34.426545,
+"lon": 135.810299,
+"slot": 812
+},
+{
+"slug": "negoro-ji",
+"name": "Negoro-ji",
+"name_ja": "根來寺",
+"kind": "temple",
+"lat": 34.287836,
+"lon": 135.317884,
+"slot": 809
+},
+{
+"slug": "aekuni-jinja",
+"name": "Aekuni Jinja",
+"name_ja": "敢國神社",
+"kind": "shrine",
+"lat": 34.78737,
+"lon": 136.16401,
+"slot": 1026
+},
+{
+"slug": "takebe-taisha",
+"name": "Takebe Taisha",
+"name_ja": "建部大社",
+"kind": "shrine",
+"lat": 34.973582,
+"lon": 135.913577,
+"slot": 1028
+},
+{
+"slug": "kono-jinja-motoise",
+"name": "Kono Jinja (Motoise)",
+"name_ja": "籠神社",
+"kind": "shrine",
+"lat": 35.582862,
+"lon": 135.196776,
+"slot": 1029
+},
+{
+"slug": "hinokuma-jingu-and-kunikakasu-jingu-nichizengu",
+"name": "Hinokuma Jingu and Kunikakasu Jingu (Nichizengu)",
+"name_ja": "日前神宮・國懸神宮",
+"kind": "shrine",
+"lat": 34.228847,
+"lon": 135.202008,
+"slot": 1032
+},
+{
+"slug": "itakiso-jinja",
+"name": "Itakiso Jinja",
+"name_ja": "伊太祁曽神社",
+"kind": "shrine",
+"lat": 34.201805,
+"lon": 135.249996,
+"slot": 1033
+},
+{
+"slug": "kibitsu-jinja",
+"name": "Kibitsu Jinja",
+"name_ja": "吉備津神社",
+"kind": "shrine",
+"lat": 34.67067,
+"lon": 133.85061,
+"slot": 253
+},
+{
+"slug": "kibitsuhiko-jinja",
+"name": "Kibitsuhiko Jinja",
+"name_ja": "吉備津彦神社",
+"kind": "shrine",
+"lat": 34.67678,
+"lon": 133.86396,
+"slot": 254
+},
+{
+"slug": "hofu-tenmangu",
+"name": "Hofu Tenmangu",
+"name_ja": "防府天満宮",
+"kind": "shrine",
+"lat": 34.06328,
+"lon": 131.57406,
+"slot": 255
+},
+{
+"slug": "senko-ji",
+"name": "Senko-ji",
+"name_ja": "千光寺",
+"kind": "temple",
+"lat": 34.41092,
+"lon": 133.19878,
+"slot": 256
+},
+{
+"slug": "miho-jinja",
+"name": "Miho Jinja",
+"name_ja": "美保神社",
+"kind": "shrine",
+"lat": 35.56222,
+"lon": 133.30611,
+"slot": 257
+},
+{
+"slug": "yaegaki-jinja",
+"name": "Yaegaki Jinja",
+"name_ja": "八重垣神社",
+"kind": "shrine",
+"lat": 35.42904,
+"lon": 133.07368,
+"slot": 258
+},
+{
+"slug": "ruriko-ji",
+"name": "Ruriko-ji",
+"name_ja": "瑠璃光寺",
+"kind": "temple",
+"lat": 34.19018,
+"lon": 131.47292,
+"slot": 259
+},
+{
+"slug": "izumo-daijingu",
+"name": "Izumo Daijingu",
+"name_ja": "出雲大神宮",
+"kind": "shrine",
+"lat": 35.05941,
+"lon": 135.57841,
+"slot": 260
+},
+{
+"slug": "akama-jingu",
+"name": "Akama Jingu",
+"name_ja": "赤間神宮",
+"kind": "shrine",
+"lat": 33.95972,
+"lon": 130.94847,
+"slot": 261
+},
+{
+"slug": "daisho-in",
+"name": "Daisho-in",
+"name_ja": "大聖院",
+"kind": "temple",
+"lat": 34.29172,
+"lon": 132.31861,
+"slot": 490
+},
+{
+"slug": "toyokuni-jinja",
+"name": "Toyokuni Jinja",
+"name_ja": "豊国神社",
+"kind": "shrine",
+"lat": 34.29733,
+"lon": 132.32021,
+"slot": 491
+},
+{
+"slug": "fudoin",
+"name": "Fudoin",
+"name_ja": "不動院",
+"kind": "temple",
+"lat": 34.42703,
+"lon": 132.47111,
+"slot": 492
+},
+{
+"slug": "mitaki-dera",
+"name": "Mitaki-dera",
+"name_ja": "三瀧寺",
+"kind": "temple",
+"lat": 34.42034,
+"lon": 132.43763,
+"slot": 493
+},
+{
+"slug": "hinomisaki-jinja",
+"name": "Hinomisaki Jinja",
+"name_ja": "日御碕神社",
+"kind": "shrine",
+"lat": 35.42956,
+"lon": 132.6296,
+"slot": 565
+},
+{
+"slug": "jodo-ji-onomichi",
+"name": "Jodo-ji Onomichi",
+"name_ja": "転法輪山 浄土寺",
+"kind": "temple",
+"lat": 34.41197,
+"lon": 133.2105,
+"slot": 567
+},
+{
+"slug": "achi-jinja",
+"name": "Achi Jinja",
+"name_ja": "阿智神社",
+"kind": "shrine",
+"lat": 34.59766,
+"lon": 133.77342,
+"slot": 569
+},
+{
+"slug": "kikko-jinja",
+"name": "Kikko Jinja",
+"name_ja": "吉香神社",
+"kind": "shrine",
+"lat": 34.17205,
+"lon": 132.17674,
+"slot": 570
+},
+{
+"slug": "shoin-jinja-hagi",
+"name": "Shoin Jinja (Hagi)",
+"name_ja": "松陰神社",
+"kind": "shrine",
+"lat": 34.41213,
+"lon": 131.41827,
+"slot": 571
+},
+{
+"slug": "hiroshima-gokoku-jinja",
+"name": "Hiroshima Gokoku Jinja",
+"name_ja": "廣島護國神社",
+"kind": "shrine",
+"lat": 34.40122,
+"lon": 132.45869,
+"slot": 612
+},
+{
+"slug": "saidai-ji-kannon-in",
+"name": "Saidai-ji Kannon-in",
+"name_ja": "西大寺観音院",
+"kind": "temple",
+"lat": 34.65367,
+"lon": 134.03805,
+"slot": 614
+},
+{
+"slug": "kotohira-gu",
+"name": "Kotohira-gu",
+"name_ja": "金刀比羅宮",
+"kind": "shrine",
+"lat": 34.18417,
+"lon": 133.80972,
+"slot": 262
+},
+{
+"slug": "zentsu-ji",
+"name": "Zentsu-ji",
+"name_ja": "善通寺",
+"kind": "temple",
+"lat": 34.22511,
+"lon": 133.77414,
+"slot": 263
+},
+{
+"slug": "ishite-ji",
+"name": "Ishite-ji",
+"name_ja": "石手寺",
+"kind": "temple",
+"lat": 33.84786,
+"lon": 132.79647,
+"slot": 264
+},
+{
+"slug": "oyamazumi-jinja",
+"name": "Oyamazumi Jinja",
+"name_ja": "大山祇神社",
+"kind": "shrine",
+"lat": 34.2479,
+"lon": 133.00581,
+"slot": 265
+},
+{
+"slug": "ryozen-ji",
+"name": "Ryozen-ji",
+"name_ja": "霊山寺",
+"kind": "temple",
+"lat": 34.1598,
+"lon": 134.50259,
+"slot": 266
+},
+{
+"slug": "okubo-ji",
+"name": "Okubo-ji",
+"name_ja": "大窪寺",
+"kind": "temple",
+"lat": 34.19139,
+"lon": 134.20672,
+"slot": 267
+},
+{
+"slug": "iwaya-ji",
+"name": "Iwaya-ji",
+"name_ja": "岩屋寺",
+"kind": "temple",
+"lat": 33.66711,
+"lon": 132.96784,
+"slot": 268
+},
+{
+"slug": "yashima-ji",
+"name": "Yashima-ji",
+"name_ja": "屋島寺",
+"kind": "temple",
+"lat": 34.35792,
+"lon": 134.10125,
+"slot": 269
+},
+{
+"slug": "unpen-ji",
+"name": "Unpen-ji",
+"name_ja": "雲辺寺",
+"kind": "temple",
+"lat": 34.03522,
+"lon": 133.72372,
+"slot": 270
+},
+{
+"slug": "isaniwa-jinja",
+"name": "Isaniwa Jinja",
+"name_ja": "伊佐爾波神社",
+"kind": "shrine",
+"lat": 33.85075,
+"lon": 132.78896,
+"slot": 572
+},
+{
+"slug": "go-o-jinja-naoshima",
+"name": "Go'o Jinja (Naoshima)",
+"name_ja": "直島 護王神社",
+"kind": "shrine",
+"lat": 34.45976,
+"lon": 133.99844,
+"slot": 613
+},
+{
+"slug": "gokuraku-ji-naruto",
+"name": "Gokuraku-ji (Naruto)",
+"name_ja": "極楽寺",
+"kind": "temple",
+"lat": 34.15616,
+"lon": 134.490209,
+"slot": 850
+},
+{
+"slug": "konsen-ji",
+"name": "Konsen-ji",
+"name_ja": "金泉寺",
+"kind": "temple",
+"lat": 34.147408,
+"lon": 134.468526,
+"slot": 851
+},
+{
+"slug": "dainichi-ji-itano",
+"name": "Dainichi-ji (Itano)",
+"name_ja": "黒巌山 大日寺",
+"kind": "temple",
+"lat": 34.151739,
+"lon": 134.430767,
+"slot": 852
+},
+{
+"slug": "jizo-ji-itano",
+"name": "Jizo-ji (Itano)",
+"name_ja": "地蔵寺",
+"kind": "temple",
+"lat": 34.137199,
+"lon": 134.431945,
+"slot": 853
+},
+{
+"slug": "anraku-ji-kamiita",
+"name": "Anraku-ji (Kamiita)",
+"name_ja": "上板 安楽寺",
+"kind": "temple",
+"lat": 34.11811,
+"lon": 134.388477,
+"slot": 854
+},
+{
+"slug": "juraku-ji",
+"name": "Juraku-ji",
+"name_ja": "十楽寺",
+"kind": "temple",
+"lat": 34.120688,
+"lon": 134.378031,
+"slot": 855
+},
+{
+"slug": "kumadani-ji",
+"name": "Kumadani-ji",
+"name_ja": "熊谷寺",
+"kind": "temple",
+"lat": 34.122731,
+"lon": 134.340052,
+"slot": 856
+},
+{
+"slug": "horin-ji-awa",
+"name": "Horin-ji (Awa)",
+"name_ja": "法輪寺",
+"kind": "temple",
+"lat": 34.104098,
+"lon": 134.333602,
+"slot": 857
+},
+{
+"slug": "kirihata-ji",
+"name": "Kirihata-ji",
+"name_ja": "切幡寺",
+"kind": "temple",
+"lat": 34.107726,
+"lon": 134.304303,
+"slot": 858
+},
+{
+"slug": "fujii-dera-yoshinogawa",
+"name": "Fujii-dera (Yoshinogawa)",
+"name_ja": "藤井寺",
+"kind": "temple",
+"lat": 34.051669,
+"lon": 134.348534,
+"slot": 382
+},
+{
+"slug": "shosan-ji",
+"name": "Shosan-ji",
+"name_ja": "焼山寺",
+"kind": "temple",
+"lat": 33.985057,
+"lon": 134.310411,
+"slot": 859
+},
+{
+"slug": "dainichi-ji-tokushima",
+"name": "Dainichi-ji (Tokushima)",
+"name_ja": "大栗山 大日寺",
+"kind": "temple",
+"lat": 34.038107,
+"lon": 134.462661,
+"slot": 860
+},
+{
+"slug": "joraku-ji",
+"name": "Joraku-ji",
+"name_ja": "常楽寺",
+"kind": "temple",
+"lat": 34.050358,
+"lon": 134.475952,
+"slot": 861
+},
+{
+"slug": "awa-kokubun-ji",
+"name": "Awa Kokubun-ji",
+"name_ja": "阿波国分寺",
+"kind": "temple",
+"lat": 34.055547,
+"lon": 134.473629,
+"slot": 862
+},
+{
+"slug": "kannon-ji-tokushima",
+"name": "Kannon-ji (Tokushima)",
+"name_ja": "観音寺",
+"kind": "temple",
+"lat": 34.068488,
+"lon": 134.474253,
+"slot": 863
+},
+{
+"slug": "ido-ji",
+"name": "Ido-ji",
+"name_ja": "井戸寺",
+"kind": "temple",
+"lat": 34.085172,
+"lon": 134.485499,
+"slot": 864
+},
+{
+"slug": "onzan-ji",
+"name": "Onzan-ji",
+"name_ja": "恩山寺",
+"kind": "temple",
+"lat": 33.986098,
+"lon": 134.577861,
+"slot": 865
+},
+{
+"slug": "tatsue-ji",
+"name": "Tatsue-ji",
+"name_ja": "立江寺",
+"kind": "temple",
+"lat": 33.967815,
+"lon": 134.605837,
+"slot": 866
+},
+{
+"slug": "kakurin-ji",
+"name": "Kakurin-ji",
+"name_ja": "鶴林寺",
+"kind": "temple",
+"lat": 33.914127,
+"lon": 134.505258,
+"slot": 867
+},
+{
+"slug": "tairyu-ji",
+"name": "Tairyu-ji",
+"name_ja": "太龍寺",
+"kind": "temple",
+"lat": 33.882508,
+"lon": 134.521789,
+"slot": 316
+},
+{
+"slug": "yakuo-ji",
+"name": "Yakuo-ji",
+"name_ja": "薬王寺",
+"kind": "temple",
+"lat": 33.732297,
+"lon": 134.527592,
+"slot": 383
+},
+{
+"slug": "hotsumisaki-ji",
+"name": "Hotsumisaki-ji",
+"name_ja": "最御崎寺",
+"kind": "temple",
+"lat": 33.249085,
+"lon": 134.175944,
+"slot": 869
+},
+{
+"slug": "shinsho-ji",
+"name": "Shinsho-ji",
+"name_ja": "津照寺",
+"kind": "temple",
+"lat": 33.288237,
+"lon": 134.148276,
+"slot": 870
+},
+{
+"slug": "kongocho-ji",
+"name": "Kongocho-ji",
+"name_ja": "金剛頂寺",
+"kind": "temple",
+"lat": 33.307073,
+"lon": 134.122851,
+"slot": 871
+},
+{
+"slug": "konomine-ji",
+"name": "Konomine-ji",
+"name_ja": "神峯寺",
+"kind": "temple",
+"lat": 33.46753,
+"lon": 133.974988,
+"slot": 872
+},
+{
+"slug": "dainichi-ji-konan",
+"name": "Dainichi-ji (Konan)",
+"name_ja": "法界山 大日寺",
+"kind": "temple",
+"lat": 33.5778,
+"lon": 133.705078,
+"slot": 873
+},
+{
+"slug": "tosa-kokubun-ji",
+"name": "Tosa Kokubun-ji",
+"name_ja": "土佐国分寺",
+"kind": "temple",
+"lat": 33.598785,
+"lon": 133.640463,
+"slot": 874
+},
+{
+"slug": "zenraku-ji",
+"name": "Zenraku-ji",
+"name_ja": "善楽寺",
+"kind": "temple",
+"lat": 33.591853,
+"lon": 133.57771,
+"slot": 875
+},
+{
+"slug": "zenjibu-ji",
+"name": "Zenjibu-ji",
+"name_ja": "禅師峰寺",
+"kind": "temple",
+"lat": 33.526709,
+"lon": 133.611394,
+"slot": 876
+},
+{
+"slug": "sekkei-ji",
+"name": "Sekkei-ji",
+"name_ja": "雪蹊寺",
+"kind": "temple",
+"lat": 33.500856,
+"lon": 133.54313,
+"slot": 877
+},
+{
+"slug": "tanema-ji",
+"name": "Tanema-ji",
+"name_ja": "種間寺",
+"kind": "temple",
+"lat": 33.491704,
+"lon": 133.487667,
+"slot": 878
+},
+{
+"slug": "kiyotaki-ji",
+"name": "Kiyotaki-ji",
+"name_ja": "清瀧寺",
+"kind": "temple",
+"lat": 33.512477,
+"lon": 133.409706,
+"slot": 879
+},
+{
+"slug": "shoryu-ji",
+"name": "Shoryu-ji",
+"name_ja": "青龍寺",
+"kind": "temple",
+"lat": 33.426034,
+"lon": 133.450815,
+"slot": 880
+},
+{
+"slug": "iwamoto-ji",
+"name": "Iwamoto-ji",
+"name_ja": "岩本寺",
+"kind": "temple",
+"lat": 33.208002,
+"lon": 133.134626,
+"slot": 317
+},
+{
+"slug": "kongofuku-ji",
+"name": "Kongofuku-ji",
+"name_ja": "金剛福寺",
+"kind": "temple",
+"lat": 32.725994,
+"lon": 133.018536,
+"slot": 881
+},
+{
+"slug": "enko-ji",
+"name": "Enko-ji",
+"name_ja": "延光寺",
+"kind": "temple",
+"lat": 32.961314,
+"lon": 132.774073,
+"slot": 882
+},
+{
+"slug": "kanjizai-ji",
+"name": "Kanjizai-ji",
+"name_ja": "観自在寺",
+"kind": "temple",
+"lat": 32.964687,
+"lon": 132.564076,
+"slot": 883
+},
+{
+"slug": "ryuko-ji-uwajima",
+"name": "Ryuko-ji (Uwajima)",
+"name_ja": "龍光寺",
+"kind": "temple",
+"lat": 33.295199,
+"lon": 132.598492,
+"slot": 884
+},
+{
+"slug": "butsumoku-ji",
+"name": "Butsumoku-ji",
+"name_ja": "佛木寺",
+"kind": "temple",
+"lat": 33.310606,
+"lon": 132.581484,
+"slot": 885
+},
+{
+"slug": "meiseki-ji",
+"name": "Meiseki-ji",
+"name_ja": "明石寺",
+"kind": "temple",
+"lat": 33.369234,
+"lon": 132.519022,
+"slot": 886
+},
+{
+"slug": "daiho-ji",
+"name": "Daiho-ji",
+"name_ja": "大寶寺",
+"kind": "temple",
+"lat": 33.661236,
+"lon": 132.911587,
+"slot": 887
+},
+{
+"slug": "joruri-ji-matsuyama",
+"name": "Joruri-ji (Matsuyama)",
+"name_ja": "医王山 浄瑠璃寺",
+"kind": "temple",
+"lat": 33.753653,
+"lon": 132.819157,
+"slot": 900
+},
+{
+"slug": "yasaka-ji",
+"name": "Yasaka-ji",
+"name_ja": "八坂寺",
+"kind": "temple",
+"lat": 33.757975,
+"lon": 132.812808,
+"slot": 901
+},
+{
+"slug": "sairin-ji-matsuyama",
+"name": "Sairin-ji (Matsuyama)",
+"name_ja": "西林寺",
+"kind": "temple",
+"lat": 33.793564,
+"lon": 132.81386,
+"slot": 902
+},
+{
+"slug": "jodo-ji-matsuyama",
+"name": "Jodo-ji (Matsuyama)",
+"name_ja": "浄土寺",
+"kind": "temple",
+"lat": 33.81662,
+"lon": 132.808311,
+"slot": 903
+},
+{
+"slug": "hanta-ji",
+"name": "Hanta-ji",
+"name_ja": "繁多寺",
+"kind": "temple",
+"lat": 33.827983,
+"lon": 132.804264,
+"slot": 904
+},
+{
+"slug": "taisan-ji-matsuyama",
+"name": "Taisan-ji (Matsuyama)",
+"name_ja": "龍雲山 太山寺",
+"kind": "temple",
+"lat": 33.885004,
+"lon": 132.715021,
+"slot": 905
+},
+{
+"slug": "enmyo-ji",
+"name": "Enmyo-ji",
+"name_ja": "圓明寺",
+"kind": "temple",
+"lat": 33.89168,
+"lon": 132.739789,
+"slot": 906
+},
+{
+"slug": "enmei-ji-imabari",
+"name": "Enmei-ji (Imabari)",
+"name_ja": "延命寺",
+"kind": "temple",
+"lat": 34.066841,
+"lon": 132.963997,
+"slot": 907
+},
+{
+"slug": "nankobo",
+"name": "Nankobo",
+"name_ja": "南光坊",
+"kind": "temple",
+"lat": 34.068429,
+"lon": 132.995676,
+"slot": 908
+},
+{
+"slug": "taisan-ji-imabari",
+"name": "Taisan-ji (Imabari)",
+"name_ja": "泰山寺",
+"kind": "temple",
+"lat": 34.05041,
+"lon": 132.974748,
+"slot": 909
+},
+{
+"slug": "eifuku-ji-imabari",
+"name": "Eifuku-ji (Imabari)",
+"name_ja": "栄福寺",
+"kind": "temple",
+"lat": 34.029781,
+"lon": 132.978185,
+"slot": 910
+},
+{
+"slug": "senyu-ji",
+"name": "Senyu-ji",
+"name_ja": "仙遊寺",
+"kind": "temple",
+"lat": 34.013284,
+"lon": 132.97735,
+"slot": 911
+},
+{
+"slug": "iyo-kokubun-ji",
+"name": "Iyo Kokubun-ji",
+"name_ja": "伊予国分寺",
+"kind": "temple",
+"lat": 34.026139,
+"lon": 133.025559,
+"slot": 912
+},
+{
+"slug": "yokomine-ji",
+"name": "Yokomine-ji",
+"name_ja": "横峰寺",
+"kind": "temple",
+"lat": 33.837618,
+"lon": 133.111091,
+"slot": 913
+},
+{
+"slug": "koon-ji",
+"name": "Koon-ji",
+"name_ja": "香園寺",
+"kind": "temple",
+"lat": 33.893603,
+"lon": 133.103411,
+"slot": 914
+},
+{
+"slug": "hoju-ji-saijo",
+"name": "Hoju-ji (Saijo)",
+"name_ja": "宝寿寺",
+"kind": "temple",
+"lat": 33.897301,
+"lon": 133.115116,
+"slot": 915
+},
+{
+"slug": "kichijo-ji-saijo",
+"name": "Kichijo-ji (Saijo)",
+"name_ja": "吉祥寺",
+"kind": "temple",
+"lat": 33.895773,
+"lon": 133.129151,
+"slot": 916
+},
+{
+"slug": "maegami-ji",
+"name": "Maegami-ji",
+"name_ja": "前神寺",
+"kind": "temple",
+"lat": 33.890361,
+"lon": 133.160562,
+"slot": 917
+},
+{
+"slug": "sankaku-ji",
+"name": "Sankaku-ji",
+"name_ja": "三角寺",
+"kind": "temple",
+"lat": 33.967373,
+"lon": 133.586636,
+"slot": 918
+},
+{
+"slug": "daiko-ji-mitoyo",
+"name": "Daiko-ji (Mitoyo)",
+"name_ja": "大興寺",
+"kind": "temple",
+"lat": 34.102408,
+"lon": 133.719143,
+"slot": 919
+},
+{
+"slug": "jinne-in",
+"name": "Jinne-in",
+"name_ja": "神恵院",
+"kind": "temple",
+"lat": 34.13401,
+"lon": 133.64736,
+"slot": 920
+},
+{
+"slug": "kannon-ji-kan-onji",
+"name": "Kannon-ji (Kan'onji)",
+"name_ja": "七宝山 観音寺",
+"kind": "temple",
+"lat": 34.134505,
+"lon": 133.647573,
+"slot": 921
+},
+{
+"slug": "motoyama-ji",
+"name": "Motoyama-ji",
+"name_ja": "本山寺",
+"kind": "temple",
+"lat": 34.139729,
+"lon": 133.693809,
+"slot": 922
+},
+{
+"slug": "iyadani-ji",
+"name": "Iyadani-ji",
+"name_ja": "弥谷寺",
+"kind": "temple",
+"lat": 34.229987,
+"lon": 133.724358,
+"slot": 923
+},
+{
+"slug": "mandara-ji",
+"name": "Mandara-ji",
+"name_ja": "曼荼羅寺",
+"kind": "temple",
+"lat": 34.223332,
+"lon": 133.750318,
+"slot": 924
+},
+{
+"slug": "shusshaka-ji",
+"name": "Shusshaka-ji",
+"name_ja": "出釈迦寺",
+"kind": "temple",
+"lat": 34.219139,
+"lon": 133.750251,
+"slot": 925
+},
+{
+"slug": "koyama-ji",
+"name": "Koyama-ji",
+"name_ja": "甲山寺",
+"kind": "temple",
+"lat": 34.233066,
+"lon": 133.765724,
+"slot": 926
+},
+{
+"slug": "konzo-ji",
+"name": "Konzo-ji",
+"name_ja": "金倉寺",
+"kind": "temple",
+"lat": 34.25008,
+"lon": 133.780883,
+"slot": 927
+},
+{
+"slug": "doryu-ji",
+"name": "Doryu-ji",
+"name_ja": "道隆寺",
+"kind": "temple",
+"lat": 34.276717,
+"lon": 133.762855,
+"slot": 928
+},
+{
+"slug": "gosho-ji",
+"name": "Gosho-ji",
+"name_ja": "郷照寺",
+"kind": "temple",
+"lat": 34.30669,
+"lon": 133.824211,
+"slot": 929
+},
+{
+"slug": "tenno-ji-sakaide",
+"name": "Tenno-ji (Sakaide)",
+"name_ja": "天皇寺",
+"kind": "temple",
+"lat": 34.311467,
+"lon": 133.882816,
+"slot": 930
+},
+{
+"slug": "sanuki-kokubun-ji",
+"name": "Sanuki Kokubun-ji",
+"name_ja": "讃岐国分寺",
+"kind": "temple",
+"lat": 34.30309,
+"lon": 133.944163,
+"slot": 931
+},
+{
+"slug": "negoro-ji-takamatsu",
+"name": "Negoro-ji (Takamatsu)",
+"name_ja": "根香寺",
+"kind": "temple",
+"lat": 34.344507,
+"lon": 133.960554,
+"slot": 933
+},
+{
+"slug": "ichinomiya-ji",
+"name": "Ichinomiya-ji",
+"name_ja": "一宮寺",
+"kind": "temple",
+"lat": 34.286383,
+"lon": 134.026543,
+"slot": 934
+},
+{
+"slug": "yakuri-ji",
+"name": "Yakuri-ji",
+"name_ja": "八栗寺",
+"kind": "temple",
+"lat": 34.359922,
+"lon": 134.139869,
+"slot": 935
+},
+{
+"slug": "shido-ji",
+"name": "Shido-ji",
+"name_ja": "志度寺",
+"kind": "temple",
+"lat": 34.32425,
+"lon": 134.179641,
+"slot": 936
+},
+{
+"slug": "nagao-ji",
+"name": "Nagao-ji",
+"name_ja": "長尾寺",
+"kind": "temple",
+"lat": 34.266675,
+"lon": 134.171709,
+"slot": 937
+},
+{
+"slug": "munakata-taisha",
+"name": "Munakata Taisha",
+"name_ja": "宗像大社",
+"kind": "shrine",
+"lat": 33.83139,
+"lon": 130.51389,
+"slot": 271
+},
+{
+"slug": "kushida-jinja",
+"name": "Kushida Jinja",
+"name_ja": "櫛田神社",
+"kind": "shrine",
+"lat": 33.59297,
+"lon": 130.41047,
+"slot": 272
+},
+{
+"slug": "usa-jingu",
+"name": "Usa Jingu",
+"name_ja": "宇佐神宮",
+"kind": "shrine",
+"lat": 33.52611,
+"lon": 131.37472,
+"slot": 273
+},
+{
+"slug": "hikosan-jingu",
+"name": "Hikosan Jingu",
+"name_ja": "英彦山神宮",
+"kind": "shrine",
+"lat": 33.48388,
+"lon": 130.91035,
+"slot": 274
+},
+{
+"slug": "yutoku-inari-jinja",
+"name": "Yutoku Inari Jinja",
+"name_ja": "祐徳稲荷神社",
+"kind": "shrine",
+"lat": 33.07361,
+"lon": 130.10833,
+"slot": 275
+},
+{
+"slug": "suwa-jinja-nagasaki",
+"name": "Suwa Jinja Nagasaki",
+"name_ja": "諏訪神社",
+"kind": "shrine",
+"lat": 32.75408,
+"lon": 129.88157,
+"slot": 276
+},
+{
+"slug": "kato-jinja",
+"name": "Kato Jinja",
+"name_ja": "加藤神社",
+"kind": "shrine",
+"lat": 32.80701,
+"lon": 130.70512,
+"slot": 277
+},
+{
+"slug": "aso-jinja",
+"name": "Aso Jinja",
+"name_ja": "阿蘇神社",
+"kind": "shrine",
+"lat": 32.94778,
+"lon": 131.11597,
+"slot": 278
+},
+{
+"slug": "takachiho-jinja",
+"name": "Takachiho Jinja",
+"name_ja": "高千穂神社",
+"kind": "shrine",
+"lat": 32.70667,
+"lon": 131.30167,
+"slot": 279
+},
+{
+"slug": "amanoiwato-jinja",
+"name": "Amanoiwato Jinja",
+"name_ja": "天岩戸神社",
+"kind": "shrine",
+"lat": 32.73444,
+"lon": 131.35056,
+"slot": 280
+},
+{
+"slug": "miyazaki-jingu",
+"name": "Miyazaki Jingu",
+"name_ja": "宮﨑神宮",
+"kind": "shrine",
+"lat": 31.93833,
+"lon": 131.42351,
+"slot": 281
+},
+{
+"slug": "udo-jingu",
+"name": "Udo Jingu",
+"name_ja": "鵜戸神宮",
+"kind": "shrine",
+"lat": 31.65028,
+"lon": 131.46667,
+"slot": 282
+},
+{
+"slug": "aoshima-jinja",
+"name": "Aoshima Jinja",
+"name_ja": "青島神社",
+"kind": "shrine",
+"lat": 31.80472,
+"lon": 131.47472,
+"slot": 283
+},
+{
+"slug": "kirishima-jingu",
+"name": "Kirishima Jingu",
+"name_ja": "霧島神宮",
+"kind": "shrine",
+"lat": 31.85894,
+"lon": 130.87186,
+"slot": 284
+},
+{
+"slug": "terukuni-jinja",
+"name": "Terukuni Jinja",
+"name_ja": "照國神社",
+"kind": "shrine",
+"lat": 31.59481,
+"lon": 130.55008,
+"slot": 285
+},
+{
+"slug": "izumi-jinja",
+"name": "Izumi Jinja",
+"name_ja": "出水神社",
+"kind": "shrine",
+"lat": 32.79197,
+"lon": 130.7343,
+"slot": 286
+},
+{
+"slug": "shikanoshima-jinja",
+"name": "Shikanoshima Jinja",
+"name_ja": "志賀海神社",
+"kind": "shrine",
+"lat": 33.6642,
+"lon": 130.3089,
+"slot": 287
+},
+{
+"slug": "sumiyoshi-jinja-hakata",
+"name": "Sumiyoshi Jinja Hakata",
+"name_ja": "住吉神社",
+"kind": "shrine",
+"lat": 33.58591,
+"lon": 130.4137,
+"slot": 288
+},
+{
+"slug": "kashii-gu",
+"name": "Kashii-gu",
+"name_ja": "香椎宮",
+"kind": "shrine",
+"lat": 33.65361,
+"lon": 130.45278,
+"slot": 289
+},
+{
+"slug": "kamado-jinja",
+"name": "Kamado Jinja",
+"name_ja": "宝満宮 竈門神社",
+"kind": "shrine",
+"lat": 33.52884,
+"lon": 130.55244,
+"slot": 573
+},
+{
+"slug": "kanzeon-ji",
+"name": "Kanzeon-ji",
+"name_ja": "観世音寺",
+"kind": "temple",
+"lat": 33.51536,
+"lon": 130.52157,
+"slot": 615
+},
+{
+"slug": "tocho-ji",
+"name": "Tocho-ji",
+"name_ja": "南岳山 東長寺",
+"kind": "temple",
+"lat": 33.59527,
+"lon": 130.41432,
+"slot": 574
+},
+{
+"slug": "kofuku-ji-nagasaki",
+"name": "Kofuku-ji (Nagasaki)",
+"name_ja": "長崎 興福寺",
+"kind": "temple",
+"lat": 32.74787,
+"lon": 129.8839,
+"slot": 616
+},
+{
+"slug": "fukusai-ji",
+"name": "Fukusai-ji",
+"name_ja": "福済寺",
+"kind": "temple",
+"lat": 32.75327,
+"lon": 129.87495,
+"slot": 959
+},
+{
+"slug": "shofuku-ji-nagasaki",
+"name": "Shofuku-ji (Nagasaki)",
+"name_ja": "聖福寺",
+"kind": "temple",
+"lat": 32.753,
+"lon": 129.87704,
+"slot": 960
+},
+{
+"slug": "sanno-jinja-nagasaki",
+"name": "Sanno Jinja (Nagasaki)",
+"name_ja": "山王神社",
+"kind": "shrine",
+"lat": 32.76734,
+"lon": 129.868428,
+"slot": 961
+},
+{
+"slug": "wakamiya-inari-jinja",
+"name": "Wakamiya Inari Jinja",
+"name_ja": "若宮稲荷神社",
+"kind": "shrine",
+"lat": 32.749125,
+"lon": 129.887957,
+"slot": 962
+},
+{
+"slug": "fuchi-jinja",
+"name": "Fuchi Jinja",
+"name_ja": "淵神社",
+"kind": "shrine",
+"lat": 32.758246,
+"lon": 129.859581,
+"slot": 963
+},
+{
+"slug": "kamishikimi-kumanoimasu-jinja",
+"name": "Kamishikimi Kumanoimasu Jinja",
+"name_ja": "上色見熊野座神社",
+"kind": "shrine",
+"lat": 32.85415,
+"lon": 131.15859,
+"slot": 965
+},
+{
+"slug": "aoi-aso-jinja",
+"name": "Aoi Aso Jinja",
+"name_ja": "青井阿蘇神社",
+"kind": "shrine",
+"lat": 32.213414,
+"lon": 130.753046,
+"slot": 966
+},
+{
+"slug": "unganzen-ji-reigando",
+"name": "Unganzen-ji (Reigando)",
+"name_ja": "雲巌禅寺",
+"kind": "temple",
+"lat": 32.819563,
+"lon": 130.622837,
+"slot": 967
+},
+{
+"slug": "einoo-tsurugi-jinja",
+"name": "Einoo Tsurugi Jinja",
+"name_ja": "永尾剱神社",
+"kind": "shrine",
+"lat": 32.631972,
+"lon": 130.616042,
+"slot": 968
+},
+{
+"slug": "unagihime-jinja",
+"name": "Unagihime Jinja",
+"name_ja": "宇奈岐日女神社",
+"kind": "shrine",
+"lat": 33.256858,
+"lon": 131.365493,
+"slot": 971
+},
+{
+"slug": "hachiman-asami-jinja",
+"name": "Hachiman Asami Jinja",
+"name_ja": "八幡朝見神社",
+"kind": "shrine",
+"lat": 33.271569,
+"lon": 131.495029,
+"slot": 974
+},
+{
+"slug": "yusuhara-hachimangu",
+"name": "Yusuhara Hachimangu",
+"name_ja": "柞原八幡宮",
+"kind": "shrine",
+"lat": 33.23829,
+"lon": 131.550863,
+"slot": 976
+},
+{
+"slug": "futago-ji",
+"name": "Futago-ji",
+"name_ja": "両子寺",
+"kind": "temple",
+"lat": 33.574096,
+"lon": 131.603526,
+"slot": 977
+},
+{
+"slug": "fuki-ji",
+"name": "Fuki-ji",
+"name_ja": "富貴寺",
+"kind": "temple",
+"lat": 33.537912,
+"lon": 131.528481,
+"slot": 978
+},
+{
+"slug": "kumano-magaibutsu",
+"name": "Kumano Magaibutsu",
+"name_ja": "熊野磨崖仏",
+"kind": "temple",
+"lat": 33.478324,
+"lon": 131.526053,
+"slot": 980
+},
+{
+"slug": "kagoshima-jingu",
+"name": "Kagoshima Jingu",
+"name_ja": "鹿児島神宮",
+"kind": "shrine",
+"lat": 31.75362,
+"lon": 130.73797,
+"slot": 981
+},
+{
+"slug": "hirakiki-jinja",
+"name": "Hirakiki Jinja",
+"name_ja": "枚聞神社",
+"kind": "shrine",
+"lat": 31.20787,
+"lon": 130.53977,
+"slot": 982
+},
+{
+"slug": "kamafuta-jinja",
+"name": "Kamafuta Jinja",
+"name_ja": "射楯兵主神社 釜蓋神社",
+"kind": "shrine",
+"lat": 31.24957,
+"lon": 130.41611,
+"slot": 983
+},
+{
+"slug": "haragosha-jinja-kurokami",
+"name": "Haragosha Jinja (Kurokami)",
+"name_ja": "腹五社神社",
+"kind": "shrine",
+"lat": 31.58463,
+"lon": 130.70536,
+"slot": 984
+},
+{
+"slug": "yaku-jinja",
+"name": "Yaku Jinja",
+"name_ja": "益救神社",
+"kind": "shrine",
+"lat": 30.42712,
+"lon": 130.57207,
+"slot": 985
+},
+{
+"slug": "kamo-hachiman-jinja",
+"name": "Kamo Hachiman Jinja",
+"name_ja": "蒲生八幡神社",
+"kind": "shrine",
+"lat": 31.76566,
+"lon": 130.5697,
+"slot": 987
+},
+{
+"slug": "shikina-gu",
+"name": "Shikina-gu",
+"name_ja": "識名宮",
+"kind": "shrine",
+"lat": 26.210172,
+"lon": 127.713446,
+"slot": 988
+},
+{
+"slug": "oki-no-gu",
+"name": "Oki-no-gu",
+"name_ja": "沖宮",
+"kind": "shrine",
+"lat": 26.202656,
+"lon": 127.677025,
+"slot": 989
+},
+{
+"slug": "asato-hachimangu",
+"name": "Asato Hachimangu",
+"name_ja": "安里八幡宮",
+"kind": "shrine",
+"lat": 26.221145,
+"lon": 127.69498,
+"slot": 990
+},
+{
+"slug": "ameku-gu",
+"name": "Ameku-gu",
+"name_ja": "天久宮",
+"kind": "shrine",
+"lat": 26.228257,
+"lon": 127.682531,
+"slot": 991
+},
+{
+"slug": "shuri-kannondo",
+"name": "Shuri Kannondo",
+"name_ja": "首里観音堂 慈眼院",
+"kind": "temple",
+"lat": 26.219266,
+"lon": 127.708708,
+"slot": 992
+},
+{
+"slug": "kin-kannon-ji",
+"name": "Kin Kannon-ji",
+"name_ja": "金武観音寺",
+"kind": "temple",
+"lat": 26.455314,
+"lon": 127.921391,
+"slot": 993
+},
+{
+"slug": "torin-ji-ishigaki",
+"name": "Torin-ji (Ishigaki)",
+"name_ja": "桃林寺",
+"kind": "temple",
+"lat": 24.343751,
+"lon": 124.155518,
+"slot": 994
+},
+{
+"slug": "miyako-jinja",
+"name": "Miyako Jinja",
+"name_ja": "宮古神社",
+"kind": "shrine",
+"lat": 24.807681,
+"lon": 125.280497,
+"slot": 995
+},
+{
+"slug": "ube-jinja",
+"name": "Ube Jinja",
+"name_ja": "宇倍神社",
+"kind": "shrine",
+"lat": 35.480939,
+"lon": 134.268754,
+"slot": 1034
+},
+{
+"slug": "kumano-taisha-izumo",
+"name": "Kumano Taisha (Izumo)",
+"name_ja": "熊野大社",
+"kind": "shrine",
+"lat": 35.373279,
+"lon": 133.070457,
+"slot": 1036
+},
+{
+"slug": "mononobe-jinja",
+"name": "Mononobe Jinja",
+"name_ja": "物部神社",
+"kind": "shrine",
+"lat": 35.154675,
+"lon": 132.513134,
+"slot": 1037
+},
+{
+"slug": "nakayama-jinja-tsuyama",
+"name": "Nakayama Jinja (Tsuyama)",
+"name_ja": "中山神社",
+"kind": "shrine",
+"lat": 35.100186,
+"lon": 133.994563,
+"slot": 1038
+},
+{
+"slug": "bingo-ichinomiya-kibitsu-jinja",
+"name": "Bingo Ichinomiya Kibitsu Jinja",
+"name_ja": "備後一宮 吉備津神社",
+"kind": "shrine",
+"lat": 34.569249,
+"lon": 133.27134,
+"slot": 1039
+},
+{
+"slug": "susanoo-jinja-fukuyama",
+"name": "Susanoo Jinja (Fukuyama)",
+"name_ja": "素盞嗚神社",
+"kind": "shrine",
+"lat": 34.552686,
+"lon": 133.279337,
+"slot": 1040
+},
+{
+"slug": "tamanoya-jinja",
+"name": "Tamanoya Jinja",
+"name_ja": "玉祖神社",
+"kind": "shrine",
+"lat": 34.057677,
+"lon": 131.533656,
+"slot": 1041
+},
+{
+"slug": "sumiyoshi-jinja-shimonoseki",
+"name": "Sumiyoshi Jinja (Shimonoseki)",
+"name_ja": "長門一宮 住吉神社",
+"kind": "shrine",
+"lat": 33.999555,
+"lon": 130.956558,
+"slot": 1042
+},
+{
+"slug": "oasahiko-jinja",
+"name": "Oasahiko Jinja",
+"name_ja": "大麻比古神社",
+"kind": "shrine",
+"lat": 34.170749,
+"lon": 134.502561,
+"slot": 1043
+},
+{
+"slug": "kora-taisha",
+"name": "Kora Taisha",
+"name_ja": "高良大社",
+"kind": "shrine",
+"lat": 33.301583,
+"lon": 130.565482,
+"slot": 1046
+},
+{
+"slug": "yodohime-jinja",
+"name": "Yodohime Jinja",
+"name_ja": "與止日女神社",
+"kind": "shrine",
+"lat": 33.3264,
+"lon": 130.2683,
+"slot": 1048
+},
+{
+"slug": "amenotanagao-jinja",
+"name": "Amenotanagao Jinja",
+"name_ja": "天手長男神社",
+"kind": "shrine",
+"lat": 33.76407,
+"lon": 129.70249,
+"slot": 1050
+},
+{
+"slug": "tsuno-jinja",
+"name": "Tsuno Jinja",
+"name_ja": "都農神社",
+"kind": "shrine",
+"lat": 32.263132,
+"lon": 131.558668,
+"slot": 1051
+},
+{
+"slug": "nitta-jinja",
+"name": "Nitta Jinja",
+"name_ja": "新田神社",
+"kind": "shrine",
+"lat": 31.82763,
+"lon": 130.29286,
+"slot": 986
+},
+{
+"slug": "ise-jingu-naiku",
+"name": "Ise Jingu (Naiku)",
+"name_ja": "皇大神宮",
+"kind": "shrine",
+"lat": 34.4553,
+"lon": 136.7257,
+"slot": 45
+},
+{
+"slug": "sarutahiko-jinja",
+"name": "Sarutahiko Jinja",
+"name_ja": "猿田彦神社",
+"kind": "shrine",
+"lat": 34.46695,
+"lon": 136.72052,
+"slot": 550
+},
+{
+"slug": "tsukiyomi-no-miya",
+"name": "Tsukiyomi-no-miya",
+"name_ja": "月読宮",
+"kind": "shrine",
+"lat": 34.47328,
+"lon": 136.72896,
+"slot": 609
+},
+{
+"slug": "itsukushima-jinja",
+"name": "Itsukushima Jinja",
+"name_ja": "嚴島神社",
+"kind": "shrine",
+"lat": 34.2958,
+"lon": 132.3195,
+"slot": 46
+},
+{
+"slug": "izumo-taisha",
+"name": "Izumo Taisha",
+"name_ja": "出雲大社",
+"kind": "shrine",
+"lat": 35.40194,
+"lon": 132.68556,
+"slot": 47
+},
+{
+"slug": "dazaifu-tenmangu",
+"name": "Dazaifu Tenmangu",
+"name_ja": "太宰府天満宮",
+"kind": "shrine",
+"lat": 33.52139,
+"lon": 130.535,
+"slot": 48
+},
+{
+"slug": "toshogu-nikko",
+"name": "Toshogu (Nikko)",
+"name_ja": "日光東照宮",
+"kind": "shrine",
+"lat": 36.7582,
+"lon": 139.5992,
+"slot": 49
+},
+{
+"slug": "fukuoka-hakozaki-hachimangu",
+"name": "Fukuoka (Hakozaki) Hachimangu",
+"name_ja": "筥崎宮",
+"kind": "shrine",
+"lat": 33.61472,
+"lon": 130.42361,
+"slot": 50
+},
+{
+"slug": "tsurugaoka-hachimangu",
+"name": "Tsurugaoka Hachimangu",
+"name_ja": "鶴岡八幡宮",
+"kind": "shrine",
+"lat": 35.32472,
+"lon": 139.55583,
+"slot": 19
+},
+{
+"slug": "kotoku-in-great-buddha",
+"name": "Kotoku-in (Great Buddha)",
+"name_ja": "高徳院",
+"kind": "temple",
+"lat": 35.3167,
+"lon": 139.5357,
+"slot": 20
+},
+{
+"slug": "hasedera",
+"name": "Hasedera",
+"name_ja": "長谷寺",
+"kind": "temple",
+"lat": 35.31246,
+"lon": 139.53298,
+"slot": 21
+},
+{
+"slug": "kencho-ji",
+"name": "Kencho-ji",
+"name_ja": "建長寺",
+"kind": "temple",
+"lat": 35.33179,
+"lon": 139.55535,
+"slot": 24
+},
+{
+"slug": "hokoku-ji-bamboo-temple",
+"name": "Hokoku-ji (Bamboo Temple)",
+"name_ja": "報国寺",
+"kind": "temple",
+"lat": 35.32,
+"lon": 139.5693,
+"slot": 25
+},
+{
+"slug": "hokai-ji",
+"name": "Hokai-ji",
+"name_ja": "宝戒寺",
+"kind": "temple",
+"lat": 35.32207,
+"lon": 139.55798,
+"slot": 517
+},
+{
+"slug": "komyo-ji-kamakura",
+"name": "Komyo-ji (Kamakura)",
+"name_ja": "鎌倉 光明寺",
+"kind": "temple",
+"lat": 35.3033,
+"lon": 139.55468,
+"slot": 748
+},
+{
+"slug": "myohon-ji",
+"name": "Myohon-ji",
+"name_ja": "妙本寺",
+"kind": "temple",
+"lat": 35.31717,
+"lon": 139.55759,
+"slot": 751
+},
+{
+"slug": "hongaku-ji",
+"name": "Hongaku-ji",
+"name_ja": "本覚寺",
+"kind": "temple",
+"lat": 35.31733,
+"lon": 139.55245,
+"slot": 752
+},
+{
+"slug": "enoshima-jinja",
+"name": "Enoshima Jinja",
+"name_ja": "江島神社",
+"kind": "shrine",
+"lat": 35.3001,
+"lon": 139.4797,
+"slot": 22
+},
+{
+"slug": "ryuko-ji",
+"name": "Ryuko-ji",
+"name_ja": "龍口寺",
+"kind": "temple",
+"lat": 35.31171,
+"lon": 139.48938,
+"slot": 503
+},
+{
+"slug": "kawasaki-daishi",
+"name": "Kawasaki Daishi",
+"name_ja": "平間寺",
+"kind": "temple",
+"lat": 35.5347,
+"lon": 139.72917,
+"slot": 23
+},
+{
+"slug": "samukawa-jinja",
+"name": "Samukawa Jinja",
+"name_ja": "寒川神社",
+"kind": "shrine",
+"lat": 35.37861,
+"lon": 139.38139,
+"slot": 26
+},
+{
+"slug": "engaku-ji",
+"name": "Engaku-ji",
+"name_ja": "円覚寺",
+"kind": "temple",
+"lat": 35.3377,
+"lon": 139.5475,
+"slot": 73
+},
+{
+"slug": "jochi-ji",
+"name": "Jochi-ji",
+"name_ja": "浄智寺",
+"kind": "temple",
+"lat": 35.33339,
+"lon": 139.54639,
+"slot": 74
+},
+{
+"slug": "meigetsuin",
+"name": "Meigetsuin",
+"name_ja": "明月院",
+"kind": "temple",
+"lat": 35.33499,
+"lon": 139.55146,
+"slot": 77
+},
+{
+"slug": "tokei-ji",
+"name": "Tokei-ji",
+"name_ja": "東慶寺",
+"kind": "temple",
+"lat": 35.33524,
+"lon": 139.54563,
+"slot": 78
+},
+{
+"slug": "enno-ji",
+"name": "Enno-ji",
+"name_ja": "円応寺",
+"kind": "temple",
+"lat": 35.32968,
+"lon": 139.55285,
+"slot": 756
+},
+{
+"slug": "zuisen-ji",
+"name": "Zuisen-ji",
+"name_ja": "瑞泉寺",
+"kind": "temple",
+"lat": 35.327,
+"lon": 139.57526,
+"slot": 75
+},
+{
+"slug": "sugimoto-dera",
+"name": "Sugimoto-dera",
+"name_ja": "杉本寺",
+"kind": "temple",
+"lat": 35.32258,
+"lon": 139.56744,
+"slot": 76
+},
+{
+"slug": "egara-tenjinsha",
+"name": "Egara Tenjinsha",
+"name_ja": "荏柄天神社",
+"kind": "shrine",
+"lat": 35.32585,
+"lon": 139.5643,
+"slot": 487
+},
+{
+"slug": "kakuon-ji",
+"name": "Kakuon-ji",
+"name_ja": "覚園寺",
+"kind": "temple",
+"lat": 35.33106,
+"lon": 139.56437,
+"slot": 755
+},
+{
+"slug": "kuzuharaoka-jinja",
+"name": "Kuzuharaoka Jinja",
+"name_ja": "葛原岡神社",
+"kind": "shrine",
+"lat": 35.32901,
+"lon": 139.54244,
+"slot": 83
+},
+{
+"slug": "sasuke-inari-jinja",
+"name": "Sasuke Inari Jinja",
+"name_ja": "佐助稲荷神社",
+"kind": "shrine",
+"lat": 35.32441,
+"lon": 139.53889,
+"slot": 84
+},
+{
+"slug": "kaizo-ji",
+"name": "Kaizo-ji",
+"name_ja": "海蔵寺",
+"kind": "temple",
+"lat": 35.329,
+"lon": 139.54521,
+"slot": 754
+},
+{
+"slug": "ofuna-kannon-ji",
+"name": "Ofuna Kannon-ji",
+"name_ja": "大船観音寺",
+"kind": "temple",
+"lat": 35.35287,
+"lon": 139.52861,
+"slot": 79
+},
+{
+"slug": "iseyama-kotai-jingu",
+"name": "Iseyama Kotai Jingu",
+"name_ja": "伊勢山皇大神宮",
+"kind": "shrine",
+"lat": 35.45019,
+"lon": 139.62588,
+"slot": 80
+},
+{
+"slug": "soji-ji",
+"name": "Soji-ji",
+"name_ja": "總持寺",
+"kind": "temple",
+"lat": 35.50699,
+"lon": 139.67146,
+"slot": 81
+},
+{
+"slug": "yokohama-kanteibyo",
+"name": "Yokohama Kanteibyo",
+"name_ja": "横濱關帝廟",
+"kind": "temple",
+"lat": 35.44245,
+"lon": 139.64522,
+"slot": 605
+},
+{
+"slug": "hakone-jinja",
+"name": "Hakone Jinja",
+"name_ja": "箱根神社",
+"kind": "shrine",
+"lat": 35.20389,
+"lon": 139.02556,
+"slot": 82
+},
+{
+"slug": "soun-ji",
+"name": "Soun-ji",
+"name_ja": "早雲寺",
+"kind": "temple",
+"lat": 35.23019,
+"lon": 139.10366,
+"slot": 758
+},
+{
+"slug": "daiyuzan-saijo-ji",
+"name": "Daiyuzan Saijo-ji",
+"name_ja": "大雄山最乗寺",
+"kind": "temple",
+"lat": 35.30196,
+"lon": 139.07543,
+"slot": 761
+},
+{
+"slug": "oyama-afuri-jinja",
+"name": "Oyama Afuri Jinja",
+"name_ja": "大山阿夫利神社",
+"kind": "shrine",
+"lat": 35.4319,
+"lon": 139.238,
+"slot": 113
+},
+{
+"slug": "hotoku-ninomiya-jinja",
+"name": "Hotoku Ninomiya Jinja",
+"name_ja": "報徳二宮神社",
+"kind": "shrine",
+"lat": 35.2498,
+"lon": 139.1532,
+"slot": 114
+},
+{
+"slug": "hiratsuka-hachimangu",
+"name": "Hiratsuka Hachimangu",
+"name_ja": "平塚八幡宮",
+"kind": "shrine",
+"lat": 35.3336,
+"lon": 139.349,
+"slot": 115
+},
+{
+"slug": "hakone-kuzuryu-jinja",
+"name": "Hakone Kuzuryu Jinja",
+"name_ja": "九頭龍神社",
+"kind": "shrine",
+"lat": 35.2239,
+"lon": 138.9996,
+"slot": 116
+},
+{
+"slug": "jufuku-ji",
+"name": "Jufuku-ji",
+"name_ja": "寿福寺",
+"kind": "temple",
+"lat": 35.3243,
+"lon": 139.5501,
+"slot": 117
+},
+{
+"slug": "jomyo-ji",
+"name": "Jomyo-ji",
+"name_ja": "浄妙寺",
+"kind": "temple",
+"lat": 35.3231,
+"lon": 139.5711,
+"slot": 118
+},
+{
+"slug": "morito-jinja",
+"name": "Morito Jinja",
+"name_ja": "森戸大明神",
+"kind": "shrine",
+"lat": 35.2727,
+"lon": 139.5699,
+"slot": 119
+},
+{
+"slug": "hashirimizu-jinja",
+"name": "Hashirimizu Jinja",
+"name_ja": "走水神社",
+"kind": "shrine",
+"lat": 35.2615,
+"lon": 139.7309,
+"slot": 120
+},
+{
+"slug": "oyama-dera",
+"name": "Oyama-dera",
+"name_ja": "大山寺",
+"kind": "temple",
+"lat": 35.4293,
+"lon": 139.23936,
+"slot": 504
+},
+{
+"slug": "mizonokuchi-jinja",
+"name": "Mizonokuchi Jinja",
+"name_ja": "溝口神社",
+"kind": "shrine",
+"lat": 35.6024,
+"lon": 139.6104,
+"slot": 123
+},
+{
+"slug": "yogo-ji",
+"name": "Yogo-ji",
+"name_ja": "影向寺",
+"kind": "temple",
+"lat": 35.5785,
+"lon": 139.6188,
+"slot": 124
+},
+{
+"slug": "nagao-jinja",
+"name": "Nagao Jinja",
+"name_ja": "長尾神社",
+"kind": "shrine",
+"lat": 35.6069,
+"lon": 139.5768,
+"slot": 126
+},
+{
+"slug": "myorakuji",
+"name": "Myorakuji",
+"name_ja": "妙楽寺",
+"kind": "temple",
+"lat": 35.6085,
+"lon": 139.5774,
+"slot": 127
+},
+{
+"slug": "inage-jinja",
+"name": "Inage Jinja",
+"name_ja": "稲毛神社",
+"kind": "shrine",
+"lat": 35.531,
+"lon": 139.7046,
+"slot": 128
+},
+{
+"slug": "noborito-inari-jinja",
+"name": "Noborito Inari Jinja",
+"name_ja": "登戸稲荷神社",
+"kind": "shrine",
+"lat": 35.6218,
+"lon": 139.5635,
+"slot": 130
+},
+{
+"slug": "chokozan-shotai-ji",
+"name": "Chokozan Shotai-ji",
+"name_ja": "長興山 紹太寺",
+"kind": "temple",
+"lat": 35.242724,
+"lon": 139.120555,
+"slot": 829
+},
+{
+"slug": "gumyo-ji",
+"name": "Gumyo-ji",
+"name_ja": "弘明寺",
+"kind": "temple",
+"lat": 35.42421,
+"lon": 139.597476,
+"slot": 830
+},
+{
+"slug": "hikawa-jinja-unane",
+"name": "Hikawa Jinja (Unane)",
+"name_ja": "宇奈根氷川神社",
+"kind": "shrine",
+"lat": 35.61318,
+"lon": 139.60206,
+"slot": 1070
+},
+{
+"slug": "kuji-jinja",
+"name": "Kuji Jinja",
+"name_ja": "久地神社",
+"kind": "shrine",
+"lat": 35.607727,
+"lon": 139.604584,
+"slot": 1071
+},
+{
+"slug": "futako-jinja",
+"name": "Futako Jinja",
+"name_ja": "二子神社",
+"kind": "shrine",
+"lat": 35.60866,
+"lon": 139.62146,
+"slot": 1072
+},
+{
+"slug": "shirahige-jinja-kitamikata",
+"name": "Shirahige Jinja (Kitamikata)",
+"name_ja": "北見方白髭神社",
+"kind": "shrine",
+"lat": 35.60068,
+"lon": 139.63033,
+"slot": 1073
+},
+{
+"slug": "suwa-jinja-takatsu",
+"name": "Suwa Jinja (Takatsu)",
+"name_ja": "高津諏訪神社",
+"kind": "shrine",
+"lat": 35.603344,
+"lon": 139.626389,
+"slot": 1074
+},
+{
+"slug": "usa-jinja-shimonoge",
+"name": "Usa Jinja (Shimonoge)",
+"name_ja": "下野毛宇佐神社",
+"kind": "shrine",
+"lat": 35.596947,
+"lon": 139.637024,
+"slot": 1075
+},
+{
+"slug": "mitake-jinja-sakado",
+"name": "Mitake Jinja (Sakado)",
+"name_ja": "坂戸御嶽神社",
+"kind": "shrine",
+"lat": 35.59584,
+"lon": 139.62767,
+"slot": 1076
+},
+{
+"slug": "shinmei-jinja-shimosakunobe",
+"name": "Shinmei Jinja (Shimosakunobe)",
+"name_ja": "下作延神明神社",
+"kind": "shrine",
+"lat": 35.59991,
+"lon": 139.60321,
+"slot": 1077
+},
+{
+"slug": "akagi-jinja-kamisakunobe",
+"name": "Akagi Jinja (Kamisakunobe)",
+"name_ja": "上作延赤城神社",
+"kind": "shrine",
+"lat": 35.59968,
+"lon": 139.5988,
+"slot": 1078
+},
+{
+"slug": "shinmei-jinja-kamisakunobe",
+"name": "Shinmei Jinja (Kamisakunobe)",
+"name_ja": "上作延神明神社",
+"kind": "shrine",
+"lat": 35.594589,
+"lon": 139.59848,
+"slot": 1079
+},
+{
+"slug": "hisamoto-jinja",
+"name": "Hisamoto Jinja",
+"name_ja": "久本神社",
+"kind": "shrine",
+"lat": 35.59643,
+"lon": 139.61237,
+"slot": 1080
+},
+{
+"slug": "shinmei-jinja-kajigaya",
+"name": "Shinmei Jinja (Kajigaya)",
+"name_ja": "梶ヶ谷神明社",
+"kind": "shrine",
+"lat": 35.58546,
+"lon": 139.60302,
+"slot": 1083
+},
+{
+"slug": "sugiyama-jinja-suenaga",
+"name": "Sugiyama Jinja (Suenaga)",
+"name_ja": "末長杉山神社",
+"kind": "shrine",
+"lat": 35.58852,
+"lon": 139.61214,
+"slot": 1084
+},
+{
+"slug": "shinsaku-hachimangu",
+"name": "Shinsaku Hachimangu",
+"name_ja": "新作八幡宮",
+"kind": "shrine",
+"lat": 35.58549,
+"lon": 139.61811,
+"slot": 1085
+},
+{
+"slug": "chitose-jinja",
+"name": "Chitose Jinja",
+"name_ja": "千年神社",
+"kind": "shrine",
+"lat": 35.57838,
+"lon": 139.62538,
+"slot": 1086
+},
+{
+"slug": "tachibana-jinja-shiboguchi",
+"name": "Tachibana Jinja (Shiboguchi)",
+"name_ja": "子母口橘樹神社",
+"kind": "shrine",
+"lat": 35.57277,
+"lon": 139.62604,
+"slot": 1088
+},
+{
+"slug": "kumano-jinja-akutsu",
+"name": "Kumano Jinja (Akutsu)",
+"name_ja": "明津熊野神社",
+"kind": "shrine",
+"lat": 35.56769,
+"lon": 139.6364,
+"slot": 1089
+},
+{
+"slug": "yabuto-jinja",
+"name": "Yabuto Jinja",
+"name_ja": "八太神社",
+"kind": "shrine",
+"lat": 35.56616,
+"lon": 139.63235,
+"slot": 1090
+},
+{
+"slug": "hisasue-jinja",
+"name": "Hisasue Jinja",
+"name_ja": "久末神社",
+"kind": "shrine",
+"lat": 35.5668,
+"lon": 139.61968,
+"slot": 1091
+},
+{
+"slug": "gotanda-jinja-ikuta",
+"name": "Gotanda Jinja (Ikuta)",
+"name_ja": "生田五反田神社",
+"kind": "shrine",
+"lat": 35.61444,
+"lon": 139.54373,
+"slot": 1095
+},
+{
+"slug": "shukugawara-hachimangu",
+"name": "Shukugawara Hachimangu",
+"name_ja": "宿河原八幡宮",
+"kind": "shrine",
+"lat": 35.61363,
+"lon": 139.57866,
+"slot": 1096
+},
+{
+"slug": "suga-jinja-kuriya",
+"name": "Suga Jinja (Kuriya)",
+"name_ja": "栗谷須賀神社",
+"kind": "shrine",
+"lat": 35.61249,
+"lon": 139.53527,
+"slot": 1097
+},
+{
+"slug": "sengen-sha-noborito",
+"name": "Sengen-sha (Noborito)",
+"name_ja": "登戸浅間社",
+"kind": "shrine",
+"lat": 35.61584,
+"lon": 139.56825,
+"slot": 1098
+},
+{
+"slug": "funashima-inari-jinja-kutsu-inari",
+"name": "Funashima Inari Jinja (Kutsu Inari)",
+"name_ja": "船島稲荷神社",
+"kind": "shrine",
+"lat": 35.6203,
+"lon": 139.57655,
+"slot": 1099
+},
+{
+"slug": "nagamori-inari-sha",
+"name": "Nagamori Inari-sha",
+"name_ja": "長森稲荷社",
+"kind": "shrine",
+"lat": 35.61275,
+"lon": 139.5656,
+"slot": 1100
+},
+{
+"slug": "sugiyama-jinja-nishi-ikuta",
+"name": "Sugiyama Jinja (Nishi-Ikuta)",
+"name_ja": "西生田杉山神社",
+"kind": "shrine",
+"lat": 35.61344,
+"lon": 139.53067,
+"slot": 1101
+},
+{
+"slug": "tenjinsha-masugata",
+"name": "Tenjinsha (Masugata)",
+"name_ja": "枡形天神社",
+"kind": "shrine",
+"lat": 35.615,
+"lon": 139.55794,
+"slot": 1102
+},
+{
+"slug": "nakanoshima-inari-jinja",
+"name": "Nakanoshima Inari Jinja",
+"name_ja": "中野島稲荷神社",
+"kind": "shrine",
+"lat": 35.62889,
+"lon": 139.54662,
+"slot": 1103
+},
+{
+"slug": "seki-inari-jinja",
+"name": "Seki Inari Jinja",
+"name_ja": "堰稲荷神社",
+"kind": "shrine",
+"lat": 35.613503,
+"lon": 139.593384,
+"slot": 1104
+},
+{
+"slug": "neno-jinja-suge",
+"name": "Neno Jinja (Suge)",
+"name_ja": "菅子之神社",
+"kind": "shrine",
+"lat": 35.62749,
+"lon": 139.53411,
+"slot": 1105
+},
+{
+"slug": "yakumo-jinja-suge",
+"name": "Yakumo Jinja (Suge)",
+"name_ja": "菅八雲社",
+"kind": "shrine",
+"lat": 35.63305,
+"lon": 139.52737,
+"slot": 1106
+},
+{
+"slug": "suwa-jinja-nagasawa",
+"name": "Suwa Jinja (Nagasawa)",
+"name_ja": "長沢諏訪社",
+"kind": "shrine",
+"lat": 35.59943,
+"lon": 139.53697,
+"slot": 1107
+},
+{
+"slug": "negishi-inari-jinja",
+"name": "Negishi Inari Jinja",
+"name_ja": "根岸稲荷神社",
+"kind": "shrine",
+"lat": 35.61693,
+"lon": 139.5532,
+"slot": 1108
+}
+]
