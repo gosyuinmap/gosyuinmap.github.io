@@ -9,6 +9,8 @@
 //   web.appstore_click  an App Store link pressed: page and button.
 //   web.android_tester_click  the Android tester group link pressed: page,
 //                       button, the arrival ct.
+//   web.experience_click  a GetYourGuide (affiliate) link pressed: page,
+//                       button, the arrival ct.
 //
 // No cookies, no localStorage. A random id lives in sessionStorage only, so
 // it is gone when the tab is closed. Nothing about the visitor is read beyond
@@ -153,8 +155,18 @@ function isAndroidTest(a) {
   try { const u = new URL(a.href); return u.hostname === "groups.google.com" || (u.hostname === "play.google.com" && (u.pathname.startsWith("/apps/testing/") || u.searchParams.get("id") === "com.takumiyasuda.gosyuinmap")); } catch (e) { return false; }
 }
 
+function isExperience(a) {
+  try { return new URL(a.href).hostname === "www.getyourguide.com"; } catch (e) { return false; }
+}
+
 document.addEventListener("click", (event) => {
   const a = event.target.closest && event.target.closest("a[href]");
+  if (a && isExperience(a)) {
+    const payload = { path: pagePath(), button: buttonName(a) };
+    if (arrivalCt) payload.ct = arrivalCt;
+    send("web.experience_click", payload);
+    return;
+  }
   if (a && isAndroidTest(a)) {
     const payload = { path: pagePath(), button: buttonName(a) };
     if (arrivalCt) payload.ct = arrivalCt;
