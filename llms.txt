@@ -101,4 +101,4 @@ Distances on the area pages are straight lines between the places' coordinates; 
 - [Press kit](https://gosyuinmap.github.io/press.html): short descriptions, facts, icon and screenshots.
 - [Support and FAQ](https://gosyuinmap.github.io/support.html)
 - [Privacy policy](https://gosyuinmap.github.io/privacy.html)
-- [App Store](https://apps.apple.com/app/id6840333999)
+- [App Store](https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&ct=llms&mt=8)
