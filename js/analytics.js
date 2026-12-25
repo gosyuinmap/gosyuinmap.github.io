@@ -243,3 +243,7 @@ document.addEventListener("click", (event) => {
   if (ct && CT.test(ct)) payload.ct = ct;
   send("web.appstore_click", payload);
 }, true);
+
+// The app bar, the QR card and the App Store help live in their own file. A
+// failure there never stops the counting above.
+import("./get-app.js").catch(() => {});

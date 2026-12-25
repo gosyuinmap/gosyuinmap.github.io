@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get GosyuinMap</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#C23B2B">
+<link rel="icon" href="../images/app-icon.png">
+<!-- Where the QR codes on the site lead. iPhone: on to the App Store with the ct of the
+     code. Android: the early test. Anything else: the two buttons. The visit itself is
+     counted by js/analytics.js (path /get/ and the ct), so scans can be told apart. -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:32px 24px;background:#C23B2B;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;text-align:center;-webkit-font-smoothing:antialiased}
+main{max-width:360px}
+img{display:block;width:220px;height:220px;margin:0 auto 28px;border-radius:8px;box-shadow:0 24px 50px rgba(0,0,0,.35);transform:rotate(3deg)}
+h1{margin:0;font-size:38px;line-height:1.02;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+p{margin:12px 0 22px;font-size:17px;line-height:1.4;font-weight:500;text-wrap:balance}
+.b{display:flex;align-items:center;justify-content:center;min-height:56px;margin:0 0 12px;padding:0 24px;border-radius:14px;background:#000;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
+.b.alt{background:none;border:1px solid rgba(255,255,255,.6)}
+.b:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <img src="../images/lp/stamp-kiyomizudera.webp" alt="" width="640" height="640">
+  <h1>Press a stamp where you stand</h1>
+  <p>Free, no ads. For iPhone with iOS 26 or later.</p>
+  <a class="b" id="store" data-td-button="get_store" href="https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&amp;ct=site_qr&amp;mt=8">Open the App Store</a>
+  <a class="b alt" data-td-button="get_android" href="../#android">Android: join the early test</a>
+</main>
+<script type="module" src="/js/analytics.js"></script>
+<script type="module">
+// After analytics.js: the visit is on its way, and the ct is on the button.
+const ua = navigator.userAgent;
+const go = /Android/i.test(ua) ? "../#android" : /iPhone|iPod/.test(ua) ? document.getElementById("store").href : "";
+// Coming back from the store leaves the buttons in place instead of jumping again.
+if (go && location.hash !== "#seen") {
+  history.replaceState(null, "", location.pathname + location.search + "#seen");
+  setTimeout(() => location.assign(go), 500);
+}
+</script>
+</body>
+</html>

@@ -63,6 +63,8 @@
 </script>
 <link rel="icon" href="images/app-icon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<!-- Which device: the buttons below lead with the one that works on it. Without JavaScript both show. -->
+<script>(function(n){var u=n.userAgent;document.documentElement.className=/Android/i.test(u)?"on-android":/iPhone|iPod|iPad/.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1)?"on-ios":"on-desk"})(navigator)</script>
 <style>
 :root{
   --sumi:#1D1A17; --shu:#C23B2B; --washi:#F3ECDD; --paper:#F6F5F2; --ai:#1B2232;
@@ -113,7 +115,17 @@ h2{font-size:clamp(32px,9vw,72px)}
 .platforms span{white-space:nowrap}
 .play-logo{width:21px;height:23px;flex:none}
 @media (min-width:900px){.store,.play{min-height:56px;padding:0 16px 0 13px}.store b,.play b{font-size:22px}.play small{font-size:10px}}
-/* On a computer: a QR code to open the page on the phone (desktop only) */
+/* One store button on a phone, the one that works there; the other becomes a line of text */
+.platforms a{display:inline-block;padding:8px 0;margin:-8px 0}
+.on-ios .ctas .play,.on-android .ctas .store,.platforms .if-ios,.platforms .if-android{display:none}
+.on-ios .platforms .if-ios,.on-android .platforms .if-android{display:inline}
+.on-ios .platforms .both,.on-android .platforms .both{display:none}
+.on-ios .ctas .store,.on-android .ctas .play{min-height:60px;padding:0 24px 0 20px;gap:12px}
+.on-ios .ctas .store b,.on-android .ctas .play b{font-size:25px}
+.on-ios .ctas .store small,.on-android .ctas .play small{font-size:12px}
+.on-ios .ctas .store svg{width:24px;height:29px}
+.on-android .ctas .play svg{width:26px;height:28px}
+/* On a computer: a QR code that opens the App Store on the phone (desktop only) */
 .qr{display:none}
 .join{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 22px 0 16px;border-radius:13px;background:#fff;color:var(--ai);font-weight:700;font-size:18px;text-decoration:none}
 .join:hover{background:#F3ECDD}
@@ -188,7 +200,8 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
 .getbar.on{transform:none}
 .getbar img{width:30px;height:30px;border-radius:7px}
 .getbar span{font-weight:700;font-size:16px;letter-spacing:-0.01em}
-.getbar .get{margin-left:auto;display:inline-flex;align-items:center;min-height:32px;padding:0 16px;border-radius:999px;background:var(--shu);color:#fff;font-weight:700;font-size:15px;text-decoration:none}
+.getbar span small{display:block;font-size:12.5px;font-weight:500;letter-spacing:0;line-height:1.2;color:var(--sumi-2)}
+.getbar .get{margin-left:auto;display:inline-flex;align-items:center;min-height:40px;padding:0 20px;border-radius:999px;background:var(--shu);color:#fff;font-weight:700;font-size:15px;text-decoration:none}
 @media (prefers-reduced-motion:reduce){.getbar{transition:none}}
 
 /* Desktop: headline left, phone right, alternating */
@@ -201,10 +214,11 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
   .lede{font-size:21px}
   h2{font-size:76px}
   .hero{padding-top:28px}
-  .hero h1{margin-top:88px}
+  .hero h1{margin-top:56px;font-size:min(7vw,84px)}
   .hero-art{margin:56px 0 0 auto;height:640px;width:420px}
-  .qr{display:flex;align-items:center;gap:14px;margin-top:22px;font-size:14px;font-weight:600;line-height:1.35}
-  .qr img{width:84px;height:84px;border-radius:8px}
+  .qr{display:flex;align-items:center;gap:18px;margin-bottom:22px;font-size:17px;font-weight:500;line-height:1.4}
+  .qr b{display:block;font-size:22px;line-height:1.2;letter-spacing:-0.01em}
+  .qr img{width:136px;height:136px;border-radius:12px}
   .hero-art .phone{width:300px}
   .hero-art .stamp{width:230px;top:190px;right:0}
   .strip{margin:28px 0 0;max-width:420px}
@@ -225,6 +239,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
       <h1>Press a stamp where you stand</h1>
       <p class="lede">Walk to Japan's shrines and temples. Each has a woodblock stamp you can only press there.</p>
       <div class="cta">
+        <div class="qr"><img src="images/lp/qr-get-lp.svg" alt="QR code: get GosyuinMap on your phone" width="136" height="136"><span><b>Get it on your iPhone</b>Point the camera here<br>to open the App Store.</span></div>
         <div class="ctas">
           <a class="store" data-store data-td-button="hero" href="https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&amp;ct=site&amp;mt=8">
           <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
@@ -232,12 +247,11 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
         </a>
           <a class="play" href="#android" data-td-button="hero_android"><svg class="play-logo" width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path fill="#00D7FE" d="M1.2.6 13.4 12.8 1.2 25C.8 24.7.6 24.2.6 23.6V2C.6 1.4.8.9 1.2.6Z"/><path fill="#FFCE00" d="M17.5 16.9 13.4 12.8l4.1-4.1 4.9 2.8c1.4.8 1.4 2.1 0 2.9Z"/><path fill="#FF3A44" d="M17.5 16.9 13.4 12.8 1.2 25c.5.5 1.2.5 2.1 0Z"/><path fill="#00F076" d="M17.5 8.7 3.3.6C2.4.1 1.7.1 1.2.6l12.2 12.2Z"/></svg><span><small>Android early test</small><b>Google Play</b></span></a>
         </div>
-        <p class="platforms"><span>iPhone: free, no ads.</span> <span>Android: test open now.</span></p>
-        <div class="qr"><img src="images/lp/qr-site.svg" alt="" width="84" height="84"><span>On a computer?<br>Scan to open it on your phone.</span></div>
+        <p class="platforms"><span class="both">Free, no ads. iPhone with iOS 26 or later. Android: test open now.</span><span class="if-ios">Free, no ads. iOS 26 or later. <a href="#android" data-td-button="hero_android">On Android?</a></span><span class="if-android">Free, no ads. Early test, open now.</span></p>
       </div>
     </div>
     <div class="hero-art">
-      <div class="phone"><img src="images/lp/screen-02-map.webp" alt="The app's map of Kyoto with shrine and temple pins, and the place card for Kiyomizu-dera" width="720" height="1564"></div>
+      <div class="phone"><img src="images/lp/screen-02-map.webp" alt="The app's map of Kyoto with shrine and temple pins, and the place card for Kiyomizu-dera" width="720" height="1564" fetchpriority="high"></div>
       <img class="stamp" src="images/lp/stamp-kiyomizudera.webp" alt="The woodblock-style stamp of Kiyomizu-dera: its wooden stage among cherry blossoms" width="640" height="640">
     </div>
   </div>
@@ -337,6 +351,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
   <div class="inner">
     <h2 id="final">Start with the shrine down the road</h2>
     <div class="cta">
+      <div class="qr"><img src="images/lp/qr-get-lp.svg" alt="QR code: get GosyuinMap on your phone" width="136" height="136" loading="lazy"><span><b>Get it on your iPhone</b>Point the camera here<br>to open the App Store.</span></div>
       <div class="ctas">
           <a class="store" data-store data-td-button="closing" href="https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&amp;ct=site&amp;mt=8">
         <svg width="22" height="26" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788 341c-6 4-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 123-156 123s-86-40-165-40c-77 0-104 41-167 41s-107-57-157-127C41 786 0 661 0 543c0-190 123-290 245-290 64 0 118 42 159 42 39 0 99-45 172-45 28 0 128 3 212 91zM574 164c32-38 55-91 55-144 0-7-1-15-2-20-52 2-114 35-152 78-29 33-57 86-57 140 0 8 1 16 2 19 3 1 9 2 14 2 47 0 106-31 140-75z"/></svg>
@@ -369,7 +384,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
 
 <div class="getbar" aria-hidden="true">
   <img src="images/lp/icon.png" alt="" width="40" height="40">
-  <span>GosyuinMap</span>
+  <span>GosyuinMap<small>Free, no ads</small></span>
   <a class="get" data-store data-td-button="top_bar" tabindex="-1" href="https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&amp;ct=site&amp;mt=8">Get</a>
 </div>
 
@@ -383,7 +398,7 @@ footer p{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.7)}
   var m=/[?&]ct=([a-z0-9_]{1,40})(?:&|$)/.exec(location.search);
   if(/Android/i.test(navigator.userAgent)){var g=document.querySelector(".getbar .get");if(g){g.removeAttribute("data-store");g.setAttribute("data-td-button","top_bar_android");g.href="#android";g.textContent="Get Android test";}}
   if(m) document.querySelectorAll("[data-store]").forEach(function(a){a.href=a.href.replace("ct=site","ct="+m[1]);});
-  var bar=document.querySelector(".getbar"), hero=document.querySelector(".hero .store");
+  var bar=document.querySelector(".getbar"), hero=document.querySelector(".hero .ctas");
   if(bar&&hero&&"IntersectionObserver" in window) new IntersectionObserver(function(e){bar.classList.toggle("on",!e[0].isIntersecting);}).observe(hero);
 })();
 </script>
