@@ -5,18 +5,33 @@
 //
 //   web.pageview        every page: path, referrer host (never the full
 //                       address), ct / utm_source / utm_campaign if present,
-//                       browser language.
-//   web.appstore_click  an App Store link pressed: page and button.
+//                       browser language, and source (below).
+//   web.appstore_click  an App Store link pressed: page, button, source.
 //   web.android_tester_click  the Android tester group link pressed: page,
-//                       button, the arrival ct.
+//                       button, the arrival ct, source.
 //
-// No cookies, no localStorage. A random id lives in sessionStorage only, so
-// it is gone when the tab is closed. Nothing about the visitor is read beyond
-// the above: no fingerprinting, no IP handling by us.
+// source is where the visit came from. It is on every signal and never empty,
+// so no visit is left as plain "direct":
+//   link_<ct>       a tagged link of ours (link_yt_1224)
+//   utm_<source>    a link tagged by someone else (utm_chatgpt.com)
+//   site_<host>     another site (site_www.google.com)
+//   app_<name>      no tag and no site, opened inside an app (app_instagram)
+//   automated       a program, not a person: the browser says so itself
+//   internal        from this site, in a new tab, first source not known
+//   reopened        an old tab loaded again
+//   unknown         none of the above: address typed, a bookmark, or an app
+//                   or mail that does not say where the link was
+// It is kept for the tab, so later pages and presses carry the first source.
+//
+// No cookies, no localStorage. A random id, the ct and the source live in
+// sessionStorage only, so they are gone when the tab is closed. Of the browser
+// name (user agent) only the app name or "automated" is sent, never the text
+// itself: no fingerprinting, no IP handling by us.
 //
 // It also carries the campaign: a visitor who arrived with ?ct=x (a bio link,
 // a post, the QR code of a shared picture) has that ct put on every App Store
 // link, so App Store Connect credits the download to it. pt and mt stay.
+// Apple takes at most 30 characters of ct, so longer ones are cut there.
 //
 // The SDK is TelemetryDeck's JavaScript SDK 2.0.4 (@telemetrydeck/sdk, MIT,
 // js/telemetrydeck-LICENSE.txt), copied unchanged from the npm package
@@ -109,7 +124,62 @@ function tag(name) {
   return TAG.test(value) ? value : "";
 }
 
-const pageview = { path: pagePath(), language: (navigator.language || "").slice(0, 12) };
+// A program says so in its user agent, or through navigator.webdriver (set by
+// browsers under remote control). One that hides both is not caught here.
+function isAutomated() {
+  if (navigator.webdriver) return true;
+  const ua = navigator.userAgent.replace(/cubot/gi, ""); // a phone maker
+  return /bot\b|bot\/|crawl|spider|slurp|headless|lighthouse|phantomjs|facebookexternalhit|meta-external|inspectiontool/i.test(ua);
+}
+
+// Apps whose built-in browser puts the app's name in the user agent. Order
+// matters: Messenger, Threads and Instagram also carry Facebook's marks.
+const APPS = [
+  ["threads", /Barcelona/],
+  ["instagram", /Instagram/],
+  ["messenger", /MessengerForiOS|Messenger\/|Orca-Android/],
+  ["facebook", /FBAN|FBAV|FB_IAB/],
+  ["tiktok", /TikTok|musical_ly|BytedanceWebview/i],
+  ["x", /Twitter/],
+  ["line", /\bLine\//],
+  ["google_app", /\bGSA\//],
+  ["pinterest", /Pinterest/],
+  ["snapchat", /Snapchat/],
+  ["linkedin", /LinkedInApp/],
+  ["kakaotalk", /KAKAOTALK/],
+  ["naver", /NAVER\(/],
+  ["wechat", /MicroMessenger/],
+];
+
+function appName() {
+  const found = APPS.find(([, mark]) => mark.test(navigator.userAgent));
+  return found ? found[0] : "";
+}
+
+function reopened() {
+  const nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+  return !!nav && (nav.type === "reload" || nav.type === "back_forward");
+}
+
+function findSource() {
+  if (isAutomated()) return "automated";
+  if (pageCt) return "link_" + pageCt;
+  if (tag("utm_source")) return "utm_" + tag("utm_source");
+  const from = referrerHost();
+  if (from && from !== location.hostname) return "site_" + from;
+  // Nothing new on this page: the source the tab started with, if any.
+  let first = "";
+  try { first = sessionStorage.getItem("td.source") || ""; } catch (e) {}
+  if (first) return first;
+  if (appName()) return "app_" + appName();
+  if (from) return "internal";
+  return reopened() ? "reopened" : "unknown";
+}
+
+const source = findSource();
+try { sessionStorage.setItem("td.source", source); } catch (e) {}
+
+const pageview = { path: pagePath(), language: (navigator.language || "").slice(0, 12), source };
 const ref = referrerHost();
 if (ref) pageview.referrerHost = ref;
 if (pageCt) pageview.ct = pageCt;
@@ -123,11 +193,15 @@ function isAppStore(a) {
   try { return new URL(a.href).hostname === "apps.apple.com"; } catch (e) { return false; }
 }
 
+const APPLE_CT_MAX = 30;
+
 function carryCampaign(a) {
-  if (!arrivalCt || !isAppStore(a)) return;
+  if (!isAppStore(a)) return;
   const url = new URL(a.href);
-  if (url.searchParams.get("ct") === arrivalCt) return;
-  url.searchParams.set("ct", arrivalCt);
+  const now = url.searchParams.get("ct") || "";
+  const ct = (arrivalCt || now).slice(0, APPLE_CT_MAX);
+  if (!ct || ct === now) return;
+  url.searchParams.set("ct", ct);
   a.href = url.toString();
 }
 
@@ -156,7 +230,7 @@ function isAndroidTest(a) {
 document.addEventListener("click", (event) => {
   const a = event.target.closest && event.target.closest("a[href]");
   if (a && isAndroidTest(a)) {
-    const payload = { path: pagePath(), button: buttonName(a) };
+    const payload = { path: pagePath(), button: buttonName(a), source };
     if (arrivalCt) payload.ct = arrivalCt;
     send("web.android_tester_click", payload);
     return;
@@ -164,7 +238,7 @@ document.addEventListener("click", (event) => {
   if (!a || !isAppStore(a)) return;
   carryCampaign(a);
   const url = new URL(a.href);
-  const payload = { path: pagePath(), button: buttonName(a) };
+  const payload = { path: pagePath(), button: buttonName(a), source };
   const ct = url.searchParams.get("ct");
   if (ct && CT.test(ct)) payload.ct = ct;
   send("web.appstore_click", payload);
