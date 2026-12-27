@@ -26,3 +26,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://gosyuinmap.github.io/sitemap.xml
+Sitemap: https://gosyuinmap.github.io/sitemap-guides.xml
