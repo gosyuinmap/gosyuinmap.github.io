@@ -1661,12 +1661,12 @@
       "ja": "白馬祭"
     },
     "line": {
-      "en": "White horse rite at 6pm; seven-herb porridge and amazake are served.",
-      "ja": "18時から白馬祭。七草粥と甘酒が振る舞われます。"
+      "en": "A white horse rite in the evening, from 6pm on Jan 7.",
+      "ja": "7日の18時から、白馬が登場する夜の神事が行われます。"
     },
     "popular": false,
     "source": "https://kashimajingu.jp/event/年間の祭典・行事",
-    "checked": "2026-12-02",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -1867,12 +1867,12 @@
       "ja": "楊枝のお加持"
     },
     "line": {
-      "en": "Willow-water blessing; the temple is free to enter 9am-3:30pm on Jan 17.",
-      "ja": "1月17日、楊枝のお加持。9時〜15時30分は無料で拝観できます。"
+      "en": "Willow-water blessing. Free all day on Jan 17, 9am-4pm, last entry 3:30pm.",
+      "ja": "1月17日、楊枝のお加持。9時から16時（受付は15時30分まで）、終日無料です。"
     },
     "popular": false,
-    "source": "https://ja.kyoto.travel/event/single.php?event_id=3874",
-    "checked": "2026-12-02",
+    "source": "https://www.sanjusangendo.jp/news/1721/",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -1956,12 +1956,12 @@
       "ja": "初天神梅花祭"
     },
     "line": {
-      "en": "The first Tenjin festival of the year, Jan 24 and 25.",
-      "ja": "1月24日が宵宮、25日が本宮です。"
+      "en": "First Tenjin festival. Walk-through tickets come with a charm or a prayer.",
+      "ja": "24日が宵宮、25日が本宮。通り抜け参拝の券は、お守りやご祈祷を受けた方に配られます。"
     },
     "popular": false,
     "source": "https://osakatemmangu.or.jp/4442",
-    "checked": "2026-12-02",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -1994,12 +1994,12 @@
       "ja": "初天神"
     },
     "line": {
-      "en": "About 1,000 stalls; the shrine says about 150,000 people come.",
-      "ja": "約千軒の露店が並び、人出は約15万人です。"
+      "en": "About 1,000 stalls from 7am to sunset; the shrine says 150,000 people come.",
+      "ja": "7時から日没まで約千軒の露店が並びます。人出は約15万人です。"
     },
     "popular": false,
-    "source": "https://kitanotenmangu.or.jp/event/",
-    "checked": "2026-12-02"
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=9232",
+    "checked": "2026-12-30"
   },
   {
     "id": "senso-ji-setsubun-2027",
@@ -3913,5 +3913,2809 @@
         "at": "2027-02-11T11:00:00+09:00"
       }
     ]
+  },
+  {
+    "id": "tsurugaoka-hachiman-archery-against-evil-2027",
+    "slots": [
+      19
+    ],
+    "kind": "ritual",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "title": {
+      "en": "Archery against evil",
+      "ja": "除魔神事"
+    },
+    "line": {
+      "en": "Archers in old samurai dress shoot at a giant target to drive off evil.",
+      "ja": "装束姿の射手が大きな的を射て、一年の魔を祓います。"
+    },
+    "source": "https://www.trip-kamakura.com/event/detail.php?id=96",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite, then archery",
+          "ja": "祭儀、続いて弓射"
+        },
+        "at": "2027-01-05T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "hodosan-jinja-wintersweet-on-mt-hodo-2027",
+    "slots": [
+      222
+    ],
+    "kind": "bloom",
+    "start": "2026-12-25",
+    "end": "2027-02-28",
+    "title": {
+      "en": "Wintersweet on Mt. Hodo",
+      "ja": "宝登山の臘梅"
+    },
+    "line": {
+      "en": "Wintersweet scents the summit, by ropeway. Usually late Dec to late Feb.",
+      "ja": "ロープウェイで上る山頂に、約3,000本の臘梅が咲きます。例年12月下旬から2月下旬まで。"
+    },
+    "source": "https://hodosan-ropeway.co.jp/tourism/roubaien/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "atsuta-jingu-hatsu-ebisu-at-midnight-2027",
+    "slots": [
+      191
+    ],
+    "kind": "festival",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "title": {
+      "en": "Hatsu-Ebisu at midnight",
+      "ja": "初えびす"
+    },
+    "line": {
+      "en": "At midnight people line up for the year's first Ebisu charm (night of Jan 4).",
+      "ja": "4日の夜から5日0時にかけて、えびすさまの「一番札」を求める人が集まります。"
+    },
+    "source": "https://aichinow.pref.aichi.jp/events/detail/1922/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "初えびす"
+        },
+        "at": "2027-01-05T00:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "masumida-jinja-ring-of-fire-2027",
+    "slots": [
+      194
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-05",
+    "title": {
+      "en": "Ring of fire",
+      "ja": "火の輪くぐり"
+    },
+    "line": {
+      "en": "Step through a ring of fire to burn off last year's bad luck. Jan 1 to 5.",
+      "ja": "燃える火の輪をくぐって厄を祓います。元日から5日まで。"
+    },
+    "source": "https://aichinow.pref.aichi.jp/events/detail/1897/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Ring of fire",
+          "ja": "火の輪くぐり"
+        },
+        "at": "2027-01-01T09:00:00+09:00",
+        "until": "2027-01-01T17:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Ring of fire",
+          "ja": "火の輪くぐり"
+        },
+        "at": "2027-01-02T09:00:00+09:00",
+        "until": "2027-01-02T17:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Ring of fire",
+          "ja": "火の輪くぐり"
+        },
+        "at": "2027-01-03T09:00:00+09:00",
+        "until": "2027-01-03T17:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Ring of fire",
+          "ja": "火の輪くぐり"
+        },
+        "at": "2027-01-04T09:00:00+09:00",
+        "until": "2027-01-04T17:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Ring of fire",
+          "ja": "火の輪くぐり"
+        },
+        "at": "2027-01-05T09:00:00+09:00",
+        "until": "2027-01-05T17:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nishiarai-daishi-edo-ladder-stunt-show-2027",
+    "slots": [
+      402
+    ],
+    "kind": "festival",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "title": {
+      "en": "Edo ladder stunt show",
+      "ja": "出初式（はしご乗り）"
+    },
+    "line": {
+      "en": "Edo-style firefighters do ladder stunts. The temple gives the day, not the hour.",
+      "ja": "火消しの「はしご乗り」が間近で見られます。時刻は発表されていません。"
+    },
+    "source": "https://www.nishiaraidaishi.or.jp/event-seasons/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "shorinzan-daruma-ji-all-night-daruma-market-2027",
+    "slots": [
+      306
+    ],
+    "kind": "festival",
+    "start": "2027-01-06",
+    "end": "2027-01-07",
+    "title": {
+      "en": "All-night Daruma Market",
+      "ja": "少林山七草大祭だるま市"
+    },
+    "line": {
+      "en": "Daruma stalls all night from Jan 6, about 9am. Come by train, bus or taxi.",
+      "ja": "縁起だるま発祥の寺で、6日の朝から夜通しだるま市が立ちます。来場は電車、バス、タクシーで。"
+    },
+    "source": "https://www.daruma.or.jp/uploads/2026/09/216f9d83022947b6619c656c157ea04c.pdf",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Market",
+          "ja": "だるま市"
+        },
+        "at": "2027-01-06T09:00:00+09:00",
+        "until": "2027-01-07T17:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Noh (seats)",
+          "ja": "星祭り能"
+        },
+        "at": "2027-01-06T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Star Festival prayer",
+          "ja": "星祭大祈祷"
+        },
+        "at": "2027-01-07T02:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zenko-ji-binzuru-statue-run-2027",
+    "slots": [
+      202
+    ],
+    "kind": "ritual",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "title": {
+      "en": "Binzuru statue run",
+      "ja": "びんずる廻し"
+    },
+    "line": {
+      "en": "At night a healing saint's statue is pulled three times round the inner hall.",
+      "ja": "夜の本堂で、びんずる尊者の像が堂内を3周します。"
+    },
+    "source": "https://www.zenkoji.jp/annual/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "matsuchiyama-shoden-daikon-festival-2027",
+    "slots": [
+      69
+    ],
+    "kind": "festival",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Daikon Festival",
+      "ja": "大根まつり"
+    },
+    "line": {
+      "en": "Hot simmered daikon after the 11am service; exchange slips in the queue.",
+      "ja": "11時の法要のあと、風呂吹き大根とお神酒がふるまわれます。引換券は列で配られます。"
+    },
+    "source": "https://matuchiyama.wordpress.com/2026/12/19/%ef%bc%91%e6%9c%88%e8%a1%8c%e4%ba%8b%e4%ba%88%e5%ae%9a-4/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Daikon",
+          "ja": "大根まつり"
+        },
+        "at": "2027-01-07T11:00:00+09:00",
+        "until": "2027-01-07T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zenko-ji-sacred-seal-blessing-2027",
+    "slots": [
+      202
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Sacred seal blessing",
+      "ja": "御印文頂戴"
+    },
+    "line": {
+      "en": "A monk touches your head with the temple's sacred seal.",
+      "ja": "善光寺如来の分身とされる宝印を、頭に押し当てていただけます。"
+    },
+    "source": "https://www.zenkoji.jp/annual/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "mishima-taisha-rice-planting-play-2027",
+    "slots": [
+      199
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Rice planting play",
+      "ja": "田祭・お田打ち神事"
+    },
+    "line": {
+      "en": "A play of rice farming, acted out to pray for a good harvest.",
+      "ja": "米づくりの様子を演じて、一年の豊作を願います。"
+    },
+    "source": "https://www.mishimataisha.or.jp/ritual",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "田祭"
+        },
+        "at": "2027-01-07T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "hattasan-sonei-ji-700-year-old-rice-dance-2027",
+    "slots": [
+      200
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "700-year-old rice dance",
+      "ja": "田遊祭"
+    },
+    "line": {
+      "en": "Seven dances act out rice growing, then rice cakes are thrown.",
+      "ja": "米づくりを七段の舞で表す700年の伝統行事。最後に福餅投げもあります。"
+    },
+    "source": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004977/1021216.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rice dance",
+          "ja": "田遊び"
+        },
+        "at": "2027-01-07T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "enzo-ji-naked-men-s-rope-climb-2027",
+    "slots": [
+      515
+    ],
+    "kind": "festival",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Naked men's rope climb",
+      "ja": "七日堂裸詣り"
+    },
+    "line": {
+      "en": "From an 8:30pm bell, men in loincloths run up the steps and climb a hall rope.",
+      "ja": "20時半の鐘を合図に、下帯姿の男たちが石段を駆け上がり、堂内の麻縄をよじ登ります。"
+    },
+    "source": "https://www.pref.fukushima.lg.jp/site/infra/kanko-a-1.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "atago-jinja-nanakusa-bonfire-2027",
+    "slots": [
+      12
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Nanakusa bonfire",
+      "ja": "七草火焚き祭"
+    },
+    "line": {
+      "en": "A New Year bonfire at the shrine on top of the steep stone steps.",
+      "ja": "「出世の石段」を上った先の境内で、7日11時から行われる火焚き祭です。"
+    },
+    "source": "https://www.atago-jinja.com/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bonfire rite",
+          "ja": "火焚き祭り"
+        },
+        "at": "2027-01-07T11:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zenko-ji-3am-nanakusa-service-2027",
+    "slots": [
+      202
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "3am Nanakusa service",
+      "ja": "七草会"
+    },
+    "line": {
+      "en": "The temple's grandest service, at 3am. Anyone may ring the bell from 2am.",
+      "ja": "善光寺でもっとも荘厳な法要。2時からの鐘撞きにも参加できます。"
+    },
+    "source": "https://www.zenkoji.jp/annual/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bell ringing",
+          "ja": "人よせの鐘"
+        },
+        "at": "2027-01-07T02:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Service",
+          "ja": "七草会"
+        },
+        "at": "2027-01-07T03:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "torikoe-jinja-tondo-yaki-bonfire-2027",
+    "slots": [
+      728
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "title": {
+      "en": "Tondo-yaki bonfire",
+      "ja": "とんど焼き"
+    },
+    "line": {
+      "en": "New Year decorations burn in a bonfire in the shrine grounds.",
+      "ja": "お正月のお飾りを境内で焚き上げる、昔ながらの火の行事です。"
+    },
+    "source": "https://www.gotokyo.org/jp/spot/ev158/index.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bonfire",
+          "ja": "とんど焼き"
+        },
+        "at": "2027-01-08T13:00:00+09:00",
+        "until": "2027-01-08T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "toranomon-kotohiragu-first-konpira-festival-2027",
+    "slots": [
+      68
+    ],
+    "kind": "festival",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "title": {
+      "en": "First Konpira Festival",
+      "ja": "初こんぴら祭"
+    },
+    "line": {
+      "en": "Seven Lucky Gods parade at 11am and 2pm, with sacred dances in between.",
+      "ja": "11時と14時に七福神の行列。里神楽の奉納もあります。"
+    },
+    "source": "https://www.kotohira.or.jp/pages/25/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Sacred dance",
+          "ja": "里神楽奉納"
+        },
+        "at": "2027-01-10T10:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Seven Gods parade",
+          "ja": "七福神行列"
+        },
+        "at": "2027-01-10T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Main rite",
+          "ja": "初こんぴら祭"
+        },
+        "at": "2027-01-10T12:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Sacred dance",
+          "ja": "里神楽奉納"
+        },
+        "at": "2027-01-10T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Seven Gods parade",
+          "ja": "七福神行列"
+        },
+        "at": "2027-01-10T14:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Sacred dance",
+          "ja": "里神楽奉納"
+        },
+        "at": "2027-01-10T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "hongaku-ji-hon-ebisu-2027",
+    "slots": [
+      752
+    ],
+    "kind": "festival",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "title": {
+      "en": "Hon-Ebisu",
+      "ja": "本えびす祈祷会"
+    },
+    "line": {
+      "en": "Prayers for good business to Ebisu, close to Kamakura Station.",
+      "ja": "商売の神えびすさまに、一年の商売繁盛を願います。"
+    },
+    "source": "https://www.trip-kamakura.com/event/detail.php?id=99",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Prayers",
+          "ja": "祈祷会"
+        },
+        "at": "2027-01-10T11:00:00+09:00",
+        "until": "2027-01-10T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "osu-kannon-sagicho-fire-festival-2027",
+    "slots": [
+      193
+    ],
+    "kind": "festival",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Sagicho Fire Festival",
+      "ja": "左義長火祭り"
+    },
+    "line": {
+      "en": "Decorations and charms burn in a bonfire in downtown Nagoya.",
+      "ja": "お正月飾りや古いお札を焚き上げ、一年の無事を願います。"
+    },
+    "source": "https://www.nagoya-info.jp/event/detail/50/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Service and fire",
+          "ja": "法要・火入れ"
+        },
+        "at": "2027-01-11T14:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "atsuta-jingu-toka-dance-rite-2027",
+    "slots": [
+      191
+    ],
+    "kind": "ritual",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Toka dance rite",
+      "ja": "踏歌神事"
+    },
+    "line": {
+      "en": "Dancers stamp the earth, and a rattle's sound foretells the year.",
+      "ja": "舞と歌で大地を鎮め、振鼓の音でその年の豊凶を占います。"
+    },
+    "source": "https://www.atsutajingu.or.jp/jingu/about/event/event_detail03.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Main shrine",
+          "ja": "影向間社・本宮"
+        },
+        "at": "2027-01-11T10:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Betsugu shrine",
+          "ja": "別宮・大幸田神社"
+        },
+        "at": "2027-01-11T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kanda-myojin-daikoku-festival-2027",
+    "slots": [
+      4
+    ],
+    "kind": "festival",
+    "start": "2027-01-15",
+    "end": "2027-01-17",
+    "title": {
+      "en": "Daikoku Festival",
+      "ja": "だいこく祭"
+    },
+    "line": {
+      "en": "Three days for Daikoku: cold water rite on the 16th, knife ceremony on the 17th.",
+      "ja": "福の神だいこくさまのお祭り。16日に寒中禊、17日に庖丁儀式があります。"
+    },
+    "source": "https://www.kandamyoujin.or.jp/event/detail/?id=2",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "First kagura dance",
+          "ja": "神楽始"
+        },
+        "at": "2027-01-15T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Cold water rite",
+          "ja": "寒中禊"
+        },
+        "at": "2027-01-16T09:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Knife ceremony",
+          "ja": "四條流庖丁儀式"
+        },
+        "at": "2027-01-17T12:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zojo-ji-black-buddha-shown-2027",
+    "slots": [
+      10
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Black Buddha shown",
+      "ja": "黒本尊 御開帳・祈願会"
+    },
+    "line": {
+      "en": "The Tokugawa family's hidden Black Buddha is shown on only 3 days a year.",
+      "ja": "徳川家ゆかりの秘仏・黒本尊が、年に3回だけご開帳されます。"
+    },
+    "source": "https://www.zojoji.or.jp/event/ev_kurohonzon.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Talk",
+          "ja": "法話"
+        },
+        "at": "2027-01-15T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Prayer service",
+          "ja": "祈願会"
+        },
+        "at": "2027-01-15T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "utsunomiya-futaarayama-jinja-otariya-festival-2027",
+    "slots": [
+      446
+    ],
+    "kind": "festival",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Otariya Festival",
+      "ja": "春渡祭（おたりや）"
+    },
+    "line": {
+      "en": "A portable shrine goes round the city to bless homes in midwinter.",
+      "ja": "神輿が市内をめぐり、家内安全と無病息災を願います。"
+    },
+    "source": "https://futaarayamajinja.jp/nenkan/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "atsuta-jingu-hosha-archery-rite-2027",
+    "slots": [
+      191
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Hosha archery rite",
+      "ja": "歩射神事"
+    },
+    "line": {
+      "en": "Six priests shoot 36 arrows to pray for a good harvest.",
+      "ja": "神職6名が計36本の矢を放ち、豊年と除災を祈ります。"
+    },
+    "source": "https://www.atsutajingu.or.jp/jingu/about/event/event_detail04.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Opening rite",
+          "ja": "奉告の儀"
+        },
+        "at": "2027-01-15T10:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Archery",
+          "ja": "歩射の儀"
+        },
+        "at": "2027-01-15T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "morioka-hachimangu-hadaka-mairi-2027",
+    "slots": [
+      946
+    ],
+    "kind": "festival",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Hadaka Mairi",
+      "ja": "裸参り"
+    },
+    "line": {
+      "en": "Men in straw skirts march through the cold. Never cross their line.",
+      "ja": "腰に藁をまとった男たちが、寒さのなか八幡宮まで歩きます。列は横切らないように。"
+    },
+    "source": "https://www.odette.or.jp/?p=1166",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Procession starts",
+          "ja": "出発"
+        },
+        "at": "2027-01-15T16:40:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Reaches the shrine",
+          "ja": "八幡宮到着"
+        },
+        "at": "2027-01-15T17:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "tsurugaoka-hachiman-sagicho-bonfire-2027",
+    "slots": [
+      19
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Sagicho bonfire",
+      "ja": "左義長神事"
+    },
+    "line": {
+      "en": "New Year decorations are burned at 7am beside the Genji Pond.",
+      "ja": "朝7時、源氏池のほとりでお正月飾りをお焚き上げします。"
+    },
+    "source": "https://www.trip-kamakura.com/event/detail.php?id=103",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bonfire rite",
+          "ja": "左義長神事"
+        },
+        "at": "2027-01-15T07:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zenko-ji-charm-bonfire-2027",
+    "slots": [
+      202
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Charm bonfire",
+      "ja": "お焚き上げ"
+    },
+    "line": {
+      "en": "Old charms burn in a flame kept alight for 1,400 years. Anyone may join.",
+      "ja": "1400余年灯し続けられている法燈の火で、お札や正月飾りを焚き上げます。"
+    },
+    "source": "https://www.zenkoji.jp/annual/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bonfire",
+          "ja": "お焚き上げ"
+        },
+        "at": "2027-01-15T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "masumida-jinja-dondo-yaki-bonfire-2027",
+    "slots": [
+      194
+    ],
+    "kind": "festival",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Dondo-yaki bonfire",
+      "ja": "どんど焼き"
+    },
+    "line": {
+      "en": "Toast a rice cake over the New Year bonfire for a healthy year.",
+      "ja": "正月飾りの火でお餅を焼き、無病息災を願います。"
+    },
+    "source": "https://aichinow.pref.aichi.jp/events/detail/1931/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bonfire",
+          "ja": "どんど焼き"
+        },
+        "at": "2027-01-15T08:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shirayama-hime-jinja-sagicho-new-year-fire-2027",
+    "slots": [
+      213
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Sagicho New Year fire",
+      "ja": "左義長祭"
+    },
+    "line": {
+      "en": "New Year decorations are burned to pray for a healthy year.",
+      "ja": "正月飾りを焚き上げ、一年の無病息災を祈ります。"
+    },
+    "source": "https://www.shirayama.or.jp/event/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "左義長祭"
+        },
+        "at": "2027-01-15T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kanda-myojin-cold-water-purification-2027",
+    "slots": [
+      4
+    ],
+    "kind": "ritual",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "title": {
+      "en": "Cold water purification",
+      "ja": "寒中禊"
+    },
+    "line": {
+      "en": "People pour icy water over themselves at 9am to purify body and mind.",
+      "ja": "朝9時、参加する人たちが冷たい水をかぶって身を清めます。"
+    },
+    "source": "https://www.kandamyoujin.or.jp/event/detail/?id=2",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Cold water rite",
+          "ja": "寒中禊"
+        },
+        "at": "2027-01-16T09:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "taiheizan-miyoshi-jinja-miyoshi-bonden-festival-2027",
+    "slots": [
+      244
+    ],
+    "kind": "festival",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "title": {
+      "en": "Miyoshi Bonden Festival",
+      "ja": "三吉梵天祭"
+    },
+    "line": {
+      "en": "Teams shove and jostle to offer about 80 tall decorated poles.",
+      "ja": "約80本の梵天を、もみ合いながら奉納する「けんか梵天」です。"
+    },
+    "source": "https://www.miyoshi.or.jp/festival/bondensai",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Festival",
+          "ja": "梵天祭"
+        },
+        "at": "2027-01-17T10:30:00+09:00",
+        "until": "2027-01-17T12:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "mishima-taisha-new-year-archery-2027",
+    "slots": [
+      199
+    ],
+    "kind": "ritual",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "title": {
+      "en": "New Year archery",
+      "ja": "奉射祭"
+    },
+    "line": {
+      "en": "Arrows are shot at a large target to drive off the year's evil.",
+      "ja": "大きな的に矢を射て、一年の邪気を祓います。"
+    },
+    "source": "https://www.mishimataisha.or.jp/ritual",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite and archery",
+          "ja": "奉射祭"
+        },
+        "at": "2027-01-17T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "senso-ji-torch-demons-at-night-2027",
+    "slots": [
+      2
+    ],
+    "kind": "ritual",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "title": {
+      "en": "Torch demons at night",
+      "ja": "温座秘法陀羅尼会（亡者送り）"
+    },
+    "line": {
+      "en": "After a service from about 5pm the hall goes dark and two torch demons run out.",
+      "ja": "17時ごろからの法要のあと、明かりの消えた堂内から、たいまつを持った2人の鬼が現れます。"
+    },
+    "source": "https://www.senso-ji.jp/annual_event/04.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Last service",
+          "ja": "最後の法要"
+        },
+        "at": "2027-01-18T17:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kashima-jingu-midwinter-purification-2027",
+    "slots": [
+      229
+    ],
+    "kind": "ritual",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "title": {
+      "en": "Midwinter purification",
+      "ja": "大寒禊"
+    },
+    "line": {
+      "en": "About 200 people from all over Japan take a cold-water purification.",
+      "ja": "全国から集まる約200名が、大寒の日に禊を行います。"
+    },
+    "source": "https://kashimajingu.jp/event/年間の祭典・行事",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Purification",
+          "ja": "大寒禊"
+        },
+        "at": "2027-01-20T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "motsu-ji-hatsukayasai-2027",
+    "slots": [
+      234
+    ],
+    "kind": "festival",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "title": {
+      "en": "Hatsukayasai",
+      "ja": "二十日夜祭（延年の舞）"
+    },
+    "line": {
+      "en": "Torchlit procession, then old temple dances until around midnight.",
+      "ja": "たいまつの行列のあと、常行堂で延年の舞が夜半まで奉納されます。"
+    },
+    "source": "https://www.motsuji.or.jp/event/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "kawasaki-daishi-first-daishi-days-2027",
+    "slots": [
+      23
+    ],
+    "kind": "festival",
+    "start": "2027-01-20",
+    "end": "2027-01-21",
+    "title": {
+      "en": "First Daishi Days",
+      "ja": "初大師"
+    },
+    "line": {
+      "en": "Kobo Daishi's first days of the year, Jan 20 and 21. Expect large crowds.",
+      "ja": "新年初めてのお大師さまのご縁日。多くの参詣者でにぎわいます。"
+    },
+    "source": "https://www.kawasakidaishi.com/event/jan/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "nishiarai-daishi-first-daishi-day-2027",
+    "slots": [
+      402
+    ],
+    "kind": "festival",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "title": {
+      "en": "First Daishi Day",
+      "ja": "初大師"
+    },
+    "line": {
+      "en": "Daruma and lucky charm stalls fill the temple grounds, 9am to 4pm.",
+      "ja": "だるまなどの縁起物を売る露店が並ぶ、新年最初のお大師さまのご縁日です。"
+    },
+    "source": "https://www.nishiaraidaishi.or.jp/event-seasons/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Stalls",
+          "ja": "露店"
+        },
+        "at": "2027-01-21T09:00:00+09:00",
+        "until": "2027-01-21T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nittai-ji-kobo-san-stalls-2027",
+    "slots": [
+      562
+    ],
+    "kind": "festival",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "title": {
+      "en": "Kobo-san stalls",
+      "ja": "弘法さんの縁日"
+    },
+    "line": {
+      "en": "About 100 stalls line the temple and its approach, every month on the 21st.",
+      "ja": "境内と参道に約100店の露店が並ぶ、弘法さんの縁日です。"
+    },
+    "source": "https://aichinow.pref.aichi.jp/spots/detail/96/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "koganji-togenuki-jizo-festival-2027",
+    "slots": [
+      111
+    ],
+    "kind": "festival",
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "title": {
+      "en": "Togenuki Jizo Festival",
+      "ja": "とげぬき地蔵 例大祭"
+    },
+    "line": {
+      "en": "The first of three big festival days a year at Sugamo's Jizo temple.",
+      "ja": "とげぬき地蔵の、新年最初の例大祭です。"
+    },
+    "source": "https://togenuki.jp/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "egara-tenjinsha-brush-memorial-fire-2027",
+    "slots": [
+      487
+    ],
+    "kind": "ritual",
+    "start": "2027-01-25",
+    "end": "2027-01-25",
+    "title": {
+      "en": "Brush memorial fire",
+      "ja": "初天神祭（筆供養）"
+    },
+    "line": {
+      "en": "Old brushes and pencils are burned with a prayer for better writing.",
+      "ja": "使い古した筆や鉛筆を焚き上げ、学業や書道の上達を願います。"
+    },
+    "source": "https://www.trip-kamakura.com/event/detail.php?id=107",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite and fire",
+          "ja": "初天神祭・筆供養"
+        },
+        "at": "2027-01-25T10:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "chiba-jinja-usokae-bullfinch-rite-2027",
+    "slots": [
+      88
+    ],
+    "kind": "ritual",
+    "start": "2027-01-25",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Usokae bullfinch rite",
+      "ja": "うそ替え神事"
+    },
+    "line": {
+      "en": "Swap bad luck for a carved bullfinch, from 9:30am on Jan 25 while they last.",
+      "ja": "1年の凶事を「うそ」として幸運に替える神事。25日の9時半ごろから、なくなり次第終了です。"
+    },
+    "source": "https://www.chibajinja.com/shinji/usokae/index.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "takahatafudo-kongoji-first-fudo-day-2027",
+    "slots": [
+      109
+    ],
+    "kind": "festival",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "title": {
+      "en": "First Fudo Day",
+      "ja": "初不動大祭・だるま市"
+    },
+    "line": {
+      "en": "Daruma market and a children's procession at the first Fudo day of the year.",
+      "ja": "稚児行列とだるま市でにぎわう、新年最初のお不動さまのご縁日です。"
+    },
+    "source": "https://www.takahatafudoson.or.jp/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "naritasan-shinshoji-first-fudo-day-2027",
+    "slots": [
+      85
+    ],
+    "kind": "ritual",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "title": {
+      "en": "First Fudo Day",
+      "ja": "初不動"
+    },
+    "line": {
+      "en": "The first Fudo day of the year at one of Japan's great fire-prayer temples.",
+      "ja": "成田山の、新年最初のお不動さまのご縁日です。"
+    },
+    "source": "https://www.naritasan.or.jp/monthly/gyoji/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "fukagawa-fudo-do-first-fudo-day-2027",
+    "slots": [
+      62
+    ],
+    "kind": "ritual",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "title": {
+      "en": "First Fudo Day",
+      "ja": "初不動"
+    },
+    "line": {
+      "en": "The first Fudo day of the year, at the temple known for fire prayers.",
+      "ja": "1年で最初の28日、お不動さまのご縁日です。"
+    },
+    "source": "https://fukagawafudou.gr.jp/events/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "utsunomiya-futaarayama-jinja-sacred-kagura-dances-2027",
+    "slots": [
+      446
+    ],
+    "kind": "ritual",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "title": {
+      "en": "Sacred kagura dances",
+      "ja": "永代太々神楽祈祷祭"
+    },
+    "line": {
+      "en": "A day of sacred dances, then rice cakes are thrown to the crowd.",
+      "ja": "神楽十八番が奉納され、舞のあとに紅白の餅がまかれます。"
+    },
+    "source": "https://futaarayamajinja.jp/nenkan/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rice cakes",
+          "ja": "餅まき"
+        },
+        "at": "2027-01-31T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kamigamo-jinja-bugaku-by-firelight-2027",
+    "slots": [
+      32
+    ],
+    "kind": "ritual",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "title": {
+      "en": "Bugaku by Firelight",
+      "ja": "新年竟宴祭と舞楽"
+    },
+    "line": {
+      "en": "Court dance on the Hashidono stage at 4:30pm, by bonfire light. Free.",
+      "ja": "16時30分から、篝火の中、橋殿で舞楽が奉納されます。"
+    },
+    "source": "https://www.kamigamojinja.jp/hitotose/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "新年竟宴祭"
+        },
+        "at": "2027-01-05T09:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bugaku dance",
+          "ja": "舞楽奉納"
+        },
+        "at": "2027-01-05T16:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "itsukushima-jinja-bugaku-at-sunrise-2027",
+    "slots": [
+      46
+    ],
+    "kind": "ritual",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "title": {
+      "en": "Bugaku at Sunrise",
+      "ja": "地久祭と舞楽"
+    },
+    "line": {
+      "en": "Court dance follows a 5:30am rite; one piece is called the Sunrise Dance.",
+      "ja": "早朝の祭典のあとに舞楽があります。「抜頭」は「日の出の舞」とも呼ばれます。"
+    },
+    "source": "https://www.itsukushimajinja.jp/jp/event.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite, then dance",
+          "ja": "祭典、続いて舞楽"
+        },
+        "at": "2027-01-05T05:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kamigamo-jinja-white-horse-rite-2027",
+    "slots": [
+      32
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "White Horse Rite",
+      "ja": "白馬奏覧神事"
+    },
+    "line": {
+      "en": "The white horse is led out at 10am, 12, 1, 2 and 3pm. Porridge in the morning.",
+      "ja": "年の始めに見ると邪気が祓われるという白馬。10時と、正午から15時まで毎正時に現れます。"
+    },
+    "source": "https://www.kamigamojinja.jp/2026121213058/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "白馬奏覧神事"
+        },
+        "at": "2027-01-07T10:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Horse is led",
+          "ja": "牽馬の儀"
+        },
+        "at": "2027-01-07T12:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Horse is led",
+          "ja": "牽馬の儀"
+        },
+        "at": "2027-01-07T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Horse is led",
+          "ja": "牽馬の儀"
+        },
+        "at": "2027-01-07T14:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Horse is led",
+          "ja": "牽馬の儀"
+        },
+        "at": "2027-01-07T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "sumiyoshi-taisha-white-horse-run-2027",
+    "slots": [
+      36
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "White Horse Run",
+      "ja": "白馬神事"
+    },
+    "line": {
+      "en": "A white horse visits each main hall, then gallops through the grounds.",
+      "ja": "神馬「白雪号」が各本宮を巡ったあと、境内を駆けます。"
+    },
+    "source": "https://sumiyoshitaisha.net/events/annualevents/01.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "白馬神事"
+        },
+        "at": "2027-01-07T11:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "oyamazumi-jinja-lucky-wood-scramble-2027",
+    "slots": [
+      265
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Lucky Wood Scramble",
+      "ja": "生土祭・福木神事"
+    },
+    "line": {
+      "en": "At 7pm the crowd scrambles for small lucky logs thrown by priests.",
+      "ja": "神職が投げ入れる「福木」を、参拝の人が奪い合います。"
+    },
+    "source": "https://oomishimagu.jp/worship/worship03/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Lucky logs",
+          "ja": "福木神事"
+        },
+        "at": "2027-01-07T19:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitano-tenmangu-the-sword-onikirimaru-2027",
+    "slots": [
+      33
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-03-18",
+    "title": {
+      "en": "The sword Onikirimaru",
+      "ja": "宝刀展と鬼切丸"
+    },
+    "line": {
+      "en": "Onikirimaru (Higekiri) and about 20 swords. 10am-4:30pm, 1,000 yen.",
+      "ja": "鬼切丸（髭切）など約20振の刀を宝物殿で公開。10時から16時30分、1,000円。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15855",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "to-ji-inside-the-pagoda-2027",
+    "slots": [
+      153
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-03-18",
+    "title": {
+      "en": "Inside the pagoda",
+      "ja": "五重塔 初層の公開"
+    },
+    "line": {
+      "en": "Step inside the painted ground floor of Japan's tallest wooden pagoda.",
+      "ja": "木造の古塔では日本一高い五重塔の、極彩色の初層に入れます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15862",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "daikaku-ji-the-sword-hizamaru-2027",
+    "slots": [
+      294
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-03-18",
+    "title": {
+      "en": "The sword Hizamaru",
+      "ja": "薄緑〈膝丸〉の公開"
+    },
+    "line": {
+      "en": "The pair to Kitano's Onikirimaru. 9:30am-4:45pm, 500 yen plus admission.",
+      "ja": "北野天満宮の鬼切丸と対になる太刀「薄緑〈膝丸〉」が公開されます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15860",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "chion-in-inside-the-sanmon-gate-2027",
+    "slots": [
+      481
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-01-28",
+    "title": {
+      "en": "Inside the Sanmon gate",
+      "ja": "三門の特別公開"
+    },
+    "line": {
+      "en": "Climb the huge gate for painted ceilings and a city view. 9am-4pm, 800 yen.",
+      "ja": "普段は入れない三門の楼上へ。極彩色の天井画と市内の眺め。9時から16時、800円。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15850",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "yasaka-jinja-gion-ebisu-2027",
+    "slots": [
+      30
+    ],
+    "kind": "festival",
+    "start": "2027-01-09",
+    "end": "2027-01-10",
+    "title": {
+      "en": "Gion Ebisu",
+      "ja": "祇園のえべっさん"
+    },
+    "line": {
+      "en": "The Seven Lucky Gods ride a boat float along Shijo on the 9th at 3pm.",
+      "ja": "9日の15時に、七福神を乗せたえびす船が四条通を巡行します。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=4393",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Boat parade",
+          "ja": "えびす船の巡行"
+        },
+        "at": "2027-01-09T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "蛭子社祭"
+        },
+        "at": "2027-01-10T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kasuga-taisha-first-bugaku-dance-2027",
+    "slots": [
+      41
+    ],
+    "kind": "ritual",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "title": {
+      "en": "First Bugaku Dance",
+      "ja": "舞楽始式"
+    },
+    "line": {
+      "en": "Ancient court dance in the shrine's Apple Garden on Coming of Age Day.",
+      "ja": "成人の日に、林檎の庭で舞楽が奉納されます。"
+    },
+    "source": "https://www.kasugataisha.or.jp/calendar/winter01/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bugaku",
+          "ja": "舞楽始式"
+        },
+        "at": "2027-01-11T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "aoshima-jinja-winter-sea-purification-2027",
+    "slots": [
+      283
+    ],
+    "kind": "festival",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Winter sea purification",
+      "ja": "裸まいり"
+    },
+    "line": {
+      "en": "About 400 men and women purify themselves in the winter sea.",
+      "ja": "成人の日に、男女約400人が神社の前の海で禊をします。"
+    },
+    "source": "https://aoshima-jinja.jp/festival/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sennyu-ji-seven-lucky-gods-walk-2027",
+    "slots": [
+      297
+    ],
+    "kind": "festival",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Seven Lucky Gods Walk",
+      "ja": "泉山七福神めぐり"
+    },
+    "line": {
+      "en": "Walk round the small temples here, 8am to about 4pm. Free tea while it lasts.",
+      "ja": "山内のお寺を回る七福神めぐりです。甘茶や小豆粥の無料接待もあります（数に限りあり）。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=4352",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Temples open",
+          "ja": "巡拝"
+        },
+        "at": "2027-01-11T08:00:00+09:00",
+        "until": "2027-01-11T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "omi-jingu-karuta-festival-2027",
+    "slots": [
+      358
+    ],
+    "kind": "ritual",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Karuta Festival",
+      "ja": "かるた祭"
+    },
+    "line": {
+      "en": "Women in court dress play a ceremonial first game of karuta.",
+      "ja": "采女装束の取姫が、神前でかるた開きの儀を行います。"
+    },
+    "source": "https://oumijingu.org/pages/132/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "かるた祭"
+        },
+        "at": "2027-01-11T09:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "fushimi-inari-taisha-hosha-archery-rite-2027",
+    "slots": [
+      27
+    ],
+    "kind": "ritual",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "title": {
+      "en": "Hosha Archery Rite",
+      "ja": "奉射祭"
+    },
+    "line": {
+      "en": "Priests shoot arrows to drive off bad luck at the start of the year.",
+      "ja": "年の始めに矢を放ち、邪気を祓う神事です。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=4354",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "奉射祭"
+        },
+        "at": "2027-01-12T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "sumiyoshi-taisha-yudate-kagura-2027",
+    "slots": [
+      36
+    ],
+    "kind": "ritual",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "title": {
+      "en": "Yudate Kagura",
+      "ja": "湯立神事"
+    },
+    "line": {
+      "en": "Shrine maidens fling boiling water from four cauldrons with bamboo.",
+      "ja": "巫女が四つの大釜の湯を笹で撒き上げ、その年の吉凶を占います。"
+    },
+    "source": "https://sumiyoshitaisha.net/events/annualevents/01.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "湯立神事"
+        },
+        "at": "2027-01-12T11:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shitennoji-doya-doya-2027",
+    "slots": [
+      40
+    ],
+    "kind": "festival",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "title": {
+      "en": "Doya-doya",
+      "ja": "どやどや"
+    },
+    "line": {
+      "en": "The New Year service ends in one of Japan's three great odd festivals.",
+      "ja": "修正会の最後の日に行われる、日本三大奇祭の一つです。"
+    },
+    "source": "https://www.shitennoji.or.jp/event/1/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hokai-ji-hino-naked-dance-2027",
+    "slots": [
+      3317
+    ],
+    "kind": "festival",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "title": {
+      "en": "Hino naked dance",
+      "ja": "日野裸踊り"
+    },
+    "line": {
+      "en": "In loincloths, boys from about 7:30pm and men from 8pm dance and chant.",
+      "ja": "下帯姿の少年が19時半ごろ、青壮年が20時ごろから「頂礼」と唱えて踊ります。"
+    },
+    "source": "https://hino-houkaiji.com/20261219-2/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Evening rite",
+          "ja": "法要"
+        },
+        "at": "2027-01-14T19:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Boys",
+          "ja": "少年の部"
+        },
+        "at": "2027-01-14T19:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Men",
+          "ja": "青壮年の部"
+        },
+        "at": "2027-01-14T20:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kamigamo-jinja-musha-archery-rite-2027",
+    "slots": [
+      32
+    ],
+    "kind": "ritual",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "title": {
+      "en": "Musha Archery Rite",
+      "ja": "武射神事"
+    },
+    "line": {
+      "en": "Priests shoot at a target marked 'demon', then an archery school performs. Free.",
+      "ja": "神職が「鬼」と書かれた的を射たあと、小笠原流の弓の奉納が続きます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3977",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "武射神事"
+        },
+        "at": "2027-01-16T10:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "saidai-ji-giant-tea-bowls-2027",
+    "slots": [
+      599
+    ],
+    "kind": "ritual",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "title": {
+      "en": "Giant tea bowls",
+      "ja": "新春初釜大茶盛式"
+    },
+    "line": {
+      "en": "Drink from the temple's giant tea bowls, four seatings, 3,000 yen.",
+      "ja": "大きな茶碗でお茶をいただく大茶盛。11時から14時まで四席、3,000円。"
+    },
+    "source": "https://saidaiji.or.jp/news/898/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Tea offering",
+          "ja": "献茶式"
+        },
+        "at": "2027-01-16T10:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Seating 1",
+          "ja": "第1席"
+        },
+        "at": "2027-01-16T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Seating 2",
+          "ja": "第2席"
+        },
+        "at": "2027-01-16T12:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Seating 3",
+          "ja": "第3席"
+        },
+        "at": "2027-01-16T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Seating 4",
+          "ja": "第4席"
+        },
+        "at": "2027-01-16T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "namba-yasaka-jinja-giant-rope-pulling-2027",
+    "slots": [
+      38
+    ],
+    "kind": "festival",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "title": {
+      "en": "Giant rope pulling",
+      "ja": "綱引神事"
+    },
+    "line": {
+      "en": "On the morning of the 17th a great rope is made and pulled, like a serpent.",
+      "ja": "八岐大蛇の退治にちなみ、17日の午前に大綱を打って引きます。"
+    },
+    "source": "https://nambayasaka.jp/?page_id=145",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sanjusangendo-archery-contest-2027",
+    "slots": [
+      152
+    ],
+    "kind": "festival",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "title": {
+      "en": "Archery contest",
+      "ja": "大的全国大会"
+    },
+    "line": {
+      "en": "About 2,000 archers, many new adults in kimono. The temple is free all day.",
+      "ja": "全国から約2,000人の射手が集まり、新成人は晴れ着姿で弓を引きます。終日無料です。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7429",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Archery",
+          "ja": "大的全国大会"
+        },
+        "at": "2027-01-17T09:00:00+09:00",
+        "until": "2027-01-17T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shikanoshima-jinja-hosha-archery-2027",
+    "slots": [
+      287
+    ],
+    "kind": "festival",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "title": {
+      "en": "Hosha archery",
+      "ja": "歩射祭"
+    },
+    "line": {
+      "en": "Eight archers shoot, then the crowd tears up the target for luck.",
+      "ja": "8人の射手が大的を射たあと、観客が的を破って一年のお守りにします。"
+    },
+    "source": "https://www.crossroadfukuoka.jp/event/11303",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Festival",
+          "ja": "歩射祭"
+        },
+        "at": "2027-01-17T09:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "engyoji-demon-dance-2027",
+    "slots": [
+      180
+    ],
+    "kind": "festival",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "title": {
+      "en": "Demon dance",
+      "ja": "修正会（鬼追い）"
+    },
+    "line": {
+      "en": "A red and a blue demon, guardians of the mountain, dance in the hall.",
+      "ja": "書寫山を守る赤鬼と青鬼が現れる、新年の法要です。"
+    },
+    "source": "https://www.shosha.or.jp/schedule/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Service and demons",
+          "ja": "修正会"
+        },
+        "at": "2027-01-18T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "jonan-gu-yudate-kagura-2027",
+    "slots": [
+      585
+    ],
+    "kind": "ritual",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "title": {
+      "en": "Yudate Kagura",
+      "ja": "湯立神楽"
+    },
+    "line": {
+      "en": "A shrine maiden scatters boiling water with bamboo leaves for good health.",
+      "ja": "巫女が笹で釜の湯を散らし、無病息災を願う神楽です。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=4396",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Kagura",
+          "ja": "湯立神楽"
+        },
+        "at": "2027-01-20T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shitennoji-first-daishi-fair-2027",
+    "slots": [
+      40
+    ],
+    "kind": "festival",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "title": {
+      "en": "First Daishi fair",
+      "ja": "初大師会"
+    },
+    "line": {
+      "en": "Stalls fill the grounds, and the central precinct is free that day.",
+      "ja": "境内に露店が並び、中心伽藍が無料開放されます。"
+    },
+    "source": "https://www.shitennoji.or.jp/event/1/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "to-ji-first-kobo-market-2027",
+    "slots": [
+      153
+    ],
+    "kind": "festival",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "title": {
+      "en": "First Kobo market",
+      "ja": "初弘法"
+    },
+    "line": {
+      "en": "About 1,000 stalls for the year's first market. Held in rain too.",
+      "ja": "今年最初の弘法市。境内に約1,000軒の露店が並びます。雨の日も開かれます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=2498",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Market",
+          "ja": "弘法市"
+        },
+        "at": "2027-01-21T08:00:00+09:00",
+        "until": "2027-01-21T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "daian-ji-bamboo-sake-festival-2027",
+    "slots": [
+      3011
+    ],
+    "kind": "festival",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "title": {
+      "en": "Bamboo sake festival",
+      "ja": "光仁会 癌封じ笹酒祭り"
+    },
+    "line": {
+      "en": "Bamboo sake is served from 8am to 4pm, with prayers against cancer.",
+      "ja": "笹娘が笹酒と笹水をふるまい、癌封じのご祈祷が行われます。"
+    },
+    "source": "https://www.daianji.or.jp/news/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bamboo sake",
+          "ja": "笹酒の振る舞い"
+        },
+        "at": "2027-01-23T08:00:00+09:00",
+        "until": "2027-01-23T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "miyajidake-jinja-ten-thousand-candles-2027",
+    "slots": [
+      320
+    ],
+    "kind": "ritual",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "title": {
+      "en": "Ten thousand candles",
+      "ja": "初不動祭 孝養ロウソク神事"
+    },
+    "line": {
+      "en": "About 10,000 candles are lit at the Okunomiya Fudo shrine.",
+      "ja": "奥之宮不動神社で、およそ1万本のロウソクに火が灯されます。"
+    },
+    "source": "https://www.miyajidake.or.jp/event/calendar",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "kitano-tenmangu-tenjin-market-2027-02",
+    "slots": [
+      33
+    ],
+    "kind": "festival",
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "title": {
+      "en": "Tenjin market",
+      "ja": "天神市"
+    },
+    "line": {
+      "en": "Stalls from 7am to sunset on the day of the plum festival, then lanterns.",
+      "ja": "梅花祭と同じ日の天神市。7時から日没までで、日没後は境内がライトアップされます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=9232",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "kyoto-seven-lucky-gods-stamps-2027",
+    "slots": [
+      590,
+      3191,
+      3493,
+      672
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "title": {
+      "en": "Seven Lucky Gods stamps",
+      "ja": "都七福神まいり"
+    },
+    "line": {
+      "en": "Collect seven stamps at seven temples and shrines around Kyoto.",
+      "ja": "京都の七つの社寺を回り、七福神の御朱印を集めます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3873",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "gokonomiya-jinja-fushimi-lucky-walk-2027",
+    "slots": [
+      669,
+      670
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Fushimi lucky walk",
+      "ja": "京都伏見福めぐり"
+    },
+    "line": {
+      "en": "Stamps at four temples and shrines, 9am-4pm. Sheets usually sell out early.",
+      "ja": "酒どころ伏見の四つの社寺の御朱印を集めます。9時から16時。台紙はなくなり次第終了です。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=4357",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "jonan-gu-carpenters-first-cut-2027",
+    "slots": [
+      585
+    ],
+    "kind": "ritual",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "title": {
+      "en": "Carpenters' First Cut",
+      "ja": "釿始式"
+    },
+    "line": {
+      "en": "Carpenters in old dress act out the year's first cut with old tools. Free.",
+      "ja": "古式の装束の大工が、昔の道具で仕事始めの儀式を行います。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=4356",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "釿始式"
+        },
+        "at": "2027-01-05T12:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "todai-ji-new-year-service-2027",
+    "slots": [
+      42
+    ],
+    "kind": "ritual",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "title": {
+      "en": "New Year Service",
+      "ja": "修正会"
+    },
+    "line": {
+      "en": "Chanting before the Great Buddha for a peaceful year.",
+      "ja": "大仏さまの前で、一年の平安を祈る法要です。"
+    },
+    "source": "https://www.todaiji.or.jp/annual/event/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Service",
+          "ja": "修正会"
+        },
+        "at": "2027-01-07T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "higashi-hongan-ji-inside-the-goeido-gate-2027",
+    "slots": [
+      142
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-03-18",
+    "title": {
+      "en": "Inside the Goeido gate",
+      "ja": "御影堂門の特別公開"
+    },
+    "line": {
+      "en": "Go up Japan's tallest temple gate, 27 m, for a view over Kyoto. 800 yen.",
+      "ja": "高さ約27メートル、日本一高い山門の楼上から京都の町を見渡せます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15861",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "ninna-ji-inside-the-mieido-2027",
+    "slots": [
+      292
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-03-18",
+    "title": {
+      "en": "Inside the Mieido",
+      "ja": "御影堂の特別公開"
+    },
+    "line": {
+      "en": "The inner room of Kobo Daishi's hall is open. Closed Jan 21 and Feb 21.",
+      "ja": "弘法大師をまつる御影堂の内陣に入れます。1月21日と2月21日はお休みです。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15859",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "shogo-in-yamabushi-winter-walk-2027",
+    "slots": [
+      579
+    ],
+    "kind": "ritual",
+    "start": "2027-01-08",
+    "end": "2027-01-14",
+    "title": {
+      "en": "Yamabushi winter walk",
+      "ja": "寒中托鉢修行"
+    },
+    "line": {
+      "en": "Mountain monks set out around 1pm on the 8th to walk the winter city.",
+      "ja": "8日の13時ごろに出立式があり、山伏が寒の京都の町を歩きます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3864",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Departure",
+          "ja": "出立式"
+        },
+        "at": "2027-01-08T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "byodo-ji-craft-market-2027",
+    "slots": [
+      3385
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "title": {
+      "en": "Craft market",
+      "ja": "因幡薬師の手づくり市"
+    },
+    "line": {
+      "en": "A small craft market in a downtown temple, 9am to 4pm on the 8th.",
+      "ja": "毎月8日、町なかのお寺で開かれる手づくり市です。"
+    },
+    "source": "http://inabado.jp/market/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Market",
+          "ja": "手づくり市"
+        },
+        "at": "2027-01-08T09:00:00+09:00",
+        "until": "2027-01-08T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "rokuo-in-rokuo-in-opens-2027",
+    "slots": [
+      3430
+    ],
+    "kind": "festival",
+    "start": "2027-01-08",
+    "end": "2027-03-18",
+    "title": {
+      "en": "Rokuo-in opens",
+      "ja": "鹿王院の特別公開"
+    },
+    "line": {
+      "en": "A relic shrine opened once a year, and a rock garden facing Arashiyama.",
+      "ja": "年に一度しか開かない舎利殿の厨子と、嵐山を望む枯山水の庭が公開されます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15858",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sumiyoshi-taisha-ebisu-festival-2027",
+    "slots": [
+      36
+    ],
+    "kind": "festival",
+    "start": "2027-01-09",
+    "end": "2027-01-10",
+    "title": {
+      "en": "Ebisu festival",
+      "ja": "えべっさん"
+    },
+    "line": {
+      "en": "The shrine calls it the oldest Ebisu festival in Osaka.",
+      "ja": "神社によると、大阪で最も古いえびす祭りです。"
+    },
+    "source": "https://sumiyoshitaisha.net/events/annualevents/01.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bishamon-do-first-tiger-festival-2027",
+    "slots": [
+      298
+    ],
+    "kind": "festival",
+    "start": "2027-01-10",
+    "end": "2027-01-12",
+    "title": {
+      "en": "First Tiger festival",
+      "ja": "初寅大祭"
+    },
+    "line": {
+      "en": "Lucky bamboo with a tiger charm, given only on these three days.",
+      "ja": "三日間だけ、魔よけの寅の福笹が授与されます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3871",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "kurama-dera-first-tiger-day-2027",
+    "slots": [
+      149
+    ],
+    "kind": "festival",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "title": {
+      "en": "First Tiger Day",
+      "ja": "初寅大祭"
+    },
+    "line": {
+      "en": "First Tiger day, for Bishamonten's luck. Fire rite at 3am, then all day.",
+      "ja": "新年最初の寅の日。3時の大護摩供に始まり、終日お祭りが続きます。"
+    },
+    "source": "https://www.kuramadera.or.jp/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sumiyoshi-taisha-first-archery-rite-2027",
+    "slots": [
+      36
+    ],
+    "kind": "ritual",
+    "start": "2027-01-13",
+    "end": "2027-01-13",
+    "title": {
+      "en": "First Archery Rite",
+      "ja": "御結鎮神事"
+    },
+    "line": {
+      "en": "An archery rite to drive off evil at the start of the year.",
+      "ja": "邪気を祓い、天下泰平を祈る弓の神事です。"
+    },
+    "source": "https://sumiyoshitaisha.net/events/annualevents/01.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "御結鎮神事"
+        },
+        "at": "2027-01-13T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "harima-sosha-first-ebisu-festival-2027",
+    "slots": [
+      355
+    ],
+    "kind": "festival",
+    "start": "2027-01-14",
+    "end": "2027-01-16",
+    "title": {
+      "en": "First Ebisu festival",
+      "ja": "初ゑびす祭"
+    },
+    "line": {
+      "en": "Himeji's Ebisu festival: stalls, lucky charms and a palanquin parade.",
+      "ja": "姫路のえべっさんです。参道に露店が並び、宝恵駕籠の行列が町を巡ります。"
+    },
+    "source": "https://www.sohsha.jp/annualevents/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "shimogamo-jinja-azuki-porridge-rite-2027",
+    "slots": [
+      31
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Azuki porridge rite",
+      "ja": "御粥神事"
+    },
+    "line": {
+      "en": "Red-bean porridge against illness after the 10am rite, 500 yen, while it lasts.",
+      "ja": "10時からの神事のあと、小豆粥が先着順でいただけます。500円。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=4359",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "御粥神事"
+        },
+        "at": "2027-01-15T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "sanzen-in-new-year-bonfire-2027",
+    "slots": [
+      347
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "New Year bonfire",
+      "ja": "左義長"
+    },
+    "line": {
+      "en": "New Year ornaments are burned, and free sweet bean soup is served.",
+      "ja": "正月飾りを焚き上げ、福餅ぜんざいが無料でふるまわれます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7501",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bonfire",
+          "ja": "左義長"
+        },
+        "at": "2027-01-15T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "omiwa-jinja-great-bonfire-2027",
+    "slots": [
+      486
+    ],
+    "kind": "ritual",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "title": {
+      "en": "Great bonfire",
+      "ja": "大とんど"
+    },
+    "line": {
+      "en": "New Year ornaments are burned in a big fire from the morning.",
+      "ja": "朝から、正月飾りや古いお札を焚き上げます。"
+    },
+    "source": "https://oomiwa.or.jp/omatsuri/nenkan/?sy=2027",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bonfire",
+          "ja": "大とんど"
+        },
+        "at": "2027-01-15T08:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "torin-in-azuki-porridge-days-2027",
+    "slots": [
+      3144
+    ],
+    "kind": "festival",
+    "start": "2027-01-15",
+    "end": "2027-01-31",
+    "title": {
+      "en": "Azuki porridge days",
+      "ja": "小豆粥で初春を祝う会"
+    },
+    "line": {
+      "en": "A closed temple serves red-bean porridge, 11am-3pm. 4,000 yen, no booking.",
+      "ja": "普段は非公開のお寺で小豆粥と精進料理を。11時から15時、4,000円、予約は要りません。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3872",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "niutsuhime-jinja-onda-rice-play-2027",
+    "slots": [
+      359
+    ],
+    "kind": "festival",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "title": {
+      "en": "Onda rice play",
+      "ja": "御田祭"
+    },
+    "line": {
+      "en": "A comic play of the rice year, from planting to harvest.",
+      "ja": "田植えから稲刈りまでを、狂言のようにユーモラスに演じます。"
+    },
+    "source": "https://niutsuhime.or.jp/event/annual/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "iwashimizu-hachimangu-aoyama-fire-rite-2027",
+    "slots": [
+      583
+    ],
+    "kind": "ritual",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "title": {
+      "en": "Aoyama Fire Rite",
+      "ja": "青山祭"
+    },
+    "line": {
+      "en": "An evening rite by bonfire at the hall at the foot of the hill.",
+      "ja": "山のふもとの頓宮で、夕方から篝火の中で行われる厄除けの神事です。"
+    },
+    "source": "https://iwashimizu.or.jp/event/schedule_detail.html?m=1",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "青山祭"
+        },
+        "at": "2027-01-18T17:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "itsukushima-jinja-momote-archery-rite-2027",
+    "slots": [
+      46
+    ],
+    "kind": "ritual",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "title": {
+      "en": "Momote Archery Rite",
+      "ja": "百手祭"
+    },
+    "line": {
+      "en": "Arrows are shot at a target with a hidden demon sign, at Omoto Jinja.",
+      "ja": "大元神社で、鬼に似せた文字を裏に書いた的を射ます。"
+    },
+    "source": "https://www.itsukushimajinja.jp/jp/event.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "百手祭"
+        },
+        "at": "2027-01-20T11:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shitennoji-prince-shotoku-s-day-2027",
+    "slots": [
+      40
+    ],
+    "kind": "ritual",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "title": {
+      "en": "Prince Shotoku's Day",
+      "ja": "太子忌"
+    },
+    "line": {
+      "en": "Murals and the precinct are free; a hidden statue is shown once a year.",
+      "ja": "絵堂と中心伽藍が無料開放され、年に一度だけ秘仏が御開扉されます。"
+    },
+    "source": "https://www.shitennoji.or.jp/event/1/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "domyoji-tenmangu-usokae-bird-swap-2027",
+    "slots": [
+      162
+    ],
+    "kind": "ritual",
+    "start": "2027-01-25",
+    "end": "2027-01-25",
+    "title": {
+      "en": "Usokae bird swap",
+      "ja": "うそかえ神事"
+    },
+    "line": {
+      "en": "Swap little wooden birds with others to turn bad luck into good.",
+      "ja": "木彫りの「うそ」を交換し合い、凶を吉に替えます。"
+    },
+    "source": "https://www.domyojitenmangu.com/usokae.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "kiyoshikojin-seicho-ji-first-kojin-festival-2027",
+    "slots": [
+      3281
+    ],
+    "kind": "festival",
+    "start": "2027-01-27",
+    "end": "2027-01-28",
+    "title": {
+      "en": "First Kojin Festival",
+      "ja": "初三宝荒神大祭"
+    },
+    "line": {
+      "en": "The year's first festival for the god of the kitchen fire.",
+      "ja": "かまどの神様として親しまれる荒神さんの、年の始めの大祭です。"
+    },
+    "source": "https://www.kiyoshikojin.or.jp/event/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "to-ji-kobo-market-2027-02",
+    "slots": [
+      153
+    ],
+    "kind": "festival",
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "title": {
+      "en": "Kobo market",
+      "ja": "弘法市"
+    },
+    "line": {
+      "en": "The monthly market, 7am to 3:30pm. Held in rain too.",
+      "ja": "毎月21日の弘法市です。雨の日も開かれます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=9231",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Market",
+          "ja": "弘法市"
+        },
+        "at": "2027-02-21T07:00:00+09:00",
+        "until": "2027-02-21T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "to-ji-kobo-market-2027-03",
+    "slots": [
+      153
+    ],
+    "kind": "festival",
+    "start": "2027-03-21",
+    "end": "2027-03-21",
+    "title": {
+      "en": "Kobo market",
+      "ja": "弘法市"
+    },
+    "line": {
+      "en": "The monthly market, 7am to 3:30pm. Held in rain too.",
+      "ja": "毎月21日の弘法市です。雨の日も開かれます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=9231",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Market",
+          "ja": "弘法市"
+        },
+        "at": "2027-03-21T07:00:00+09:00",
+        "until": "2027-03-21T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kitano-tenmangu-tenjin-market-2027-03",
+    "slots": [
+      33
+    ],
+    "kind": "festival",
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "title": {
+      "en": "Tenjin market",
+      "ja": "天神市"
+    },
+    "line": {
+      "en": "The monthly market, from 7am to sunset, then lanterns.",
+      "ja": "毎月25日の天神市。7時から日没までで、日没後は境内がライトアップされます。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=9232",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "tomioka-hachimangu-antique-market-2027-01-10",
+    "slots": [
+      11
+    ],
+    "kind": "festival",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "title": {
+      "en": "Antique market",
+      "ja": "骨董市"
+    },
+    "line": {
+      "en": "Antiques, old Imari ware and toys on sale from sunrise to sunset.",
+      "ja": "古伊万里や古書、玩具などの店が、日の出から日没まで並びます。"
+    },
+    "source": "http://www.tomiokahachimangu.or.jp/annai/mgyoji/mgyoji.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "tomioka-hachimangu-antique-market-2027-01-24",
+    "slots": [
+      11
+    ],
+    "kind": "festival",
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "title": {
+      "en": "Antique market",
+      "ja": "骨董市"
+    },
+    "line": {
+      "en": "Antiques, old Imari ware and toys on sale from sunrise to sunset.",
+      "ja": "古伊万里や古書、玩具などの店が、日の出から日没まで並びます。"
+    },
+    "source": "http://www.tomiokahachimangu.or.jp/annai/mgyoji/mgyoji.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "tomioka-hachimangu-antique-market-2027-01-31",
+    "slots": [
+      11
+    ],
+    "kind": "festival",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "title": {
+      "en": "Antique market",
+      "ja": "骨董市"
+    },
+    "line": {
+      "en": "Antiques, old Imari ware and toys on sale from sunrise to sunset.",
+      "ja": "古伊万里や古書、玩具などの店が、日の出から日没まで並びます。"
+    },
+    "source": "http://www.tomiokahachimangu.or.jp/annai/mgyoji/mgyoji.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "osu-kannon-antique-market-2027-01-18",
+    "slots": [
+      193
+    ],
+    "kind": "festival",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "title": {
+      "en": "Antique market",
+      "ja": "骨董市"
+    },
+    "line": {
+      "en": "Antique stalls in the temple grounds, on the 18th and 28th of every month.",
+      "ja": "毎月18日と28日の縁日に、境内で骨董市が開かれます。"
+    },
+    "source": "https://www.nagoya-info.jp/spot/detail/13/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "osu-kannon-antique-market-2027-01-28",
+    "slots": [
+      193
+    ],
+    "kind": "festival",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "title": {
+      "en": "Antique market",
+      "ja": "骨董市"
+    },
+    "line": {
+      "en": "Antique stalls in the temple grounds, on the 18th and 28th of every month.",
+      "ja": "毎月18日と28日の縁日に、境内で骨董市が開かれます。"
+    },
+    "source": "https://www.nagoya-info.jp/spot/detail/13/",
+    "checked": "2026-12-30"
   }
 ]
