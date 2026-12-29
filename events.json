@@ -1908,12 +1908,12 @@
       "ja": "節分"
     },
     "line": {
-      "en": "People born in this zodiac year throw beans from a stage.",
+      "en": "Men of the zodiac year throw beans from a stage.",
       "ja": "年男たちが舞台から豆をまきます。"
     },
     "popular": false,
     "source": "https://www.senso-ji.jp/annual_event/05.html",
-    "checked": "2026-12-02"
+    "checked": "2026-12-30"
   },
   {
     "id": "kanda-myojin-setsubun-2027",
@@ -1928,12 +1928,21 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Setsubun bean-throwing ceremony on Feb 3.",
-      "ja": "2月3日、節分祭豆まき式。"
+      "en": "A priest plucks a bow to drive out evil; beans are thrown at 2pm.",
+      "ja": "神職が弓を鳴らして邪気を払います。豆まきは14時からです。"
     },
     "popular": false,
-    "source": "https://www.kandamyoujin.or.jp/event/",
-    "checked": "2026-12-02"
+    "source": "https://www.kandamyoujin.or.jp/event/detail/?id=8",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "kameido-tenjin-setsubun-2027",
@@ -1948,12 +1957,21 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Setsubun Tsuina-sai to drive out evil, Feb 3.",
-      "ja": "2月3日、節分追儺祭。"
+      "en": "An evening Setsubun: the rite and bean-throwing start at 5:30pm.",
+      "ja": "夕方の節分です。追儺祭と豆まきは17時30分から。"
     },
     "popular": false,
-    "source": "https://kameidotenjin-sha.jp/events/",
-    "checked": "2026-12-02"
+    "source": "https://kameidotenjin-sha.jp/news/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T17:30:00+09:00"
+      }
+    ]
   },
   {
     "id": "jindai-ji-setsubun-2027",
@@ -1968,35 +1986,12 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Setsubun-e service on Feb 3.",
-      "ja": "2月3日、節分会。"
+      "en": "Usually beans at about 11:30am, 1:30pm and 3:30pm.",
+      "ja": "例年、豆まきは11時半ごろ、13時半ごろ、15時半ごろの3回です。"
     },
     "popular": false,
     "source": "https://www.jindaiji.or.jp/event/setsubune.php",
-    "checked": "2026-12-02",
-    "times": [
-      {
-        "label": {
-          "en": "Bean-throwing",
-          "ja": "豆まき"
-        },
-        "at": "2027-02-03T11:30:00+09:00"
-      },
-      {
-        "label": {
-          "en": "Bean-throwing",
-          "ja": "豆まき"
-        },
-        "at": "2027-02-03T13:30:00+09:00"
-      },
-      {
-        "label": {
-          "en": "Bean-throwing",
-          "ja": "豆まき"
-        },
-        "at": "2027-02-03T15:30:00+09:00"
-      }
-    ]
+    "checked": "2026-12-30"
   },
   {
     "id": "kawasaki-daishi-setsubun-2027",
@@ -2016,7 +2011,7 @@
     },
     "popular": false,
     "source": "https://www.kawasakidaishi.com/event/feb/setsubune/",
-    "checked": "2026-12-02",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2059,7 +2054,7 @@
     },
     "popular": false,
     "source": "https://maruchiba.jp/event/detail_10841.html",
-    "checked": "2026-12-02",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2102,7 +2097,7 @@
     },
     "popular": false,
     "source": "https://kashimajingu.jp/event/年間の祭典・行事",
-    "checked": "2026-12-02",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2138,7 +2133,7 @@
     },
     "popular": false,
     "source": "https://kitain.net/information/annual-events/03-feb/",
-    "checked": "2026-12-02",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2162,12 +2157,12 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Kyoto's geiko districts take turns on stage, Feb 2 and 3.",
-      "ja": "2月2日・3日、京都の花街が日替わりで舞を奉納します。"
+      "en": "Kyoto's geiko and maiko dance and throw beans at 1pm and 3pm.",
+      "ja": "両日とも13時と15時に、京都の花街の芸妓さんと舞妓さんが舞と豆まきを奉納します。"
     },
     "popular": false,
-    "source": "https://www.yasaka-jinja.or.jp/event/setsubun/",
-    "checked": "2026-12-02",
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2244,8 +2239,8 @@
       "ja": "9時から節分祭。豆まきは祭典後と11時30分、13時の3回です。"
     },
     "popular": false,
-    "source": "https://inari.jp/rite/?month=2月",
-    "checked": "2026-12-02",
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2283,12 +2278,28 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Setsubun-sai with Kitano tsuina kyogen and bean-throwing.",
-      "ja": "節分祭。北野追儺狂言と豆まきがあります。"
+      "en": "Rite at 10am. From 1pm: a kyogen play, geiko dance, then beans.",
+      "ja": "10時から節分祭。13時から北野追儺狂言、上七軒の舞、豆まきと続きます。"
     },
     "popular": false,
-    "source": "https://kitanotenmangu.or.jp/event/",
-    "checked": "2026-12-02"
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Setsubun rite",
+          "ja": "節分祭"
+        },
+        "at": "2027-02-03T10:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Play, dance, beans",
+          "ja": "狂言、舞、豆まき"
+        },
+        "at": "2027-02-03T13:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "seimei-jinja-setsubun-2027",
@@ -2323,12 +2334,21 @@
       "ja": "節分万燈籠"
     },
     "line": {
-      "en": "About 3,000 lanterns are lit for the Setsubun Mantoro.",
-      "ja": "節分万燈籠で、約3,000基の燈籠に浄火が灯ります。"
+      "en": "About 3,000 lanterns are lit from 6pm for the Setsubun Mantoro.",
+      "ja": "節分万燈籠。18時から、約3,000基の燈籠に浄火が灯ります。"
     },
     "popular": false,
-    "source": "https://www.kasugataisha.or.jp/events/2026/16853/",
-    "checked": "2026-12-02"
+    "source": "https://www.kasugataisha.or.jp/calendar/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Lanterns lit",
+          "ja": "燈籠に点灯"
+        },
+        "at": "2027-02-03T18:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "todai-ji-setsubun-2027",
@@ -2343,17 +2363,17 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Bean-throwing at Nigatsu-do at 2pm.",
-      "ja": "二月堂で14時から節分の豆まきがあります。"
+      "en": "Usually a service at 2pm, then beans thrown below Nigatsu-do.",
+      "ja": "例年、二月堂で14時から法要。そのあと法華堂前の広場で豆がまかれます。"
     },
     "popular": false,
     "source": "https://www.todaiji.or.jp/annual/event/",
-    "checked": "2026-12-02",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
-          "en": "Bean-throwing",
-          "ja": "豆まき"
+          "en": "Service, then beans",
+          "ja": "法要と豆まき"
         },
         "at": "2027-02-03T14:00:00+09:00"
       }
@@ -2428,12 +2448,28 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Setsubun-e; taking part in the bean-throwing needs an application.",
-      "ja": "節分会。豆まきへの参加には事前の申し込みが必要です。"
+      "en": "Procession at 1pm; beans from the main hall from about 1:50pm.",
+      "ja": "13時から行列。豆まきは13時50分ごろから、本堂の回廊で行われます。"
     },
     "popular": false,
-    "source": "https://www.zenkoji.jp/annual/",
-    "checked": "2026-12-02"
+    "source": "https://www.nagano-cvb.or.jp/modules/feature/setsubun",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Procession",
+          "ja": "行列"
+        },
+        "at": "2027-02-03T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:50:00+09:00"
+      }
+    ]
   },
   {
     "id": "yushima-ume-matsuri-2027",
@@ -2441,19 +2477,19 @@
       8
     ],
     "kind": "festival",
-    "start": "2027-02-01",
-    "end": "2027-03-10",
+    "start": "2027-02-08",
+    "end": "2027-03-08",
     "title": {
       "en": "Ume Matsuri",
       "ja": "文京梅まつり"
     },
     "line": {
-      "en": "Usually early February to early March; about 300 plum trees.",
-      "ja": "例年2月上旬〜3月上旬。梅の木は約300本です。"
+      "en": "The 70th plum festival, Feb 8 to Mar 8; about 300 plum trees.",
+      "ja": "第70回の文京梅まつり。2月8日から3月8日まで、約300本の梅。"
     },
     "popular": false,
-    "source": "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/ume.html",
-    "checked": "2026-12-02"
+    "source": "https://www.city.bunkyo.lg.jp/b014/p003950.html",
+    "checked": "2026-12-30"
   },
   {
     "id": "kameido-ume-matsuri-2027",
@@ -2684,24 +2720,17 @@
       "ja": "鬼やらい神事"
     },
     "line": {
-      "en": "Usually peach-wood bows drive out oni, then beans for all.",
-      "ja": "例年、桃の弓と剣で鬼を払い、参拝者にも福豆。"
+      "en": "Peach-wood bow and sword drive out the oni, then beans for all.",
+      "ja": "桃の弓と剣で鬼を払い、参拝者にも福豆が配られます。"
     },
     "popular": false,
-    "source": "https://iwashimizu.or.jp/event/schedule_detail.html?m=2",
-    "checked": "2026-12-03",
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
-          "en": "Yudate rite",
-          "ja": "湯立神事"
-        },
-        "at": "2027-01-31T12:00:00+09:00"
-      },
-      {
-        "label": {
           "en": "Oni-yarai",
-          "ja": "鬼やらい神事"
+          "ja": "鬼やらい"
         },
         "at": "2027-01-31T15:00:00+09:00"
       }
@@ -2740,12 +2769,12 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Usually clay plates smashed and a free kyogen play, from 17:00.",
-      "ja": "例年、炮烙割りと壬生狂言「節分」の無料公開（17時から）。"
+      "en": "A free masked play at 5, 6, 7 and 8pm on Feb 2 and 3.",
+      "ja": "2月2日と3日の17時、18時、19時、20時に、壬生狂言「節分」を無料で見られます。"
     },
     "popular": false,
-    "source": "https://www.mibudera.com/setsubune.html",
-    "checked": "2026-12-03",
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2760,6 +2789,14 @@
           "ja": "大護摩祈祷"
         },
         "at": "2027-02-02T14:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Kyogen play Setsubun",
+          "ja": "壬生狂言「節分」"
+        },
+        "at": "2027-02-02T17:00:00+09:00",
+        "until": "2027-02-02T21:00:00+09:00"
       },
       {
         "label": {
@@ -2784,19 +2821,26 @@
       "ja": "節分会"
     },
     "line": {
-      "en": "Usually oni repent and throw beans; yamabushi fire rite.",
-      "ja": "例年、改心した鬼も豆まきに。山伏の大護摩供。"
+      "en": "Oni repent and throw beans at 1pm; yamabushi fire rite at 3pm.",
+      "ja": "3日の13時、改心した鬼も豆をまきます。15時から山伏の大護摩供。"
     },
     "popular": false,
-    "source": "https://www.shogoin.or.jp/annual/setubune/",
-    "checked": "2026-12-03",
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
-          "en": "Bean-throwing",
-          "ja": "豆まき"
+          "en": "Oni rite, beans",
+          "ja": "追儺式と豆まき"
         },
         "at": "2027-02-03T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Yamabushi fire rite",
+          "ja": "採燈大護摩供"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
       }
     ]
   },
@@ -2813,12 +2857,12 @@
       "ja": "節分祭"
     },
     "line": {
-      "en": "Usually Feb 2 to 4: oni chased out, a fire for old talismans.",
-      "ja": "例年2月2日から4日。鬼やらいと、古いお札を焚く火炉祭。"
+      "en": "Feb 2: oni are chased out. Feb 3: a great fire for old talismans.",
+      "ja": "2日に鬼を追う追儺式、3日に古いお札を焚く火炉祭があります。"
     },
     "popular": false,
-    "source": "https://www.yoshidajinja.com/setubunsai.htm",
-    "checked": "2026-12-03"
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30"
   },
   {
     "id": "daihoon-ji-setsubun-2027",
@@ -2833,12 +2877,21 @@
       "ja": "おかめ福節分会"
     },
     "line": {
-      "en": "Oni chased out the old way, then beans thrown for luck.",
-      "ja": "古式の鬼追いの儀のあと、福豆まき。"
+      "en": "Oni are chased out from about 3pm; maiko help throw the beans.",
+      "ja": "15時ごろから。鬼を追ったあと、舞妓さんたちも豆をまきます。"
     },
     "popular": false,
-    "source": "https://daihoonji.jp/annual-events",
-    "checked": "2026-12-03"
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite, then beans",
+          "ja": "行事と豆まき"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "jonan-gu-setsubun-2027",
@@ -2858,7 +2911,7 @@
     },
     "popular": false,
     "source": "https://www.jonangu.com/festival1.html",
-    "checked": "2026-12-03",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -2902,12 +2955,541 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Usually red, blue and black oni dance, then beans are thrown.",
-      "ja": "例年、赤・青・黒の鬼がおどり、豆がまかれます。"
+      "en": "Red, blue and black oni dance at 3pm; beans are thrown at 4pm.",
+      "ja": "15時から赤・青・黒の鬼がおどり、16時から福餅と豆がまかれます。"
     },
     "popular": false,
-    "source": "https://www7a.biglobe.ne.jp/~rozanji/22setubun.html",
-    "checked": "2026-12-03"
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Oni dance",
+          "ja": "鬼おどり"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Rice cakes, beans",
+          "ja": "福餅と豆まき"
+        },
+        "at": "2027-02-03T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "tsurugaoka-hachimangu-setsubun-2027",
+    "slots": [
+      19
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Beans thrown from the dance stage at 1pm. In rain it may be cancelled.",
+      "ja": "13時から舞殿で豆まき。雨の日は中止になることがあります。"
+    },
+    "popular": false,
+    "source": "https://www.hachimangu.or.jp/activity/news/1541",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nakayama-hokekyoji-setsubun-2027",
+    "slots": [
+      90
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bean-throwing at 1pm and 3pm, with well-known guests.",
+      "ja": "豆まきは13時と15時の2回。毎年、著名人も参加します。"
+    },
+    "popular": false,
+    "source": "https://maruchiba.jp/event/detail_10836.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "zojo-ji-setsubun-2027",
+    "slots": [
+      10
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Sumo people and celebrities throw beans beside Tokyo Tower.",
+      "ja": "角界や芸能界の人たちも豆をまきます。"
+    },
+    "popular": false,
+    "source": "https://www.zojoji.or.jp/event/ev_setsubun.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hie-jinja-setsubun-2027",
+    "slots": [
+      5
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Usually a rite at 11:30am, then beans at about noon.",
+      "ja": "例年、11時30分から追儺神事、正午ごろに豆まきです。"
+    },
+    "popular": false,
+    "source": "https://www.hiejinja.net/events/setsubun/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hasedera-kamakura-setsubun-2027",
+    "slots": [
+      21
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Usually beans from a stage, some to swap for prizes.",
+      "ja": "例年、特設の舞台から豆まき。景品と交換できる当たり豆もあります。"
+    },
+    "popular": false,
+    "source": "https://www.hasedera.jp/2026/01/17643/",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hakone-jinja-setsubun-2027",
+    "slots": [
+      82
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Usually beans at the Kagura Hall, then oni are chased on the lake.",
+      "ja": "例年、神楽殿で豆まき。そのあと芦ノ湖で鬼を追います。"
+    },
+    "popular": false,
+    "source": "https://hakonejinja.or.jp/hakone/setsubun.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "tenryu-ji-setsubun-2027",
+    "slots": [
+      137
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Beans at 11:30am, 1:30pm and 3:30pm in front of the Hatto hall.",
+      "ja": "豆まきは法堂の前で、11時30分、13時30分、15時30分の3回です。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T11:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shimogamo-jinja-setsubun-2027",
+    "slots": [
+      31
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bow rite at 12:30pm, beans at 1:30pm, fire rite at 2pm.",
+      "ja": "12時30分から追儺弓神事、13時30分から豆まき、14時から御真木神事。"
+    },
+    "popular": false,
+    "source": "https://www.shimogamo-jinja.or.jp/saiji/setsubun2027",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bow rite",
+          "ja": "追儺弓神事"
+        },
+        "at": "2027-02-03T12:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T13:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Fire rite",
+          "ja": "御真木神事"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "heian-jingu-setsubun-2027",
+    "slots": [
+      34
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Old court rite at 2pm; oni dance and beans at 3pm.",
+      "ja": "14時から宮中の行事を再現した大儺之儀、15時から鬼の舞と豆まき。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Court rite",
+          "ja": "大儺之儀"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Oni dance, beans",
+          "ja": "鬼の舞と豆まき"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Great fire",
+          "ja": "大火焚神事"
+        },
+        "at": "2027-02-03T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "rokuharamitsu-ji-setsubun-2027",
+    "slots": [
+      590
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Beans at 2:50pm and 3:20pm; a dance drives off an earth spider at 3pm.",
+      "ja": "豆まきは14時50分と15時20分。15時から、六斎念仏が土蜘蛛を退ける追儺式です。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T14:50:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Oni rite",
+          "ja": "追儺式"
+        },
+        "at": "2027-02-03T15:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T15:20:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "matsunoo-taisha-setsubun-2027",
+    "slots": [
+      344
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bow rites and beans, twice: from 1:30pm and from 3:30pm.",
+      "ja": "弓の神事と豆まきは、13時30分からと15時30分からの2回です。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Rite, then beans",
+          "ja": "神事と豆まき"
+        },
+        "at": "2027-02-03T13:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Rite, then beans",
+          "ja": "神事と豆まき"
+        },
+        "at": "2027-02-03T15:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "fujinomori-jinja-setsubun-2027",
+    "slots": [
+      670
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "A night Setsubun: drums at 6pm, oni rite and beans at 8pm.",
+      "ja": "夜の節分です。18時から太鼓、20時から追儺式と豆まき。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Drums",
+          "ja": "太鼓奉納"
+        },
+        "at": "2027-02-03T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Oni rite, beans",
+          "ja": "追儺式と豆まき"
+        },
+        "at": "2027-02-03T20:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kurama-dera-setsubun-2027",
+    "slots": [
+      149
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "An old court rite at 2pm: arrows of reed drive out the oni.",
+      "ja": "14時から、桃の弓と芦の矢で鬼を払う宮中の追儺を再現します。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Oni rite",
+          "ja": "追儺式"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "chishaku-in-setsubun-2027",
+    "slots": [
+      650
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Service at 11am, then monks and people of the zodiac year throw beans.",
+      "ja": "11時から法要。そのあと年男・年女と僧侶が豆をまきます。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Service, then beans",
+          "ja": "法要と豆まき"
+        },
+        "at": "2027-02-03T11:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shiramine-jingu-setsubun-2027",
+    "slots": [
+      660
+    ],
+    "kind": "ritual",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Bean-throwing from 4pm.",
+      "ja": "豆まきは16時からです。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=7063",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T16:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "osu-kannon-setsubun-2027",
+    "slots": [
+      193
+    ],
+    "kind": "festival",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "title": {
+      "en": "Setsubun",
+      "ja": "節分"
+    },
+    "line": {
+      "en": "Beans all day, 10am to 6pm. A ticket lets you throw them too.",
+      "ja": "10時から18時まで。祈祷券があれば、だれでも豆をまけます。"
+    },
+    "popular": false,
+    "source": "https://www.osu-kannon.jp/gyouji/2027setsubun.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T10:00:00+09:00",
+        "until": "2027-02-03T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Treasure ship parade",
+          "ja": "宝船の行列"
+        },
+        "at": "2027-02-03T13:18:00+09:00"
+      }
+    ]
   },
   {
     "id": "umenomiya-taisha-plum-2027",
