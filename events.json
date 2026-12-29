@@ -3629,5 +3629,183 @@
         "at": "2027-03-28T15:00:00+09:00"
       }
     ]
+  },
+  {
+    "id": "yokohama-kanteibyo-shunsetsu-2027",
+    "slots": [
+      605
+    ],
+    "kind": "festival",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "title": {
+      "en": "Lunar New Year",
+      "ja": "春節"
+    },
+    "line": {
+      "en": "Open until 2am on Feb 5, with a midnight countdown; until 9pm on Feb 6.",
+      "ja": "2月5日は翌2時まで開門、深夜0時にカウントダウン。6日は21時まで。"
+    },
+    "popular": false,
+    "source": "https://yokohama-kanteibyo.com/news/worship-schedule-2027-01/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Countdown",
+          "ja": "カウントダウン"
+        },
+        "at": "2027-02-06T00:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "fushimi-inari-hatsuuma-2027",
+    "slots": [
+      27
+    ],
+    "kind": "festival",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "title": {
+      "en": "Hatsuuma",
+      "ja": "初午大祭"
+    },
+    "line": {
+      "en": "A big Inari festival from 8am. Crowded from the day before.",
+      "ja": "8時から初午大祭。前の日から参拝の人でにぎわいます。"
+    },
+    "popular": false,
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3967",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Hatsuuma rite",
+          "ja": "初午大祭"
+        },
+        "at": "2027-02-08T08:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "nara-rurie-2027",
+    "slots": [
+      41,
+      42,
+      44
+    ],
+    "kind": "illumination",
+    "start": "2027-02-08",
+    "end": "2027-02-14",
+    "title": {
+      "en": "Nara Rurie",
+      "ja": "なら瑠璃絵"
+    },
+    "line": {
+      "en": "Blue lights in Nara Park and night openings, 6pm to 9pm, Feb 8 to 14.",
+      "ja": "奈良公園の灯りと夜間拝観。2月8日から14日、18時から21時まで。"
+    },
+    "popular": false,
+    "source": "https://narashikanko.or.jp/event/detail_10267.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "manpuku-ji-night-2027",
+    "slots": [
+      672
+    ],
+    "kind": "illumination",
+    "start": "2027-01-08",
+    "end": "2027-02-21",
+    "title": {
+      "en": "Night opening",
+      "ja": "夜間特別拝観"
+    },
+    "line": {
+      "en": "A red dragon of light, 5pm to 9pm on weekend nights; 1,000 yen.",
+      "ja": "週末の夜、17時から21時まで。紅い龍の光の演出。1,000円。"
+    },
+    "popular": false,
+    "source": "https://www.obakusan.or.jp/information/3080",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "shitennoji-old-new-year-2027",
+    "slots": [
+      40
+    ],
+    "kind": "ritual",
+    "start": "2027-02-07",
+    "end": "2027-02-07",
+    "title": {
+      "en": "Old New Year",
+      "ja": "旧正大黒天"
+    },
+    "line": {
+      "en": "A service for the god Daikokuten at 10am, on the old New Year.",
+      "ja": "旧正月の日、10時から大黒堂で法要があります。"
+    },
+    "popular": false,
+    "source": "https://www.shitennoji.or.jp/event/2/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Service",
+          "ja": "法要"
+        },
+        "at": "2027-02-07T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "senso-ji-hari-kuyo-2027",
+    "slots": [
+      2
+    ],
+    "kind": "ritual",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "title": {
+      "en": "Needle memorial",
+      "ja": "針供養会"
+    },
+    "line": {
+      "en": "Old needles are pressed into soft tofu at Awashima-do, with thanks.",
+      "ja": "淡島堂で、使い終えた針を豆腐に刺して供養します。"
+    },
+    "popular": false,
+    "source": "https://www.senso-ji.jp/annual_event/06.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "kashihara-jingu-kigensai-2027",
+    "slots": [
+      693
+    ],
+    "kind": "ritual",
+    "start": "2027-02-11",
+    "end": "2027-02-11",
+    "title": {
+      "en": "Kigen-sai",
+      "ja": "紀元祭"
+    },
+    "line": {
+      "en": "The most important rite of the year here, from 11am.",
+      "ja": "11時から。この神社でもっとも大切な祭典です。"
+    },
+    "popular": false,
+    "source": "https://kashiharajingu.or.jp/news/14650.html",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Kigen-sai",
+          "ja": "紀元祭"
+        },
+        "at": "2027-02-11T11:00:00+09:00"
+      }
+    ]
   }
 ]
