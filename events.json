@@ -13,12 +13,38 @@
       "ja": "初詣"
     },
     "line": {
-      "en": "Open all night Dec 31. Busiest 10pm-3am and after 10am on Jan 1-3.",
-      "ja": "大晦日は夜通し参拝できます。例年、大晦日22時〜元日3時と、三が日の10時以降が混み合います。"
+      "en": "Open all night Dec 31 until 6:30pm Jan 1. Busiest from 10pm to 3am.",
+      "ja": "大晦日は夜通し開門し、元日は18時30分まで。22時から3時ごろがいちばん混みます。"
     },
     "popular": true,
     "source": "https://www.meijijingu.or.jp/hatsumoude/",
-    "checked": "2026-12-02"
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Gates open",
+          "ja": "開門"
+        },
+        "at": "2026-12-31T06:40:00+09:00",
+        "until": "2027-01-01T18:30:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-02T06:40:00+09:00",
+        "until": "2027-01-02T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-03T06:40:00+09:00",
+        "until": "2027-01-03T18:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "senso-ji-hatsumode-2027",
@@ -34,12 +60,12 @@
       "ja": "初詣"
     },
     "line": {
-      "en": "Entry to the main hall is controlled on Jan 1-3; expect long waits.",
-      "ja": "1月1日〜3日は入場規制があり、本堂の参拝には長く待つことがあります。"
+      "en": "Main hall closes 8:30pm Jan 1, 7:30pm Jan 2, 7pm Jan 3. Expect long waits.",
+      "ja": "本堂は元日20時30分、2日19時30分、3日19時に閉まる予定。三が日は入場規制で長く待ちます。"
     },
     "popular": true,
-    "source": "https://www.senso-ji.jp/hatsumoude2027.html",
-    "checked": "2026-12-02"
+    "source": "https://www.senso-ji.jp/manager/wp-content/uploads/2026/11/kitoujikan2027.pdf",
+    "checked": "2026-12-30"
   },
   {
     "id": "yasukuni-jinja-hatsumode-2027",
@@ -132,19 +158,36 @@
       "ja": "初詣"
     },
     "line": {
-      "en": "Wakamizu-sai, the offering of the year's first water, at midnight Jan 1.",
-      "ja": "元日0時、本殿で若水を大神に献る若水祭が行われます。"
+      "en": "The year's first water is offered at midnight. Open until 6pm on Jan 1.",
+      "ja": "元日0時に若水祭。元日の閉門は18時です。"
     },
     "popular": false,
-    "source": "https://www.hiejinja.net/events/hatsumoude/",
-    "checked": "2026-12-02",
+    "source": "https://www.hiejinja.net/new-year/",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
-          "en": "Wakamizu-sai",
-          "ja": "若水祭"
+          "en": "Gates open",
+          "ja": "開門"
         },
-        "at": "2027-01-01T00:00:00+09:00"
+        "at": "2027-01-01T00:00:00+09:00",
+        "until": "2027-01-01T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-02T06:00:00+09:00",
+        "until": "2027-01-02T18:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2027-01-03T06:00:00+09:00",
+        "until": "2027-01-03T18:00:00+09:00"
       }
     ]
   },
@@ -162,12 +205,22 @@
       "ja": "初詣"
     },
     "line": {
-      "en": "Very crowded at New Year; paths may be closed and strollers can't use the steps.",
-      "ja": "正月は大変混み合い、通行規制が行われることがあります。混雑時はベビーカーで大石段を上れません。"
+      "en": "Open 24 hours from Dec 31 to Jan 3. When crowded, no strollers on the steps.",
+      "ja": "大晦日から3日までは24時間お参りできます。混雑時、大石段はベビーカーで上れません。"
     },
     "popular": true,
-    "source": "https://www.hachimangu.or.jp/activity/news/1252",
-    "checked": "2026-12-02"
+    "source": "https://www.hachimangu.or.jp/activity/news/1572",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Open",
+          "ja": "参拝"
+        },
+        "at": "2026-12-31T00:00:00+09:00",
+        "until": "2027-01-04T21:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "kawasaki-daishi-hatsumode-2027",
@@ -835,12 +888,12 @@
       "ja": "除夜の鐘"
     },
     "line": {
-      "en": "Rung 9:45pm to about 11pm this year, earlier than before. Ticket needed to ring.",
-      "ja": "今年は例年より早く、21時45分から23時ごろまでです。鐘をつくには券（鐘撞券）が必要です。"
+      "en": "Rung 9:45pm to about 11pm. Tickets to ring are gone, but you can listen.",
+      "ja": "21時45分から23時ごろまで。撞くための券はもうありませんが、音は聞けます。"
     },
     "popular": false,
-    "source": "https://www.zojoji.or.jp/news/1415.html",
-    "checked": "2026-12-02",
+    "source": "https://www.zojoji.or.jp/event/ev_hatsumoude.html",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
@@ -1041,18 +1094,28 @@
     ],
     "kind": "ritual",
     "start": "2026-12-31",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "title": {
       "en": "Joya no Kane",
       "ja": "除夜の鐘"
     },
     "line": {
-      "en": "Watch only. Tickets ¥3,000: online until Dec 24, at the temple Dec 7-24.",
-      "ja": "見学のみ。拝観券は3,000円で、ウェブの事前申込は12月24日まで、寺の窓口では12月7日〜24日に販売します。"
+      "en": "Rung from about 10:20pm to 12:15am. Watch only; ticket sales have ended.",
+      "ja": "22時20分ごろから24時15分ごろまで。見学のみで、拝観券の販売は終わりました。"
     },
     "popular": false,
-    "source": "https://www.chion-in.or.jp/special/joya",
-    "checked": "2026-12-05"
+    "source": "https://www.chion-in.or.jp/special/joya/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Bell",
+          "ja": "鐘"
+        },
+        "at": "2026-12-31T22:20:00+09:00",
+        "until": "2027-01-01T00:15:00+09:00"
+      }
+    ]
   },
   {
     "id": "chion-in-joya-rehearsal-2026",
@@ -1177,17 +1240,24 @@
       "ja": "除夜の鐘"
     },
     "line": {
-      "en": "From 11:45pm; ring in groups of five or six by numbered ticket.",
-      "ja": "23時45分から。整理券の順に5〜6人1組で撞きます。"
+      "en": "From about 11:45pm. Anyone may ring; numbered tickets, from 9:30pm, go first.",
+      "ja": "23時45分ごろから。どなたでも撞けますが、21時30分からの整理券を持つ人が先です。"
     },
     "popular": false,
-    "source": "https://ja.kyoto.travel/event/single.php?event_id=7062",
-    "checked": "2026-12-02",
+    "source": "https://www.hieizan.or.jp/news/post-2315/",
+    "checked": "2026-12-30",
     "times": [
       {
         "label": {
+          "en": "Tickets",
+          "ja": "整理券"
+        },
+        "at": "2026-12-31T21:30:00+09:00"
+      },
+      {
+        "label": {
           "en": "Bell",
-          "ja": "除夜の鐘"
+          "ja": "鐘"
         },
         "at": "2026-12-31T23:45:00+09:00"
       }
@@ -1265,12 +1335,22 @@
       "ja": "おけら詣"
     },
     "line": {
-      "en": "Fire ropes lit from the sacred fire are given out overnight into Jan 1.",
-      "ja": "夜中から元旦早朝にかけて、火縄を授与します。"
+      "en": "Fire ropes are given out from midnight. The gates open again at 9:30pm.",
+      "ja": "夜中から元日の早朝まで火縄を授与します。いちど17時に閉まり、21時30分にまた開きます。"
     },
     "popular": false,
-    "source": "https://kitanotenmangu.or.jp/event/",
-    "checked": "2026-12-02"
+    "source": "https://kitanotenmangu.or.jp/news/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Gates open",
+          "ja": "開門"
+        },
+        "at": "2026-12-31T21:30:00+09:00",
+        "until": "2027-01-01T20:30:00+09:00"
+      }
+    ]
   },
   {
     "id": "nezu-jinja-oharae-2026",
@@ -1646,12 +1726,38 @@
       "ja": "十日戎"
     },
     "line": {
-      "en": "Osaka's Ebisu festival for good business, three days Jan 9-11.",
-      "ja": "商売繁盛を願う大阪のえべっさん。1月9日・10日・11日の3日間です。"
+      "en": "Open day and night, until 1am on Jan 12. Lucky bamboo from 7am to 1am.",
+      "ja": "期間中は夜も開いていて、12日の午前1時に閉門。福笹は7時から翌1時まで授かれます。"
     },
     "popular": false,
-    "source": "https://www.imamiya-ebisu.jp/",
-    "checked": "2026-12-02"
+    "source": "https://www.imamiya-ebisu.jp/archives/4457",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Lucky bamboo",
+          "ja": "福笹"
+        },
+        "at": "2027-01-09T07:00:00+09:00",
+        "until": "2027-01-10T01:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Lucky bamboo",
+          "ja": "福笹"
+        },
+        "at": "2027-01-10T07:00:00+09:00",
+        "until": "2027-01-11T01:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Lucky bamboo",
+          "ja": "福笹"
+        },
+        "at": "2027-01-11T07:00:00+09:00",
+        "until": "2027-01-12T01:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "nishinomiya-tokaebisu-2027",
