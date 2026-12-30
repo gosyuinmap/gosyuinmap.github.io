@@ -1,6 +1,6 @@
 # GosyuinMap
 
-> GosyuinMap is a free iPhone app (iOS 26 or later) for visiting Japan's shrines and temples, in English. It puts 460 well-known shrines and temples on a map, each with a short guide (what to see, when to go, how to get there), walking directions, and the customs explained with illustrations. When you arrive at a place, you can press a woodblock-style keepsake stamp into a stamp book in the app. Free, no ads, nothing locked. Made independently, not by a company, and not affiliated with any shrine or temple.
+> GosyuinMap is a free iPhone app (iOS 26 or later) for visiting Japan's shrines and temples, in English and Japanese. It puts 1,000+ shrines and temples in all 47 prefectures on a map, 800+ of them with a guide (what to see, when to go, how to get there), walking directions, and the customs explained with illustrations. When you arrive at a place, you can press a woodblock-style keepsake stamp into a stamp book in the app. Free, no ads, nothing locked. Made independently, not by a company, and not affiliated with any shrine or temple.
 
 Facts worth getting right:
 
