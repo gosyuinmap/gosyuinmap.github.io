@@ -1048,6 +1048,35 @@
     ]
   },
   {
+    "id": "hasedera-kamakura-candles-2027",
+    "slots": [
+      21
+    ],
+    "kind": "ritual",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "title": {
+      "en": "Candle service",
+      "ja": "万灯祈願会"
+    },
+    "line": {
+      "en": "Moved from Dec 31 because of rain. Free from 4:30pm, closes at 7pm.",
+      "ja": "雨の予報のため大晦日から延期。16時30分から無料、19時に閉山します。"
+    },
+    "popular": false,
+    "source": "https://www.hasedera.jp/2026/12/24721/",
+    "checked": "2026-12-30",
+    "times": [
+      {
+        "label": {
+          "en": "Service",
+          "ja": "法要"
+        },
+        "at": "2027-01-02T17:00:00+09:00"
+      }
+    ]
+  },
+  {
     "id": "engaku-ji-joya-2026",
     "slots": [
       73
