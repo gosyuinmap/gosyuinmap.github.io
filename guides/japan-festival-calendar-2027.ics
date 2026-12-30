@@ -1,0 +1,3433 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GosyuinMap//Japan festival calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Japan shrine and temple festivals 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:2027-daruma-market-kitain-2027-01-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Daruma market\, Kitain
+LOCATION:Kitain\, Kawagoe\, Saitama\, Japan
+DESCRIPTION:Daruma market around the temple\; streets closed to cars 9am-5
+ :30pm. Same date every year or fixed rule\, 2027 not yet printed: check be
+ fore you go. Source: https://kitain.net/information/annual-events/03-jan/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tamaseseri-fukuoka-hakozaki-hachimangu-2027-01-03@gosyuinmap.gith
+ ub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Tamaseseri\, Fukuoka (Hakozaki) Hachimangu
+LOCATION:Fukuoka (Hakozaki) Hachimangu\, Fukuoka\, Japan
+DESCRIPTION:A rite praying for good catches and harvests\, from 1pm on Jan
+  3. Same date every year or fixed rule\, 2027 not yet printed: check befor
+ e you go. Source: https://www.crossroadfukuoka.jp/event/12608
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-archery-against-evil-tsurugaoka-hachimangu-2027-01-05@gosyuinmap.
+ github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Archery against evil\, Tsurugaoka Hachimangu
+LOCATION:Tsurugaoka Hachimangu\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:Archers in old samurai dress shoot at a giant target to drive 
+ off evil. Rite\, then archery 10am. Source: https://www.trip-kamakura.com/
+ event/detail.php?id=96
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bugaku-by-firelight-kamigamo-jinja-2027-01-05@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Bugaku by Firelight\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Court dance on the Hashidono stage at 4:30pm\, by bonfire ligh
+ t. Free. Source: https://www.kamigamojinja.jp/hitotose/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-edo-ladder-stunt-show-nishiarai-daishi-2027-01-06@gosyuinmap.gith
+ ub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:Edo ladder stunt show\, Nishiarai Daishi
+LOCATION:Nishiarai Daishi\, Tokyo\, Japan
+DESCRIPTION:Edo-style firefighters do ladder stunts. The temple gives the 
+ day\, not the hour. Same date every year or fixed rule\, 2027 not yet prin
+ ted: check before you go. Source: https://www.nishiaraidaishi.or.jp/event-
+ seasons/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-all-night-daruma-market-shorinzan-daruma-ji-2027-01-06@gosyuinmap
+ .github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:All-night Daruma Market\, Shorinzan Daruma-ji
+LOCATION:Shorinzan Daruma-ji\, Takasaki\, Gunma\, Japan
+DESCRIPTION:Daruma stalls all night from Jan 6\, about 9am. Come by train\
+ , bus or taxi. Source: https://www.daruma.or.jp/uploads/2026/09/216f9d8302
+ 2947b6619c656c157ea04c.pdf
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-daikon-festival-matsuchiyama-shoden-2027-01-07@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Daikon Festival\, Matsuchiyama Shoden
+LOCATION:Matsuchiyama Shoden\, Tokyo\, Japan
+DESCRIPTION:Hot simmered daikon after the 11am service\; exchange slips in
+  the queue. Source: https://matuchiyama.wordpress.com/2026/12/19/%ef%bc%91
+ %e6%9c%88%e8%a1%8c%e4%ba%8b%e4%ba%88%e5%ae%9a-4/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-usokae-and-onisube-dazaifu-tenmangu-2027-01-07@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Usokae and Onisube\, Dazaifu Tenmangu
+LOCATION:Dazaifu Tenmangu\, Dazaifu\, Fukuoka\, Japan
+DESCRIPTION:Usokae bird swap at 6pm\; the Onisube fire rite runs into the 
+ night. Same date every year or fixed rule\, 2027 not yet printed: check be
+ fore you go. Source: https://www.dazaifutenmangu.or.jp/omatsuri/usokae-oni
+ sube
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-white-horse-rite-kamigamo-jinja-2027-01-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:White Horse Rite\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:The white horse is led out at 10am\, 12\, 1\, 2 and 3pm. Porri
+ dge in the morning. Source: https://www.kamigamojinja.jp/2026121213058/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-white-horse-run-sumiyoshi-taisha-2027-01-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:White Horse Run\, Sumiyoshi Taisha
+LOCATION:Sumiyoshi Taisha\, Osaka\, Japan
+DESCRIPTION:A white horse visits each main hall\, then gallops through the
+  grounds. Rite 11am. Same date every year or fixed rule\, 2027 not yet pri
+ nted: check before you go. Source: https://sumiyoshitaisha.net/events/annu
+ alevents/01.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-toka-ebisu-imamiya-ebisu-jinja-2027-01-09@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Toka Ebisu\, Imamiya Ebisu Jinja
+LOCATION:Imamiya Ebisu Jinja\, Osaka\, Japan
+DESCRIPTION:Open day and night\, until 1am on Jan 12. Lucky bamboo from 7a
+ m to 1am. Source: https://www.imamiya-ebisu.jp/archives/4457
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-toka-ebisu-nishinomiya-jinja-2027-01-09@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Toka Ebisu\, Nishinomiya Jinja
+LOCATION:Nishinomiya Jinja\, Nishinomiya\, Hyogo\, Japan
+DESCRIPTION:The red gate opens at 6am on Jan 10 for the Fukuotoko race to 
+ the hall. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://nishinomiya-ebisu.com/event/mutsuki/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-first-konpira-festival-toranomon-kotohiragu-2027-01-10@gosyuinmap
+ .github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:First Konpira Festival\, Toranomon Kotohiragu
+LOCATION:Toranomon Kotohiragu\, Tokyo\, Japan
+DESCRIPTION:Seven Lucky Gods parade at 11am and 2pm\, with sacred dances i
+ n between. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://www.kotohira.or.jp/pages/25/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-first-bugaku-dance-kasuga-taisha-2027-01-11@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:First Bugaku Dance\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Ancient court dance in the shrine's Apple Garden on Coming of 
+ Age Day. Bugaku 1pm. Same date every year or fixed rule\, 2027 not yet pri
+ nted: check before you go. Source: https://www.kasugataisha.or.jp/calendar
+ /winter01/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-karuta-festival-omi-jingu-2027-01-11@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Karuta Festival\, Omi Jingu
+LOCATION:Omi Jingu\, Otsu\, Shiga\, Japan
+DESCRIPTION:Women in court dress play a ceremonial first game of karuta. R
+ ite 9am. Source: https://oumijingu.org/pages/132/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-winter-sea-purification-aoshima-jinja-2027-01-11@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Winter sea purification\, Aoshima Jinja
+LOCATION:Aoshima Jinja\, Miyazaki\, Japan
+DESCRIPTION:About 400 men and women purify themselves in the winter sea. S
+ ource: https://aoshima-jinja.jp/festival/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dontosai-osaki-hachimangu-2027-01-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Dontosai\, Osaki Hachimangu
+LOCATION:Osaki Hachimangu\, Sendai\, Miyagi\, Japan
+DESCRIPTION:New Year decorations are burned on a great fire lit at sunset\
+ , Jan 14. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.oosaki-hachiman.or.jp/festival/matsuta
+ ki/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-doya-doya-shitennoji-2027-01-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Doya-doya\, Shitennoji
+LOCATION:Shitennoji\, Osaka\, Japan
+DESCRIPTION:The New Year service ends in one of Japan's three great odd fe
+ stivals. Source: https://www.shitennoji.or.jp/event/1/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hino-naked-dance-hokai-ji-hino-2027-01-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Hino naked dance\, Hokai-ji (Hino)
+LOCATION:Hokai-ji (Hino)\, Kyoto\, Japan
+DESCRIPTION:In loincloths\, boys from about 7:30pm and men from 8pm dance 
+ and chant. Source: https://hino-houkaiji.com/20261219-2/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-black-buddha-shown-zojo-ji-2027-01-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Black Buddha shown\, Zojo-ji
+LOCATION:Zojo-ji\, Tokyo\, Japan
+DESCRIPTION:The Tokugawa family's hidden Black Buddha is shown on only 3 d
+ ays a year. Talk 1pm\, Prayer service 2pm. Same date every year or fixed r
+ ule\, 2027 not yet printed: check before you go. Source: https://www.zojoj
+ i.or.jp/event/ev_kurohonzon.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hadaka-mairi-morioka-hachimangu-2027-01-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Hadaka Mairi\, Morioka Hachimangu
+LOCATION:Morioka Hachimangu\, Morioka\, Iwate\, Japan
+DESCRIPTION:Men in straw skirts march through the cold. Never cross their 
+ line. Procession starts 4:40pm\, Reaches the shrine 5:30pm. Source: https:
+ //www.odette.or.jp/?p=1166
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-daikoku-festival-kanda-myojin-2027-01-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Daikoku Festival\, Kanda Myojin
+LOCATION:Kanda Myojin\, Tokyo\, Japan
+DESCRIPTION:Three days for Daikoku: cold water rite on the 16th\, knife ce
+ remony on the 17th. Cold water rite 9am\, Knife ceremony noon\, First kagu
+ ra dance 3pm. Source: https://www.kandamyoujin.or.jp/event/detail/?id=2
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-giant-tea-bowls-saidai-ji-2027-01-16@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:Giant tea bowls\, Saidai-ji
+LOCATION:Saidai-ji\, Nara\, Japan
+DESCRIPTION:Drink from the temple's giant tea bowls\, four seatings\, 3\,0
+ 00 yen. Source: https://saidaiji.or.jp/news/898/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-archery-contest-sanjusangendo-2027-01-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Archery contest\, Sanjusangendo
+LOCATION:Sanjusangendo\, Kyoto\, Japan
+DESCRIPTION:About 2\,000 archers\, many new adults in kimono. The temple i
+ s free all day. Archery 9am. Source: https://ja.kyoto.travel/event/single.
+ php?event_id=7429
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-giant-rope-pulling-namba-yasaka-jinja-2027-01-17@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Giant rope pulling\, Namba Yasaka Jinja
+LOCATION:Namba Yasaka Jinja\, Osaka\, Japan
+DESCRIPTION:On the morning of the 17th a great rope is made and pulled\, l
+ ike a serpent. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://nambayasaka.jp/?page_id=145
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-demon-dance-engyoji-2027-01-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:Demon dance\, Engyoji
+LOCATION:Engyoji\, Himeji\, Hyogo\, Japan
+DESCRIPTION:A red and a blue demon\, guardians of the mountain\, dance in 
+ the hall. Service and demons 1pm. Same date every year or fixed rule\, 202
+ 7 not yet printed: check before you go. Source: https://www.shosha.or.jp/s
+ chedule/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-torch-demons-at-night-senso-ji-2027-01-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:Torch demons at night\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:After a service from about 5pm the hall goes dark and two torc
+ h demons run out. Same date every year or fixed rule\, 2027 not yet printe
+ d: check before you go. Source: https://www.senso-ji.jp/annual_event/04.ht
+ ml
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-first-kobo-market-to-ji-2027-01-21@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+TRANSP:TRANSPARENT
+SUMMARY:First Kobo market\, To-ji
+LOCATION:To-ji\, Kyoto\, Japan
+DESCRIPTION:About 1\,000 stalls for the year's first market. Held in rain 
+ too. Market 8am. Source: https://ja.kyoto.travel/event/single.php?event_id
+ =2498
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-wakakusa-yamayaki-kasuga-taisha-2027-01-23@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:Wakakusa Yamayaki\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Mt Wakakusa nearby is set alight at 6:30pm after fireworks at 
+ 6:15pm. Source: https://yamayaki.pref.nara.lg.jp/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hatsu-tenjin-osaka-tenmangu-2027-01-24@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:Hatsu-Tenjin\, Osaka Tenmangu
+LOCATION:Osaka Tenmangu\, Osaka\, Japan
+DESCRIPTION:First Tenjin festival. Walk-through tickets come with a charm 
+ or a prayer. Walk-through 2pm. Source: https://osakatemmangu.or.jp/4442
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-usokae-kameido-tenjin-sha-2027-01-24@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:Usokae\, Kameido Tenjin-sha
+LOCATION:Kameido Tenjin-sha\, Tokyo\, Japan
+DESCRIPTION:Swap last year's wooden bullfinch for a new one\, Jan 24-25. S
+ ame date every year or fixed rule\, 2027 not yet printed: check before you
+  go. Source: https://kameidotenjin-sha.jp/events/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hatsu-tenjin-kitano-tenmangu-2027-01-25@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:Hatsu-Tenjin\, Kitano Tenmangu
+LOCATION:Kitano Tenmangu\, Kyoto\, Japan
+DESCRIPTION:About 1\,000 stalls from 7am to sunset\; the shrine says 150\,
+ 000 people come. Source: https://ja.kyoto.travel/event/single.php?event_id
+ =9232
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-setsubun-festival-yoshida-jinja-2027-02-02@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+TRANSP:TRANSPARENT
+SUMMARY:Setsubun Festival\, Yoshida Jinja
+LOCATION:Yoshida Jinja\, Kyoto\, Japan
+DESCRIPTION:Feb 2: oni are chased out. Feb 3: a great fire for old talisma
+ ns. Same date every year or fixed rule\, 2027 not yet printed: check befor
+ e you go. Source: https://ja.kyoto.travel/event/single.php?event_id=7063
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-setsubun-senso-ji-2027-02-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Setsubun\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:Men of the zodiac year throw beans from a stage. Same date eve
+ ry year or fixed rule\, 2027 not yet printed: check before you go. Source:
+  https://www.senso-ji.jp/annual_event/05.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-setsubun-naritasan-shinshoji-2027-02-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Setsubun\, Naritasan Shinshoji
+LOCATION:Naritasan Shinshoji\, Narita\, Chiba\, Japan
+DESCRIPTION:Sumo wrestlers and actors throw beans at 11am\, 1:30pm and 4pm
+ . Source: https://maruchiba.jp/event/detail_10841.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-setsubun-mantoro-kasuga-taisha-2027-02-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Setsubun Mantoro\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:About 3\,000 lanterns are lit from 6pm for the Setsubun Mantor
+ o. Same date every year or fixed rule\, 2027 not yet printed: check before
+  you go. Source: https://www.kasugataisha.or.jp/calendar/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-lunar-new-year-yokohama-kanteibyo-2027-02-05@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:Lunar New Year\, Yokohama Kanteibyo
+LOCATION:Yokohama Kanteibyo\, Yokohama\, Kanagawa\, Japan
+DESCRIPTION:Open until 2am on Feb 5\, with a midnight countdown\; until 9p
+ m on Feb 6. Source: https://yokohama-kanteibyo.com/news/worship-schedule-2
+ 027-01/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dolls-on-118-steps-susanoo-shrine-inatori-2027-02-06@gosyuinmap.g
+ ithub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:Dolls on 118 steps\, Susanoo Shrine (Inatori)
+LOCATION:Susanoo Shrine (Inatori)\, Higashiizu\, Shizuoka\, Japan
+DESCRIPTION:Hina dolls and hanging ornaments line the 118 steps up to the 
+ shrine. Source: https://inatorionsen.or.jp/%e7%b4%a0%e7%9b%9e%e9%b3%b4%e7%
+ a5%9e%e7%a4%be%e9%9b%9b%e6%ae%b5%e9%a3%be%e3%82%8a/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hatsuuma-fushimi-inari-taisha-2027-02-08@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:Hatsuuma\, Fushimi Inari Taisha
+LOCATION:Fushimi Inari Taisha\, Kyoto\, Japan
+DESCRIPTION:A big Inari festival from 8am. Crowded from the day before. So
+ urce: https://ja.kyoto.travel/event/single.php?event_id=3967
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-needle-memorial-senso-ji-2027-02-08@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:Needle memorial\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:Old needles are pressed into soft tofu at Awashima-do\, with t
+ hanks. Same date every year or fixed rule\, 2027 not yet printed: check be
+ fore you go. Source: https://www.senso-ji.jp/annual_event/06.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nara-rurie-kasuga-taisha-2027-02-08@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:Nara Rurie\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Blue lights in Nara Park and night openings\, 6pm to 9pm\, Feb
+  8 to 14. Source: https://narashikanko.or.jp/event/detail_10267.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mito-ume-matsuri-tokiwa-jinja-2027-02-11@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270323
+TRANSP:TRANSPARENT
+SUMMARY:Mito Ume Matsuri\, Tokiwa Jinja
+LOCATION:Tokiwa Jinja\, Mito\, Ibaraki\, Japan
+DESCRIPTION:The 131st Mito plum festival at Kairakuen next door\, Feb 11 t
+ o Mar 22. Source: https://mitokoumon.com/ume/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-weeping-plum-and-camellia-festival-jonan-gu-2027-02-18@gosyuinmap
+ .github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270323
+TRANSP:TRANSPARENT
+SUMMARY:Weeping Plum and Camellia Festival\, Jonan-gu
+LOCATION:Jonan-gu\, Kyoto\, Japan
+DESCRIPTION:150 weeping plums\; usually best late Feb to early Mar. Source
+ : https://www.jonangu.com/shidareume.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-big-hina-festival-tomisaki-shrine-2027-02-20@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Big Hina Festival\, Tomisaki Shrine
+LOCATION:Tomisaki Shrine\, Katsuura\, Chiba\, Japan
+DESCRIPTION:About 1\,800 hina dolls fill the 60 stone steps of the shrine\
+ , lit up at dusk. Source: https://maruchiba.jp/event/detail_15934.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-baika-sai-kitano-tenmangu-2027-02-25@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+TRANSP:TRANSPARENT
+SUMMARY:Baika-sai\, Kitano Tenmangu
+LOCATION:Kitano Tenmangu\, Kyoto\, Japan
+DESCRIPTION:Plum blossom festival with an open-air tea ceremony\, on Feb 2
+ 5. Same date every year or fixed rule\, 2027 not yet printed: check before
+  you go. Source: https://kitanotenmangu.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-shuni-e-omizutori-todai-ji-2027-03-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Shuni-e (Omizutori)\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:Shuni-e at Nigatsu-do\, usually Mar 1-15. Torch times not yet 
+ published. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://www.todaiji.or.jp/annual/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-giant-nirvana-scroll-shinnyo-do-2027-03-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Giant nirvana scroll\, Shinnyo-do
+LOCATION:Shinnyo-do\, Kyoto\, Japan
+DESCRIPTION:A 6 m painting of the Buddha's death\, crowded with animals\, 
+ hangs in the hall. Same date every year or fixed rule\, 2027 not yet print
+ ed: check before you go. Source: https://shin-nyo-do.jp/info/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-omizu-okuri-wakasa-jingu-ji-2027-03-02@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+TRANSP:TRANSPARENT
+SUMMARY:Omizu-okuri\, Wakasa Jingu-ji
+LOCATION:Wakasa Jingu-ji\, Obama\, Fukui\, Japan
+DESCRIPTION:Walk by torchlight to the river\, where holy water is sent off
+  to Nara. Be at the temple\, about 6pm. To walk with a torch\, book one by
+  phone with the Wakasa Obama tourist office. Source: https://wakasa-obama.
+ jp/news/tetaimatsu-reservation/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dolls-set-out-to-sea-awashima-shrine-kada-2027-03-03@gosyuinmap.g
+ ithub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Dolls set out to sea\, Awashima Shrine (Kada)
+LOCATION:Awashima Shrine (Kada)\, Wakayama\, Japan
+DESCRIPTION:Dolls sent from all over Japan are blessed and put out to sea 
+ in small boats. Source: https://www.wakayama-kanko.or.jp/events/detail_313
+ 6.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-floating-dolls-shimogamo-jinja-2027-03-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Floating dolls\, Shimogamo Jinja
+LOCATION:Shimogamo Jinja\, Kyoto\, Japan
+DESCRIPTION:A couple in court dress float dolls down the stream to keep ch
+ ildren healthy. Same date every year or fixed rule\, 2027 not yet printed:
+  check before you go. Source: https://www.shimogamo-jinja.or.jp/saiji
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-free-peach-day-sanjusangendo-2027-03-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Free peach day\, Sanjusangendo
+LOCATION:Sanjusangendo\, Kyoto\, Japan
+DESCRIPTION:Free entry for one day\, with flower displays and a raised vie
+ w of the statues. Event 9am. Same date every year or fixed rule\, 2027 not
+  yet printed: check before you go. Source: https://www.sanjusangendo.jp/ev
+ ent/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-peach-blossom-rite-kamigamo-jinja-2027-03-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Peach blossom rite\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Peach blossoms are offered\, then dolls are floated down the s
+ hrine stream. Rite 10am. Same date every year or fixed rule\, 2027 not yet
+  printed: check before you go. Source: https://www.kamigamojinja.jp/hitoto
+ se/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-daruma-market-jindai-ji-2027-03-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+TRANSP:TRANSPARENT
+SUMMARY:Daruma market\, Jindai-ji
+LOCATION:Jindai-ji\, Chofu\, Tokyo\, Japan
+DESCRIPTION:Daruma market\, usually Mar 3-4\, with a procession at 1:45pm 
+ each day. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.jindaiji.or.jp/event/darumaichi.php
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-urasa-naked-festival-fuko-ji-urasa-bishamondo-2027-03-05@gosyuinm
+ ap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:Urasa Naked Festival\, Fuko-ji (Urasa Bishamondo)
+LOCATION:Fuko-ji (Urasa Bishamondo)\, Minamiuonuma\, Niigata\, Japan
+DESCRIPTION:Bare-chested men shove through the hall to be first before the
+  god Bishamonten. Main day\, daytime 8:30am\, Main day\, evening 5pm. Sour
+ ce: https://niigata-kankou.or.jp/event/detail_2042.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kyokusui-no-utage-dazaifu-tenmangu-2027-03-07@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:Kyokusui no Utage\, Dazaifu Tenmangu
+LOCATION:Dazaifu Tenmangu\, Dazaifu\, Fukuoka\, Japan
+DESCRIPTION:Poetry by a winding stream\, held on the first Sunday of March
+ . Same date every year or fixed rule\, 2027 not yet printed: check before 
+ you go. Source: https://www.dazaifutenmangu.or.jp/omatsuri
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nagatoro-fire-rite-nagatoro-fudo-ji-2027-03-07@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:Nagatoro fire rite\, Nagatoro Fudo-ji
+LOCATION:Nagatoro Fudo-ji\, Nagatoro\, Saitama\, Japan
+DESCRIPTION:Mountain ascetics walk across fire after a great goma rite bel
+ ow Mt. Hodo. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://www.nagatoro.gr.jp/spot/matsuri/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hote-festival-shiogama-jinja-2027-03-10@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+TRANSP:TRANSPARENT
+SUMMARY:Hote Festival\, Shiogama Jinja
+LOCATION:Shiogama Jinja\, Shiogama\, Miyagi\, Japan
+DESCRIPTION:Sixteen men carry a one-ton portable shrine down 202 steep sto
+ ne steps. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.city.shiogama.miyagi.jp/soshiki/17/370
+ 9.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saito-sai-parade-kashima-jingu-2027-03-13@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:Saito-sai parade\, Kashima Jingu
+LOCATION:Kashima Jingu\, Kashima\, Ibaraki\, Japan
+DESCRIPTION:Crowds in bright costumes clash oak poles and chant their way 
+ through town. Same date every year or fixed rule\, 2027 not yet printed: c
+ heck before you go. Source: https://www.city.kashima.ibaraki.jp/site/bunka
+ zai/50068.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sagicho-festival-himure-hachimangu-2027-03-13@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:Sagicho Festival\, Himure Hachimangu
+LOCATION:Himure Hachimangu\, Omihachiman\, Shiga\, Japan
+DESCRIPTION:Tall straw floats are danced through the old town and burned o
+ n Sunday night. Saturday procession leaves 1:30pm\, Five floats burned at 
+ once 8pm. Source: https://himure.jp/event/sagicho/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-korin-in-opens-daitoku-ji-2027-03-13@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:Korin-in opens\, Daitoku-ji
+LOCATION:Daitoku-ji\, Kyoto\, Japan
+DESCRIPTION:See a Zen hall from the Muromachi period and its garden of gre
+ en maples. Source: https://ja.kyoto.travel/event/single.php?event_id=9346
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fire-walking-takao-san-yakuo-in-2027-03-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:Fire walking\, Takao-san Yakuo-in
+LOCATION:Takao-san Yakuo-in\, Hachioji\, Tokyo\, Japan
+DESCRIPTION:Mountain ascetics walk through the fire\, and visitors may cro
+ ss after them. Source: https://www.takaosan.or.jp/calendar/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-oagata-honen-sai-oagata-shrine-2027-03-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:Oagata Honen-sai\, Oagata Shrine
+LOCATION:Oagata Shrine\, Inuyama\, Aichi\, Japan
+DESCRIPTION:Giant rice cakes\, a parade and drums pray for a good harvest.
+  Same date every year or fixed rule\, 2027 not yet printed: check before y
+ ou go. Source: https://inuyama.gr.jp/event/detail/3/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nirvana-rite-tofuku-ji-2027-03-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+SUMMARY:Nirvana rite\, Tofuku-ji
+LOCATION:Tofuku-ji\, Kyoto\, Japan
+DESCRIPTION:A 12 m painting of the Buddha's death hangs in the hall. Look 
+ for the cat. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://tofukuji.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nirvana-scroll-16-m-sennyu-ji-2027-03-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+SUMMARY:Nirvana scroll\, 16 m\, Sennyu-ji
+LOCATION:Sennyu-ji\, Kyoto\, Japan
+DESCRIPTION:Japan's largest painting of the Buddha's death\, 16 m tall\, i
+ s on show. Service 10am\, Second service 1pm. Same date every year or fixe
+ d rule\, 2027 not yet printed: check before you go. Source: https://mitera
+ .org/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-blue-dragon-parade-kiyomizu-dera-2027-03-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Blue Dragon parade\, Kiyomizu-dera
+LOCATION:Kiyomizu-dera\, Kyoto\, Japan
+DESCRIPTION:An 18 m blue dragon leads a parade through the temple and its 
+ shop streets. Parade\, about 2pm. Source: https://www.kiyomizudera.or.jp/e
+ vent/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-otaimatsu-fire-seiryo-ji-saga-shakado-2027-03-15@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Otaimatsu fire\, Seiryo-ji (Saga Shakado)
+LOCATION:Seiryo-ji (Saga Shakado)\, Kyoto\, Japan
+DESCRIPTION:Three huge torches burn at night\, and the flames foretell the
+  rice harvest. Torches lit\, about 8pm. Same date every year or fixed rule
+ \, 2027 not yet printed: check before you go. Source: https://www.kyoto-ka
+ nkou.or.jp/event/1202
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-rice-planting-dance-kasuga-taisha-2027-03-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Rice planting dance\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Shrine maidens dance the rice planting after a man in an ox ma
+ sk ploughs. Dance\, about 11am. Source: https://narashikanko.or.jp/event/d
+ etail_10178.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tagata-honen-sai-tagata-shrine-2027-03-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Tagata Honen-sai\, Tagata Shrine
+LOCATION:Tagata Shrine\, Komaki\, Aichi\, Japan
+DESCRIPTION:A giant wooden phallus is carried to the shrine to pray for a 
+ good harvest. Parade leaves 2pm\, Reaches the shrine 3:30pm. Source: https
+ ://aichinow.pref.aichi.jp/events/detail/70/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hatsuuma-festival-takekoma-shrine-2027-03-16@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270323
+TRANSP:TRANSPARENT
+SUMMARY:Hatsuuma Festival\, Takekoma Shrine
+LOCATION:Takekoma Shrine\, Iwanuma\, Miyagi\, Japan
+DESCRIPTION:A week of prayers for good crops\, and the portable shrine goe
+ s out on Mar 21. First prayers 9am\, Portable shrine leaves 10am. Same dat
+ e every year or fixed rule\, 2027 not yet printed: check before you go. So
+ urce: https://takekomajinja.jp/saiji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-golden-dragon-dance-senso-ji-2027-03-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+TRANSP:TRANSPARENT
+SUMMARY:Golden Dragon Dance\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:An 18 m golden dragon dances in the grounds on the day Kannon 
+ appeared. Service in the main hall 2pm. Same date every year or fixed rule
+ \, 2027 not yet printed: check before you go. Source: https://www.senso-ji
+ .jp/annual_event/08.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mieku-festival-kawasaki-daishi-2027-03-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:Mieku Festival\, Kawasaki Daishi
+LOCATION:Kawasaki Daishi\, Kawasaki\, Kanagawa\, Japan
+DESCRIPTION:A week of rites for Kobo Daishi\, with a procession from the s
+ tation on Mar 19. Procession leaves the station noon. Source: https://www.
+ kawasakidaishi.com/event/mar/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-equinox-week-shitennoji-2027-03-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:Spring equinox week\, Shitennoji
+LOCATION:Shitennoji\, Osaka\, Japan
+DESCRIPTION:Rites for ancestors are held and many stalls fill the grounds 
+ for a week. Same date every year or fixed rule\, 2027 not yet printed: che
+ ck before you go. Source: https://osaka-info.jp/spot/shitennoji/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-eleven-faced-kannon-hokke-ji-2027-03-20@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270408
+TRANSP:TRANSPARENT
+SUMMARY:Eleven-faced Kannon\, Hokke-ji
+LOCATION:Hokke-ji\, Nara\, Japan
+DESCRIPTION:The doors are opened on a National Treasure\, the eleven-faced
+  Kannon. Source: https://yamatoji.nara-kankou.or.jp/01shaji/02tera/01north
+ _area/hokkeji/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-shomieku-koyasan-okunoin-2027-03-21@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:Shomieku\, Koyasan Okunoin
+LOCATION:Koyasan Okunoin\, Koya\, Wakayama\, Japan
+DESCRIPTION:All of Koyasan's head priests honor Kobo Daishi on his memoria
+ l day. Service 9am. Same date every year or fixed rule\, 2027 not yet prin
+ ted: check before you go. Source: https://www.koyasan.or.jp/kongobuji/even
+ t.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-prince-shotoku-rite-horyu-ji-2027-03-22@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:Prince Shotoku rite\, Horyu-ji
+LOCATION:Horyu-ji\, Ikaruga\, Nara\, Japan
+DESCRIPTION:Offerings called 'mountains' deck the hall in memory of Prince
+  Shotoku. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.horyuji.or.jp/gyouji/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-yellow-dumpling-days-domyoji-tenmangu-2027-03-24@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+SUMMARY:Yellow dumpling days\, Domyoji Tenmangu
+LOCATION:Domyoji Tenmangu\, Fujiidera\, Osaka\, Japan
+DESCRIPTION:Yellow dumplings for good health are sold\; children parade on
+  the 25th. Children's parade 1pm. Same date every year or fixed rule\, 202
+ 7 not yet printed: check before you go. Source: https://www.domyojitenmang
+ u.com/natane.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hana-eshiki-yakushi-ji-2027-03-25@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Hana-eshiki\, Yakushi-ji
+LOCATION:Yakushi-ji\, Nara\, Japan
+DESCRIPTION:Ten kinds of crafted flowers are offered\; demons with torches
+  run on Mar 31. Fire rite and fire walking 1pm\, Closing service 7pm\, Dem
+ on chase\, about 8:30pm. Source: https://narashikanko.or.jp/event/detail_1
+ 0179.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-zao-gongen-on-view-kinpusen-ji-2027-03-26@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Zao Gongen on view\, Kinpusen-ji
+LOCATION:Kinpusen-ji\, Yoshino\, Nara\, Japan
+DESCRIPTION:Japan's largest hidden statues\, three figures of Zao Gongen\,
+  are on view. Source: https://www.kinpusen.or.jp/info/2026/post-101.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nobunaga-s-temple-daitoku-ji-2027-03-27@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Nobunaga's temple\, Daitoku-ji
+LOCATION:Daitoku-ji\, Kyoto\, Japan
+DESCRIPTION:A wooden statue of the warlord Oda Nobunaga is on view\, mostl
+ y on weekends. Source: https://ja.kyoto.travel/event/single.php?event_id=9
+ 351
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hanezu-odori-zuishin-in-2027-03-28@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:Hanezu Odori\, Zuishin-in
+LOCATION:Zuishin-in\, Kyoto\, Japan
+DESCRIPTION:Usually the last Sunday of March\; local girls dance the Komac
+ hi legend. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://www.zuishinin.or.jp/hanezuodori/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-azalea-festival-nezu-jinja-2027-04-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:Azalea festival\, Nezu Jinja
+LOCATION:Nezu Jinja\, Tokyo\, Japan
+DESCRIPTION:The azalea festival at Nezu Shrine\, all through April. Same d
+ ate every year or fixed rule\, 2027 not yet printed: check before you go. 
+ Source: https://nedujinja.or.jp/saiten/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-forced-rice-rite-rinno-ji-2027-04-02@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+TRANSP:TRANSPARENT
+SUMMARY:Forced rice rite\, Rinno-ji
+LOCATION:Rinno-ji\, Nikko\, Tochigi\, Japan
+DESCRIPTION:Mountain monks with huge rice bowls order people to eat\, at 1
+ 1am and 2pm. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://www.rinnoji.or.jp/event/april/02.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-blue-dragon-parade-kiyomizu-dera-2027-04-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:Blue Dragon parade\, Kiyomizu-dera
+LOCATION:Kiyomizu-dera\, Kyoto\, Japan
+DESCRIPTION:An 18 m blue dragon leads a parade through the temple and its 
+ shop streets. Parade\, about 2pm. Source: https://www.kiyomizudera.or.jp/e
+ vent/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-inuyama-festival-haritsuna-jinja-2027-04-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:Inuyama Festival\, Haritsuna Jinja
+LOCATION:Haritsuna Jinja\, Inuyama\, Aichi\, Japan
+DESCRIPTION:Thirteen three-tier puppet floats in the castle town\, lit by 
+ lanterns at night. Same date every year or fixed rule\, 2027 not yet print
+ ed: check before you go. Source: https://inuyama.gr.jp/event/detail/1/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kanamara-festival-kanayama-shrine-2027-04-04@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:Kanamara Festival\, Kanayama Shrine
+LOCATION:Kanayama Shrine\, Kawasaki\, Kanagawa\, Japan
+DESCRIPTION:Three phallus-shaped mikoshi are carried to pray for children 
+ and good matches. Same date every year or fixed rule\, 2027 not yet printe
+ d: check before you go. Source: https://www.city.kawasaki.jp/kawasaki/cmsf
+ iles/contents/0000025/25622/10-8.pdf
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-zenkoji-gokaicho-zenko-ji-2027-04-04@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270620
+TRANSP:TRANSPARENT
+SUMMARY:Zenkoji Gokaicho\, Zenko-ji
+LOCATION:Zenko-ji\, Nagano\, Japan
+DESCRIPTION:The stand-in for the temple's hidden main statue is on view fo
+ r 77 days. Source: https://www.gokaicho.com/association.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-flower-offering-kinpusen-ji-2027-04-10@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+SUMMARY:Flower offering\, Kinpusen-ji
+LOCATION:Kinpusen-ji\, Yoshino\, Nara\, Japan
+DESCRIPTION:Mountain monks\, demons and children walk in procession on Apr
+ il 11 and 12. Same date every year or fixed rule\, 2027 not yet printed: c
+ heck before you go. Source: https://www.kinpusen.or.jp/event/3dai.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-winding-stream-poems-kamigamo-jinja-2027-04-11@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:Winding stream poems\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Poets in the shrine garden make up poems on a theme given that
+  day\, from 1pm. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://www.kamigamojinja.jp/hitotose/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-yasurai-festival-imamiya-jinja-2027-04-11@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:Yasurai Festival\, Imamiya Jinja
+LOCATION:Imamiya Jinja\, Kyoto\, Japan
+DESCRIPTION:Demon dancers parade. Standing under their flower umbrella war
+ ds off bad luck. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://ja.kyoto.travel/event/single.php?ev
+ ent_id=4688
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kamakura-festival-tsurugaoka-hachimangu-2027-04-11@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Kamakura Festival\, Tsurugaoka Hachimangu
+LOCATION:Tsurugaoka Hachimangu\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:2026 had a parade\, the Shizuka dance and horseback archery at
+  the shrine. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://www.trip-kamakura.com/subsite/detail.ph
+ p?id=8
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hidden-kannon-shown-horyu-ji-2027-04-11@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:Hidden Kannon shown\, Horyu-ji
+LOCATION:Horyu-ji\, Ikaruga\, Nara\, Japan
+DESCRIPTION:The Guze Kannon\, main statue of the octagonal Yumedono hall\,
+  is on view. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: http://www.horyuji.or.jp/garan/yumedono/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sanno-festival-hiyoshi-taisha-2027-04-12@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+TRANSP:TRANSPARENT
+SUMMARY:Sanno Festival\, Hiyoshi Taisha
+LOCATION:Hiyoshi Taisha\, Otsu\, Shiga\, Japan
+DESCRIPTION:April 12: mikoshi come down a steep hill by torchlight. April 
+ 14: over the lake. Flower procession 1pm\, Grand rite 10am\, Mikoshi leave
+  for the lake 2:30pm. Same date every year or fixed rule\, 2027 not yet pr
+ inted: check before you go. Source: https://www.hiyoshitaisha.jp/event/san
+ nou/index.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kumano-hongu-rites-kumano-hongu-taisha-2027-04-13@gosyuinmap.gith
+ ub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:Kumano Hongu rites\, Kumano Hongu Taisha
+LOCATION:Kumano Hongu Taisha\, Tanabe\, Wakayama\, Japan
+DESCRIPTION:Children purify themselves in a hot spring on April 13. Mikosh
+ i on April 15. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://www.hongutaisha.jp/event
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-children-s-kabuki-nagahama-hachimangu-2027-04-13@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+TRANSP:TRANSPARENT
+SUMMARY:Children's kabuki\, Nagahama Hachimangu
+LOCATION:Nagahama Hachimangu\, Nagahama\, Shiga\, Japan
+DESCRIPTION:Children act kabuki on festival floats. The plays at the shrin
+ e are on April 15. Actors' evening walk 7pm. Same date every year or fixed
+  rule\, 2027 not yet printed: check before you go. Source: https://nagaham
+ a-hikiyama.or.jp/matsuri-event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-yayoi-festival-nikko-futarasan-jinja-2027-04-13@gosyuinmap.github
+ .io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:Yayoi Festival\, Nikko Futarasan Jinja
+LOCATION:Nikko Futarasan Jinja\, Nikko\, Tochigi\, Japan
+DESCRIPTION:Eleven floats decked with flowers go through town on April 16 
+ and 17. Float parade in town 2:30pm\, Floats enter the shrine (about) 11am
+ . Same date every year or fixed rule\, 2027 not yet printed: check before 
+ you go. Source: http://www.futarasan.jp/yayoi/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bodhisattva-walk-taima-dera-2027-04-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+TRANSP:TRANSPARENT
+SUMMARY:Bodhisattva walk\, Taima-dera
+LOCATION:Taima-dera\, Katsuragi\, Nara\, Japan
+DESCRIPTION:People dressed as 25 Bodhisattvas cross a bridge to lead a pri
+ ncess to paradise. Procession 4pm. Same date every year or fixed rule\, 20
+ 27 not yet printed: check before you go. Source: https://www.taimadera.org
+ /news/p2.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hachiman-festival-himure-hachimangu-2027-04-14@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:Hachiman Festival\, Himure Hachimangu
+LOCATION:Himure Hachimangu\, Omihachiman\, Shiga\, Japan
+DESCRIPTION:Torches\, some over 10 m tall\, burn on April 14. Big drums go
+  out on April 15. Torches are lit 8pm\, Drum procession 4pm. Same date eve
+ ry year or fixed rule\, 2027 not yet printed: check before you go. Source:
+  https://himure.jp/event/hachiman/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-takayama-spring-fest-hie-jinja-takayama-2027-04-14@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:Takayama Spring Fest\, Hie Jinja Takayama
+LOCATION:Hie Jinja Takayama\, Takayama\, Gifu\, Japan
+DESCRIPTION:Floats with moving puppets by day\, and a night festival on Ap
+ ril 14. Source: https://www.hidatakayama.or.jp/event/detail_2009.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-noh-and-court-dance-itsukushima-jinja-2027-04-15@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Noh and court dance\, Itsukushima Jinja
+LOCATION:Itsukushima Jinja\, Hatsukaichi\, Hiroshima\, Japan
+DESCRIPTION:Court dance after the rite on April 15\, then Noh on April 16 
+ to 18 from 9am. Source: https://www.itsukushimajinja.jp/jp/event.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hidden-statue-shown-kanshin-ji-2027-04-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Hidden statue shown\, Kanshin-ji
+LOCATION:Kanshin-ji\, Kawachinagano\, Osaka\, Japan
+DESCRIPTION:The temple's hidden main statue is shown on these two days. Sa
+ me date every year or fixed rule\, 2027 not yet printed: check before you 
+ go. Source: http://www.kanshinji.com/nennkann.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-narita-drum-festival-naritasan-shinshoji-2027-04-17@gosyuinmap.gi
+ thub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Narita Drum Festival\, Naritasan Shinshoji
+LOCATION:Naritasan Shinshoji\, Narita\, Chiba\, Japan
+DESCRIPTION:Taiko groups from all over Japan play at the temple and parade
+  along its street. Source: https://nrtm.jp/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-inari-festival-fushimi-inari-taisha-2027-04-18@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Inari Festival\, Fushimi Inari Taisha
+LOCATION:Fushimi Inari Taisha\, Kyoto\, Japan
+DESCRIPTION:At 2pm five mikoshi set out for a site southwest of Kyoto Stat
+ ion. Same date every year or fixed rule\, 2027 not yet printed: check befo
+ re you go. Source: https://inari.jp/rite/?month=4月
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-furukawa-festival-keta-wakamiya-shrine-2027-04-19@gosyuinmap.gith
+ ub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+TRANSP:TRANSPARENT
+SUMMARY:Furukawa Festival\, Keta Wakamiya Shrine
+LOCATION:Keta Wakamiya Shrine\, Hida\, Gifu\, Japan
+DESCRIPTION:On the night of April 19 young men charge at a big drum carrie
+ d through town. Same date every year or fixed rule\, 2027 not yet printed:
+  check before you go. Source: https://www.hida-kankou.jp/event/408
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-shoryo-e-court-dance-shitennoji-2027-04-22@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+TRANSP:TRANSPARENT
+SUMMARY:Shoryo-e court dance\, Shitennoji
+LOCATION:Shitennoji\, Osaka\, Japan
+DESCRIPTION:Buddhist chant and court dance on a stone stage\, in memory of
+  Prince Shotoku. Rite and court dance 12:30pm. Same date every year or fix
+ ed rule\, 2027 not yet printed: check before you go. Source: https://www.s
+ hitennoji.or.jp/event/4/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-kagura-sai-ise-jingu-naiku-2027-04-28@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:Spring Kagura-sai\, Ise Jingu (Naiku)
+LOCATION:Ise Jingu (Naiku)\, Ise\, Mie\, Japan
+DESCRIPTION:Court dance for the public in the garden of the Inner Shrine\,
+  at 11am. Source: https://www.isejingu.or.jp/ritual/annual/kagurasai.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kemari-ball-game-tanzan-jinja-2027-04-29@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+TRANSP:TRANSPARENT
+SUMMARY:Kemari ball game\, Tanzan Jinja
+LOCATION:Tanzan Jinja\, Sakurai\, Nara\, Japan
+DESCRIPTION:Players in traditional dress offer kemari\, an old ball game\,
+  at 11am. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.tanzan.or.jp/gyouji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-winding-stream-poems-jonan-gu-2027-04-29@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+TRANSP:TRANSPARENT
+SUMMARY:Winding stream poems\, Jonan-gu
+LOCATION:Jonan-gu\, Kyoto\, Japan
+DESCRIPTION:Seven people in Heian dress write poems beside a garden stream
+  at 3pm. You must apply in advance\; the shrine gives details in early Mar
+ ch. Same date every year or fixed rule\, 2027 not yet printed: check befor
+ e you go. Source: https://www.jonangu.com/kyokusuinoutage.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mibu-kyogen-plays-mibu-dera-2027-04-29@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Mibu Kyogen plays\, Mibu-dera
+LOCATION:Mibu-dera\, Kyoto\, Japan
+DESCRIPTION:Masked actors play without a word to gong and drum\, daily fro
+ m 1pm to 5:30pm. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://www.mibudera.com/kyogen.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-darkness-festival-okunitama-jinja-2027-04-30@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270507
+TRANSP:TRANSPARENT
+SUMMARY:Darkness Festival\, Okunitama Jinja
+LOCATION:Okunitama Jinja\, Fuchu\, Tokyo\, Japan
+DESCRIPTION:Huge drums lead eight mikoshi through the evening streets on M
+ ay 5 from 6pm. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://www.ookunitamajinja.or.jp/matsuri/5-k
+ urayami.php
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fujiwara-festival-chuson-ji-2027-05-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Fujiwara Festival\, Chuson-ji
+LOCATION:Chuson-ji\, Hiraizumi\, Iwate\, Japan
+DESCRIPTION:Yoshitsune's arrival is replayed on May 3 by a costumed parade
+  between temples. Same date every year or fixed rule\, 2027 not yet printe
+ d: check before you go. Source: https://hiraizumi.or.jp/event/haru_fuji.ht
+ ml
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-emperor-shomu-rite-todai-ji-2027-05-02@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:Emperor Shomu rite\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:Children and monks walk to the Great Buddha Hall\, then dances
+  on Mirror Pond. Procession 1pm\, Court dance on the pond 1:30pm. Same dat
+ e every year or fixed rule\, 2027 not yet printed: check before you go. So
+ urce: https://www.todaiji.or.jp/annual/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sentei-festival-akama-jingu-2027-05-02@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Sentei Festival\, Akama Jingu
+LOCATION:Akama Jingu\, Shimonoseki\, Yamaguchi\, Japan
+DESCRIPTION:On May 3 five groups led by costumed women cross a raised brid
+ ge to the shrine. Same date every year or fixed rule\, 2027 not yet printe
+ d: check before you go. Source: https://akama-jingu.com/senteisai/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-horseback-archery-shimogamo-jinja-2027-05-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+TRANSP:TRANSPARENT
+SUMMARY:Horseback archery\, Shimogamo Jinja
+LOCATION:Shimogamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Costumed riders shoot at about three targets along a 400 m tra
+ ck. Same date every year or fixed rule\, 2027 not yet printed: check befor
+ e you go. Source: https://ja.kyoto.travel/event/single.php?event_id=4385
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kechien-kanjo-rite-koyasan-danjo-garan-2027-05-03@gosyuinmap.gith
+ ub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Kechien Kanjo rite\, Koyasan Danjo Garan
+LOCATION:Koyasan Danjo Garan\, Koya\, Wakayama\, Japan
+DESCRIPTION:Anybody may join. You are blindfolded and drop a flower onto a
+  mandala. You apply in advance. Same date every year or fixed rule\, 2027 
+ not yet printed: check before you go. Source: https://www.koyasan.or.jp/ko
+ ngobuji/event.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saio-dai-cleansing-kamigamo-jinja-2027-05-04@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Saio-dai cleansing\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:The woman chosen for the Aoi Festival cleanses her hands in th
+ e shrine stream. Purification 10:30am. Same date every year or fixed rule\
+ , 2027 not yet printed: check before you go. Source: https://www.kamigamoj
+ inja.jp/hitotose/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kamo-horse-races-kamigamo-jinja-2027-05-05@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Kamo horse races\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Horse races at the shrine that go back to 1093\, from about 2p
+ m. Same date every year or fixed rule\, 2027 not yet printed: check before
+  you go. Source: https://www.kamigamojinja.jp/hitotose/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-trick-riding-rite-fujinomori-jinja-2027-05-05@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Trick riding rite\, Fujinomori Jinja
+LOCATION:Fujinomori Jinja\, Kyoto\, Japan
+DESCRIPTION:Riders do stunts on galloping horses at 1pm and 3pm\, and warr
+ iors parade. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://fujinomorijinjya.or.jp/fujinomori/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-okihiki-log-pulling-ise-jingu-geku-2027-05-08@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:Okihiki log pulling\, Ise Jingu (Geku)
+LOCATION:Ise Jingu (Geku)\, Ise\, Mie\, Japan
+DESCRIPTION:Townspeople pull timber for the new shrine on large carts to t
+ he Outer Shrine. Source: https://www.kankomie.or.jp/event/43667
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-izumo-annual-rites-izumo-taisha-2027-05-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:Izumo annual rites\, Izumo Taisha
+LOCATION:Izumo Taisha\, Izumo\, Shimane\, Japan
+DESCRIPTION:The annual rite is on May 14 at 10am\, the mikoshi procession 
+ on May 15 at noon. Source: https://izumooyashiro.or.jp/saiten-gyouzi/plans
+ _r9
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kanda-festival-kanda-myojin-2027-05-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:Kanda Festival\, Kanda Myojin
+LOCATION:Kanda Myojin\, Tokyo\, Japan
+DESCRIPTION:A procession through central Tokyo on Saturday\, neighborhood 
+ mikoshi on Sunday. Source: https://kandamatsuri.com/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sanja-festival-asakusa-jinja-2027-05-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:Sanja Festival\, Asakusa Jinja
+LOCATION:Asakusa Jinja\, Tokyo\, Japan
+DESCRIPTION:About 100 mikoshi on Saturday at noon\, the three great ones o
+ n Sunday from 7am. Source: https://asakusajinja.jp/sanjamatsuri/schedule/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-aoi-festival-shimogamo-jinja-2027-05-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:Aoi Festival\, Shimogamo Jinja
+LOCATION:Shimogamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Over 500 people in Heian dress walk from the palace to the two
+  Kamo shrines. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://ja.kyoto.travel/event/single.php?even
+ t_id=1005
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nanmin-festival-naminoue-gu-2027-05-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+TRANSP:TRANSPARENT
+SUMMARY:Nanmin Festival\, Naminoue-gu
+LOCATION:Naminoue-gu\, Naha\, Okinawa\, Japan
+DESCRIPTION:The shrine's annual rite at 10am\, with other events on the da
+ ys around it. Same date every year or fixed rule\, 2027 not yet printed: c
+ heck before you go. Source: https://naminouegu.jp/saiten.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-toshogu-festival-toshogu-nikko-2027-05-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:Toshogu Festival\, Toshogu (Nikko)
+LOCATION:Toshogu (Nikko)\, Nikko\, Tochigi\, Japan
+DESCRIPTION:Horseback archery on May 17\, over 1\,200 people in armor and 
+ costume on May 18. Horseback archery 1pm\, Procession of over 1\,200 11am.
+  Same date every year or fixed rule\, 2027 not yet printed: check before y
+ ou go. Source: https://toshogu.jp/pages/28/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fan-throwing-toshodai-ji-2027-05-19@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+TRANSP:TRANSPARENT
+SUMMARY:Fan throwing\, Toshodai-ji
+LOCATION:Toshodai-ji\, Nara\, Japan
+DESCRIPTION:Hundreds of fans are thrown from a tower at 3pm. Tickets are g
+ iven that day. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://toshodaiji.jp/about_spring.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-may-full-moon-rite-kurama-dera-2027-05-20@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+TRANSP:TRANSPARENT
+SUMMARY:May full moon rite\, Kurama-dera
+LOCATION:Kurama-dera\, Kyoto\, Japan
+DESCRIPTION:Everyone prays together and offers a light in the dark on the 
+ full moon night. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://www.kuramadera.or.jp/gyouji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-takigi-o-noh-kasuga-taisha-2027-05-21@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+SUMMARY:Takigi O-Noh\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Noh pieces are offered at the shrine at 11am on both days. Sam
+ e date every year or fixed rule\, 2027 not yet printed: check before you g
+ o. Source: https://www.kasugataisha.or.jp/calendar/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-saga-festival-nonomiya-jinja-2027-05-23@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:Saga Festival\, Nonomiya Jinja
+LOCATION:Nonomiya Jinja\, Kyoto\, Japan
+DESCRIPTION:Mikoshi\, tall halberds and children parade through Saga and A
+ rashiyama. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://www.city.kyoto.lg.jp/tokei/cmsfiles/conte
+ nts/0000339/339942/09_tenryuji_saga.pdf
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-winding-stream-poems-motsu-ji-2027-05-23@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:Winding stream poems\, Motsu-ji
+LOCATION:Motsu-ji\, Hiraizumi\, Iwate\, Japan
+DESCRIPTION:Cups float down the stream while people in court dress write p
+ oems. Same date every year or fixed rule\, 2027 not yet printed: check bef
+ ore you go. Source: https://hiraizumi.or.jp/event/gokusui.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hanazono-festival-hanazono-jinja-2027-05-28@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270601
+TRANSP:TRANSPARENT
+SUMMARY:Hanazono Festival\, Hanazono Jinja
+LOCATION:Hanazono Jinja\, Tokyo\, Japan
+DESCRIPTION:The festival of Shinjuku's guardian shrine. Mikoshi go out on 
+ Sunday\, May 30. Source: http://hanazono-jinja.or.jp/ceremony/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hydrangea-garden-mimuroto-ji-2027-05-29@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:Hydrangea garden\, Mimuroto-ji
+LOCATION:Mimuroto-ji\, Uji\, Kyoto\, Japan
+DESCRIPTION:20\,000 hydrangeas bloom among cedar trees\, open 8:30am to 3:
+ 10pm. Source: https://www.mimurotoji.com/event/hydrangea.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kifune-festival-kifune-jinja-2027-06-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:Kifune Festival\, Kifune Jinja
+LOCATION:Kifune Jinja\, Kyoto\, Japan
+DESCRIPTION:The shrine's most important festival. A mikoshi goes around th
+ e village. Rite 11am. Same date every year or fixed rule\, 2027 not yet pr
+ inted: check before you go. Source: https://kifunejinja.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hydrangea-festival-takahatafudo-kongoji-2027-06-01@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Hydrangea festival\, Takahatafudo Kongoji
+LOCATION:Takahatafudo Kongoji\, Hino\, Tokyo\, Japan
+DESCRIPTION:The temple's hydrangea festival\, all through June. Same date 
+ every year or fixed rule\, 2027 not yet printed: check before you go. Sour
+ ce: https://www.takahatafudoson.or.jp/?page_id=9
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kyoto-takigi-noh-heian-jingu-2027-06-04@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270606
+TRANSP:TRANSPARENT
+SUMMARY:Kyoto Takigi Noh\, Heian Jingu
+LOCATION:Heian Jingu\, Kyoto\, Japan
+DESCRIPTION:Noh and kyogen by firelight\, with the shrine's main hall behi
+ nd the stage. Same date every year or fixed rule\, 2027 not yet printed: c
+ heck before you go. Source: https://www.city.kyoto.lg.jp/bunshi/cmsfiles/c
+ ontents/0000351/351417/hodo.pdf
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-atsuta-festival-atsuta-jingu-2027-06-05@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+TRANSP:TRANSPARENT
+SUMMARY:Atsuta Festival\, Atsuta Jingu
+LOCATION:Atsuta Jingu\, Nagoya\, Aichi\, Japan
+DESCRIPTION:The shrine's biggest festival. Rite at 10am\, and fireworks in
+  Jingu Park. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://www.atsutajingu.or.jp/jingu/about/event
+ .html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-ganjin-statue-shown-toshodai-ji-2027-06-05@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270608
+TRANSP:TRANSPARENT
+SUMMARY:Ganjin statue shown\, Toshodai-ji
+LOCATION:Toshodai-ji\, Nara\, Japan
+DESCRIPTION:The statue of the monk Ganjin is shown for three days\, 9am to
+  4pm. Same date every year or fixed rule\, 2027 not yet printed: check bef
+ ore you go. Source: https://toshodaiji.jp/about_summer.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-iris-festival-motsu-ji-2027-06-10@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Iris festival\, Motsu-ji
+LOCATION:Motsu-ji\, Hiraizumi\, Iwate\, Japan
+DESCRIPTION:300 kinds of iris bloom around the temple's pond. Same date ev
+ ery year or fixed rule\, 2027 not yet printed: check before you go. Source
+ : https://hiraizumi.or.jp/event/ayame.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tsukiji-festival-namiyoke-inari-jinja-2027-06-11@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:Tsukiji Festival\, Namiyoke Inari Jinja
+LOCATION:Namiyoke Inari Jinja\, Tokyo\, Japan
+DESCRIPTION:A giant lion head or a mikoshi is carried on Sunday. There are
+  street stalls. Same date every year or fixed rule\, 2027 not yet printed:
+  check before you go. Source: https://www.namiyoke.or.jp/nenchugyouji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-chagu-chagu-umakko-onikoshi-sozen-shrine-2027-06-12@gosyuinmap.gi
+ thub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:Chagu Chagu Umakko\, Onikoshi Sozen Shrine
+LOCATION:Onikoshi Sozen Shrine\, Takizawa\, Iwate\, Japan
+DESCRIPTION:About 70 horses in bright dress and bells walk 14 km to Moriok
+ a. Same date every year or fixed rule\, 2027 not yet printed: check before
+  you go. Source: https://www.city.takizawa.iwate.jp/kanko/umakko
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hydrangeas-by-night-mimuroto-ji-2027-06-12@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:Hydrangeas by night\, Mimuroto-ji
+LOCATION:Mimuroto-ji\, Uji\, Kyoto\, Japan
+DESCRIPTION:The hydrangea garden is lit on Saturdays and Sundays only\, 7p
+ m to 9pm. Source: https://www.mimurotoji.com/event/hydrangea-lightup.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-rice-planting-rite-sumiyoshi-taisha-2027-06-14@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+TRANSP:TRANSPARENT
+SUMMARY:Rice planting rite\, Sumiyoshi Taisha
+LOCATION:Sumiyoshi Taisha\, Osaka\, Japan
+DESCRIPTION:Rice is planted in the shrine's own field in an old and colorf
+ ul rite\, 1pm. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://www.sumiyoshitaisha.net/events/annual
+ events/06.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sapporo-festival-hokkaido-jingu-2027-06-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+TRANSP:TRANSPARENT
+SUMMARY:Sapporo Festival\, Hokkaido Jingu
+LOCATION:Hokkaido Jingu\, Sapporo\, Hokkaido\, Japan
+DESCRIPTION:Four mikoshi and over 1\,000 people in old dress cross the cit
+ y on June 16. Source: https://www.sapporo.travel/event/summer/hokkaido_shr
+ ine_festival/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-aoba-festival-koyasan-kongobu-ji-2027-06-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY:Aoba Festival\, Koyasan Kongobu-ji
+LOCATION:Koyasan Kongobu-ji\, Koya\, Wakayama\, Japan
+DESCRIPTION:Dance and drum groups parade in the afternoon. You may join on
+  the day. Morning rite 9am. Same date every year or fixed rule\, 2027 not 
+ yet printed: check before you go. Source: https://www.koyasan.or.jp/kongob
+ uji/event.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bamboo-cutting-rite-kurama-dera-2027-06-20@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:Bamboo cutting rite\, Kurama-dera
+LOCATION:Kurama-dera\, Kyoto\, Japan
+DESCRIPTION:Two teams dressed as warrior monks race to cut thick green bam
+ boo. Same date every year or fixed rule\, 2027 not yet printed: check befo
+ re you go. Source: https://www.kuramadera.or.jp/gyouji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bamboo-sake-festival-daian-ji-2027-06-23@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+TRANSP:TRANSPARENT
+SUMMARY:Bamboo sake festival\, Daian-ji
+LOCATION:Daian-ji\, Nara\, Japan
+DESCRIPTION:Bamboo sake is served all day\, with prayers against cancer. S
+ ame date every year or fixed rule\, 2027 not yet printed: check before you
+  go. Source: http://www.daianji.or.jp/event/index.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-summer-purification-kamigamo-jinja-2027-06-30@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Summer purification\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Paper dolls carrying people's faults are cast into the stream\
+ , 8pm. Same date every year or fixed rule\, 2027 not yet printed: check be
+ fore you go. Source: https://www.kamigamojinja.jp/hitotose/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-aizen-festival-shoman-in-aizendo-2027-06-30@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+TRANSP:TRANSPARENT
+SUMMARY:Aizen Festival\, Shoman-in Aizendo
+LOCATION:Shoman-in Aizendo\, Osaka\, Japan
+DESCRIPTION:One of Osaka's three great summer festivals. The hidden statue
+ s are on view. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://www.aizendo.com/festival.htm
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hakata-yamakasa-kushida-jinja-2027-07-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270716
+TRANSP:TRANSPARENT
+SUMMARY:Hakata Yamakasa\, Kushida Jinja
+LOCATION:Kushida Jinja\, Fukuoka\, Japan
+DESCRIPTION:Huge floats on show in town\; at 4:59am on the 15th teams run 
+ with theirs. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://www.crossroadfukuoka.jp/feature/yamakas
+ a
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gion-matsuri-yasaka-jinja-2027-07-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270801
+TRANSP:TRANSPARENT
+SUMMARY:Gion Matsuri\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:A month of rites and parades of Yasaka Jinja\, all through Jul
+ y. Same date every year or fixed rule\, 2027 not yet printed: check before
+  you go. Source: https://www.yasaka-jinja.or.jp/event/gion/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-frog-hop-rite-kinpusen-ji-2027-07-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:Frog-hop rite\, Kinpusen-ji
+LOCATION:Kinpusen-ji\, Yoshino\, Nara\, Japan
+DESCRIPTION:A giant frog takes part in a temple rite and is turned back in
+ to a human. Procession 3pm\, Frog rite 4pm\, Fire rite 5pm. Same date ever
+ y year or fixed rule\, 2027 not yet printed: check before you go. Source: 
+ https://www.kinpusen.or.jp/event/3dai.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tanabata-night-zojo-ji-2027-07-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:Tanabata night\, Zojo-ji
+LOCATION:Zojo-ji\, Tokyo\, Japan
+DESCRIPTION:Write a wish on a paper strip\; monks pray over them at 5:30pm
+ . Same date every year or fixed rule\, 2027 not yet printed: check before 
+ you go. Source: https://www.zojoji.or.jp/event/ev_tanabata.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tanabata-prayer-tokyo-daijingu-2027-07-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:Tanabata prayer\, Tokyo Daijingu
+LOCATION:Tokyo Daijingu\, Tokyo\, Japan
+DESCRIPTION:A prayer rite every 30 minutes\, 3 to 7:30pm. Online booking i
+ s needed. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.tokyodaijingu.or.jp/saiten/index.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-water-festival-kifune-jinja-2027-07-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:Water Festival\, Kifune Jinja
+LOCATION:Kifune Jinja\, Kyoto\, Japan
+DESCRIPTION:A morning rite that thanks the god of water\, on the day of Ta
+ nabata. Rite 10am. Same date every year or fixed rule\, 2027 not yet print
+ ed: check before you go. Source: https://kifunejinja.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hozuki-ichi-senso-ji-2027-07-09@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270711
+TRANSP:TRANSPARENT
+SUMMARY:Hozuki-ichi\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:Stalls sell lantern plants\; a visit is said to count for 46\,
+ 000 days. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.senso-ji.jp/annual_event/13.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-narita-gion-naritasan-shinshoji-2027-07-09@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:Narita Gion\, Naritasan Shinshoji
+LOCATION:Naritasan Shinshoji\, Narita\, Chiba\, Japan
+DESCRIPTION:Ten carved floats and a mikoshi tour the temple street\; float
+ s are lit at night. Same date every year or fixed rule\, 2027 not yet prin
+ ted: check before you go. Source: https://www.nrtk.jp/enjoy/shikisaisai/gi
+ on-festival.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-namba-boat-festival-namba-yasaka-jinja-2027-07-13@gosyuinmap.gith
+ ub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+TRANSP:TRANSPARENT
+SUMMARY:Namba boat festival\, Namba Yasaka Jinja
+LOCATION:Namba Yasaka Jinja\, Osaka\, Japan
+DESCRIPTION:Lion dances on the shrine's lion stage\; a boat rite on Dotonb
+ ori on the 13th. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://nambayasaka.jp/?page_id=144
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nachi-fire-festival-kumano-nachi-taisha-2027-07-14@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+TRANSP:TRANSPARENT
+SUMMARY:Nachi Fire Festival\, Kumano Nachi Taisha
+LOCATION:Kumano Nachi Taisha\, Nachikatsuura\, Wakayama\, Japan
+DESCRIPTION:Large torches swirl on the stone steps to the foot of Nachi Fa
+ lls. Same date every year or fixed rule\, 2027 not yet printed: check befo
+ re you go. Source: https://kumanonachitaisha.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gion-float-nights-yasaka-jinja-2027-07-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270717
+TRANSP:TRANSPARENT
+SUMMARY:Gion float nights\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:From evening the floats are on show in their streets\, with Gi
+ on music. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.yasaka-jinja.or.jp/event/gion02/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gion-first-parade-yasaka-jinja-2027-07-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+TRANSP:TRANSPARENT
+SUMMARY:Gion first parade\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:Floats parade from 9am\; three mikoshi set out from Yasaka at 
+ 6pm. Same date every year or fixed rule\, 2027 not yet printed: check befo
+ re you go. Source: https://www.yasaka-jinja.or.jp/event/gion02/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kawase-matsuri-chichibu-jinja-2027-07-19@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:Kawase Matsuri\, Chichibu Jinja
+LOCATION:Chichibu Jinja\, Chichibu\, Saitama\, Japan
+DESCRIPTION:Eight floats go round town\; on the 20th a mikoshi is washed i
+ n the river. Floats at the shrine 7pm. Same date every year or fixed rule\
+ , 2027 not yet printed: check before you go. Source: https://www.chichibu-
+ jinja.or.jp/saiten/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kangensai-itsukushima-jinja-2027-07-20@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:Kangensai\, Itsukushima Jinja
+LOCATION:Itsukushima Jinja\, Hatsukaichi\, Hiroshima\, Japan
+DESCRIPTION:A decorated boat crosses the sea to court music\, until late i
+ n the evening. Source: https://www.miyajima.or.jp/event/event_kangen.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-plum-festival-okunitama-jinja-2027-07-20@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:Plum Festival\, Okunitama Jinja
+LOCATION:Okunitama Jinja\, Fuchu\, Tokyo\, Japan
+DESCRIPTION:About 120 stalls\, some selling plums\; crow fans are offered 
+ on this day only. Stalls 7am. Same date every year or fixed rule\, 2027 no
+ t yet printed: check before you go. Source: https://www.ookunitamajinja.or
+ .jp/matsuri/7-sumomo.php
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gion-second-parade-yasaka-jinja-2027-07-24@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+TRANSP:TRANSPARENT
+SUMMARY:Gion second parade\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:Floats go out at 9:30am\; the mikoshi come home to Yasaka late
+  at night. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://www.yasaka-jinja.or.jp/event/gion02/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-motomiya-sai-fushimi-inari-taisha-2027-07-24@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:Motomiya-sai\, Fushimi Inari Taisha
+LOCATION:Fushimi Inari Taisha\, Kyoto\, Japan
+DESCRIPTION:On Saturday evening stone lamps and thousands of lanterns ligh
+ t the mountain. Lantern night 6pm\, Main rite 9am. Same date every year or
+  fixed rule\, 2027 not yet printed: check before you go. Source: https://i
+ nari.jp/rite/?month=7%E6%9C%88
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tenjin-matsuri-osaka-tenmangu-2027-07-24@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:Tenjin Matsuri\, Osaka Tenmangu
+LOCATION:Osaka Tenmangu\, Osaka\, Japan
+DESCRIPTION:On the 25th a parade\, boats with fires on the river\, and fir
+ eworks at night. Halberd set afloat 8:50am. Same date every year or fixed 
+ rule\, 2027 not yet printed: check before you go. Source: https://osakatem
+ mangu.or.jp/saijireki/tjm/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-lake-ashi-week-hakone-jinja-2027-07-31@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270807
+TRANSP:TRANSPARENT
+SUMMARY:Lake Ashi week\, Hakone Jinja
+LOCATION:Hakone Jinja\, Hakone\, Kanagawa\, Japan
+DESCRIPTION:Lake rites\, floating lanterns and fireworks\; a torii of fire
+  on August 5. Rite on the lake 7pm\, Fireworks 8pm\, Fire torii 7:45pm. Sa
+ me date every year or fixed rule\, 2027 not yet printed: check before you 
+ go. Source: https://hakonejinja.or.jp/hakone/celebration.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mt-nantai-climb-futarasan-jinja-chugushi-2027-07-31@gosyuinmap.gi
+ thub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:Mt. Nantai climb\, Futarasan Jinja Chugushi
+LOCATION:Futarasan Jinja Chugushi\, Nikko\, Tochigi\, Japan
+DESCRIPTION:Pilgrims climb Mt. Nantai from midnight for the sunrise\; two 
+ nights in 2026. Same date every year or fixed rule\, 2027 not yet printed:
+  check before you go. Source: https://www.nikko-kankou.org/event/412
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-boat-festival-suwa-taisha-2027-08-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:Boat Festival\, Suwa Taisha
+LOCATION:Suwa Taisha\, Shimosuwa\, Nagano\, Japan
+DESCRIPTION:A big boat of green branches with two dolls is pulled between 
+ two shrines. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://suwataisha.or.jp/events/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-arrow-grabbing-rite-shimogamo-jinja-2027-08-07@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:Arrow-grabbing rite\, Shimogamo Jinja
+LOCATION:Shimogamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Men leap into the shrine pond and scramble for sacred arrows. 
+ Same date every year or fixed rule\, 2027 not yet printed: check before yo
+ u go. Source: https://www.shimogamo-jinja.or.jp/saiji
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-great-buddha-dusting-todai-ji-2027-08-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:Great Buddha dusting\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:About 120 people in white dust the Great Buddha\, once a year.
+  Visitors let in 7:30am. Same date every year or fixed rule\, 2027 not yet
+  printed: check before you go. Source: https://www.todaiji.or.jp/annual/ev
+ ent/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tanabata-rite-kitano-tenmangu-2027-08-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:Tanabata rite\, Kitano Tenmangu
+LOCATION:Kitano Tenmangu\, Kyoto\, Japan
+DESCRIPTION:Kitano's Tanabata: an old rite of cleansing and purification. 
+ Same date every year or fixed rule\, 2027 not yet printed: check before yo
+ u go. Source: https://kitanotenmangu.or.jp/event/kitanosai/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bonbori-festival-tsurugaoka-hachimangu-2027-08-07@gosyuinmap.gith
+ ub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270810
+TRANSP:TRANSPARENT
+SUMMARY:Bonbori Festival\, Tsurugaoka Hachimangu
+LOCATION:Tsurugaoka Hachimangu\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:About 400 paper lanterns with art by well-known people are lit
+  at dusk. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.hachimangu.or.jp/matsuri/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-rokudo-mairi-rokudo-chinno-ji-2027-08-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270811
+TRANSP:TRANSPARENT
+SUMMARY:Rokudo-mairi\, Rokudo Chinno-ji
+LOCATION:Rokudo Chinno-ji\, Kyoto\, Japan
+DESCRIPTION:Four days of temple visits to welcome the spirits of the dead.
+  Same date every year or fixed rule\, 2027 not yet printed: check before y
+ ou go. Source: https://www.rokudou.jp/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mando-e-lamps-rokuharamitsu-ji-2027-08-08@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270811
+TRANSP:TRANSPARENT
+SUMMARY:Mando-e lamps\, Rokuharamitsu-ji
+LOCATION:Rokuharamitsu-ji\, Kyoto\, Japan
+DESCRIPTION:Small lamps in the main hall form the character for 'great'. S
+ ame date every year or fixed rule\, 2027 not yet printed: check before you
+  go. Source: https://rokuhara.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-bon-candles-shitennoji-2027-08-09@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270817
+TRANSP:TRANSPARENT
+SUMMARY:Bon candles\, Shitennoji
+LOCATION:Shitennoji\, Osaka\, Japan
+DESCRIPTION:About 10\,000 candles with names of the dead burn each night i
+ n the precinct. Source: https://www.shitennoji.or.jp/event/8/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-thousand-day-visit-kiyomizu-dera-2027-08-09@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270817
+TRANSP:TRANSPARENT
+SUMMARY:Thousand-Day Visit\, Kiyomizu-dera
+LOCATION:Kiyomizu-dera\, Kyoto\, Japan
+DESCRIPTION:The inner sanctum opens\; a visit counts as 1\,000 days. Open 
+ late Aug 14 to 16. Same date every year or fixed rule\, 2027 not yet print
+ ed: check before you go. Source: https://www.kiyomizudera.or.jp/event/senn
+ iti.php
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-46-000-day-visit-hasedera-2027-08-10@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+TRANSP:TRANSPARENT
+SUMMARY:46\,000-day visit\, Hasedera
+LOCATION:Hasedera\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:Visits from 4am\, with chanting until 8\; one day counts for 4
+ 6\,000. Same date every year or fixed rule\, 2027 not yet printed: check b
+ efore you go. Source: https://www.hasedera.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-shitennoji-bon-dance-shitennoji-2027-08-11@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270813
+TRANSP:TRANSPARENT
+SUMMARY:Shitennoji Bon dance\, Shitennoji
+LOCATION:Shitennoji\, Osaka\, Japan
+DESCRIPTION:Free folk dance by the stone stage\, 6:30 to 8:30pm\, also in 
+ light rain. Source: https://www.shitennoji.or.jp/event/8/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-candle-festival-koyasan-okunoin-2027-08-13@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+TRANSP:TRANSPARENT
+SUMMARY:Candle Festival\, Koyasan Okunoin
+LOCATION:Koyasan Okunoin\, Koya\, Wakayama\, Japan
+DESCRIPTION:Visitors light candles along the 2 km path to Okunoin. Candles
+  are free. Candles 6pm. Same date every year or fixed rule\, 2027 not yet 
+ printed: check before you go. Source: https://www.koyasan.or.jp/kongobuji/
+ event.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-torchlit-noh-chuson-ji-2027-08-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+TRANSP:TRANSPARENT
+SUMMARY:Torchlit Noh\, Chuson-ji
+LOCATION:Chuson-ji\, Hiraizumi\, Iwate\, Japan
+DESCRIPTION:Noh and kyogen by firelight\, on a stage among cedar trees. Sa
+ me date every year or fixed rule\, 2027 not yet printed: check before you 
+ go. Source: https://www.chusonji.or.jp/event/index.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-chugen-mantoro-kasuga-taisha-2027-08-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:Chugen Mantoro\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:About 3\,000 stone and hanging lanterns are lit from around 7p
+ m. Same date every year or fixed rule\, 2027 not yet printed: check before
+  you go. Source: https://www.kasugataisha.or.jp/calendar/summer08/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-lantern-prayer-senso-ji-2027-08-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:Lantern prayer\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:At dusk monks bless rows of lanterns with the names of the dea
+ d\, then burn them. Same date every year or fixed rule\, 2027 not yet prin
+ ted: check before you go. Source: https://www.senso-ji.jp/annual_event/14.
+ html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mando-kuyo-e-todai-ji-2027-08-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:Mando Kuyo-e\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:About 2\,500 lanterns ring the hall\; the Buddha's face shows 
+ through a window. Night visit 7pm. Same date every year or fixed rule\, 20
+ 27 not yet printed: check before you go. Source: https://www.todaiji.or.jp
+ /annual/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-gozan-okuribi-five-hills-of-kyoto-2027-08-16@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+TRANSP:TRANSPARENT
+SUMMARY:Gozan Okuribi\, Five hills of Kyoto
+LOCATION:Five hills of Kyoto\, Kyoto\, Japan
+DESCRIPTION:Giant fires on five hills send the ancestors off at the end of
+  Obon. First fire 8pm. Same date every year or fixed rule\, 2027 not yet p
+ rinted: check before you go. Source: https://ja.kyoto.travel/event/major/o
+ kuribi/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-jizo-e-gango-ji-2027-08-23@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270825
+TRANSP:TRANSPARENT
+SUMMARY:Jizo-e\, Gango-ji
+LOCATION:Gango-ji\, Nara\, Japan
+DESCRIPTION:A two-day summer rite for Jizo at this World Heritage temple. 
+ Same date every year or fixed rule\, 2027 not yet printed: check before yo
+ u go. Source: https://gangoji-tera.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-yoshida-fire-festival-kitaguchi-hongu-fuji-sengen-jinja-2027-08-2
+ 6@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+TRANSP:TRANSPARENT
+SUMMARY:Yoshida Fire Festival\, Kitaguchi Hongu Fuji Sengen Jinja
+LOCATION:Kitaguchi Hongu Fuji Sengen Jinja\, Fujiyoshida\, Yamanashi\, Jap
+ an
+DESCRIPTION:Some 80 torches\, 3 m high\, burn in town on the 26th\, as Mt.
+  Fuji season ends. Same date every year or fixed rule\, 2027 not yet print
+ ed: check before you go. Source: https://sengenjinja.jp/himatsuri/index.ht
+ ml
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-thousand-candles-adashino-nenbutsu-ji-2027-08-28@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:Thousand candles\, Adashino Nenbutsu-ji
+LOCATION:Adashino Nenbutsu-ji\, Kyoto\, Japan
+DESCRIPTION:Candles are lit among thousands of old stone Buddhas at dusk. 
+ Gates open 5:30pm\, Chanting 6pm. Same date every year or fixed rule\, 202
+ 7 not yet printed: check before you go. Source: https://www.nenbutsuji.jp/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-jinko-sai-lanterns-kashima-jingu-2027-09-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:Jinko-sai lanterns\, Kashima Jingu
+LOCATION:Kashima Jingu\, Kashima\, Ibaraki\, Japan
+DESCRIPTION:Poles hung with hundreds of lanterns are burned\; a mikoshi le
+ aves at 8pm. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://kashimajingu.jp/event/%e5%b9%b4%e9%96%9
+ 3%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-crow-sumo-kamigamo-jinja-2027-09-09@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+TRANSP:TRANSPARENT
+SUMMARY:Crow Sumo\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Men act and caw like crows by the ring\, then children wrestle
+ . Rite\, then sumo 10am. Same date every year or fixed rule\, 2027 not yet
+  printed: check before you go. Source: https://www.kamigamojinja.jp/hitoto
+ se/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-daradara-festival-shiba-daijingu-2027-09-11@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270922
+TRANSP:TRANSPARENT
+SUMMARY:Daradara Festival\, Shiba Daijingu
+LOCATION:Shiba Daijingu\, Tokyo\, Japan
+DESCRIPTION:Eleven days long\, said to be Japan's longest festival\, and k
+ nown for ginger. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://www.shibadaijingu.com/matsuri/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hojoya-fukuoka-hakozaki-hachimangu-2027-09-12@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270919
+TRANSP:TRANSPARENT
+SUMMARY:Hojoya\, Fukuoka (Hakozaki) Hachimangu
+LOCATION:Fukuoka (Hakozaki) Hachimangu\, Fukuoka\, Japan
+DESCRIPTION:Hundreds of stalls for seven days\; in 2027 also the night mik
+ oshi parade. Mikoshi parade 6pm\, Mikoshi return 7pm. Same date every year
+  or fixed rule\, 2027 not yet printed: check before you go. Source: https:
+ //hakozakigu.or.jp/hojoya/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-yabusame-reitaisai-tsurugaoka-hachimangu-2027-09-14@gosyuinmap.gi
+ thub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+TRANSP:TRANSPARENT
+SUMMARY:Yabusame\, Reitaisai\, Tsurugaoka Hachimangu
+LOCATION:Tsurugaoka Hachimangu\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:Mikoshi on the 15th\; riders in hunting dress shoot at targets
+  on the 16th. Same date every year or fixed rule\, 2027 not yet printed: c
+ heck before you go. Source: https://www.hachimangu.or.jp/matsuri/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-iwashimizu-sai-iwashimizu-hachimangu-2027-09-15@gosyuinmap.github
+ .io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:Iwashimizu-sai\, Iwashimizu Hachimangu
+LOCATION:Iwashimizu Hachimangu\, Yawata\, Kyoto\, Japan
+DESCRIPTION:About 500 people escort the gods down the hill at 3 in the mor
+ ning. Procession down 3am\, Fish released 8am. A seat at the rite must be 
+ asked for from mid-August. Same date every year or fixed rule\, 2027 not y
+ et printed: check before you go. Source: https://iwashimizu.or.jp/event/sc
+ hedule_detail.html?m=9
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-moon-viewing-kamigamo-jinja-2027-09-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:Moon viewing\, Kamigamo Jinja
+LOCATION:Kamigamo Jinja\, Kyoto\, Japan
+DESCRIPTION:Dance and drums on the lawn\, with free moon dumplings and clo
+ udy sake. Begins 4:30pm. Same date every year or fixed rule\, 2027 not yet
+  printed: check before you go. Source: https://www.kamigamojinja.jp/hitoto
+ se/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-moon-viewing-sumiyoshi-taisha-2027-09-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:Moon viewing\, Sumiyoshi Taisha
+LOCATION:Sumiyoshi Taisha\, Osaka\, Japan
+DESCRIPTION:Poems are chanted and dances shown on the arched bridge as the
+  moon rises. Begins 6pm. Same date every year or fixed rule\, 2027 not yet
+  printed: check before you go. Source: https://sumiyoshitaisha.net/events/
+ annualevents/09.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-moon-viewing-toshodai-ji-2027-09-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:Moon viewing\, Toshodai-ji
+LOCATION:Toshodai-ji\, Nara\, Japan
+DESCRIPTION:The garden of the founder's hall opens for a moon-viewing rite
+ . Same date every year or fixed rule\, 2027 not yet printed: check before 
+ you go. Source: https://toshodaiji.jp/about_autumn.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-moon-viewing-yasaka-jinja-2027-09-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:Moon viewing\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:Court music\, dance\, koto and drums on the shrine stage\, by 
+ lantern light. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://ja.kyoto.travel/event/single.php?even
+ t_id=7067
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-uneme-matsuri-uneme-jinja-sarusawa-pond-2027-09-15@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:Uneme Matsuri\, Uneme Jinja\, Sarusawa Pond
+LOCATION:Uneme Jinja\, Sarusawa Pond\, Nara\, Japan
+DESCRIPTION:Two music boats circle Sarusawa Pond and set a big flower fan 
+ on the water. Costume parade 5pm\, Rite 6pm\, Music boats 7pm. Same date e
+ very year or fixed rule\, 2027 not yet printed: check before you go. Sourc
+ e: https://narashikanko.or.jp/lsc/upfile/articleDetail/0000/0382/382_1_fil
+ e.pdf
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-jushichiya-dance-todai-ji-2027-09-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+TRANSP:TRANSPARENT
+SUMMARY:Jushichiya dance\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:Lamps around Nigatsu-do and a folk dance anyone may join\, 6:3
+ 0 to 9pm. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.todaiji.or.jp/annual/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mask-parade-goryo-jinja-2027-09-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+TRANSP:TRANSPARENT
+SUMMARY:Mask parade\, Goryo Jinja
+LOCATION:Goryo Jinja\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:A masked parade\, part of the shrine's yearly festival. Same d
+ ate every year or fixed rule\, 2027 not yet printed: check before you go. 
+ Source: https://www.city.kamakura.kanagawa.jp/fuuchi/documents/2-2-1.pdf
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kishiwada-danjiri-kishiwada-around-kishiki-jinja-2027-09-18@gosyu
+ inmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:Kishiwada Danjiri\, Kishiwada\, around Kishiki Jinja
+LOCATION:Kishiwada\, around Kishiki Jinja\, Kishiwada\, Osaka\, Japan
+DESCRIPTION:Carved floats of over 4 tons are pulled at speed round sharp c
+ orners. Same date every year or fixed rule\, 2027 not yet printed: check b
+ efore you go. Source: https://osaka-info.jp/experience/en/osaka/spot/472
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-equinox-sunset-rite-shitennoji-2027-09-20@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:Equinox sunset rite\, Shitennoji
+LOCATION:Shitennoji\, Osaka\, Japan
+DESCRIPTION:At 5:20pm on the 23rd\, prayers as the sun sets beyond the sto
+ ne torii. Source: https://www.shitennoji.or.jp/event/9/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-jinko-shiki-dazaifu-tenmangu-2027-09-21@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270926
+TRANSP:TRANSPARENT
+SUMMARY:Jinko-shiki\, Dazaifu Tenmangu
+LOCATION:Dazaifu Tenmangu\, Dazaifu\, Fukuoka\, Japan
+DESCRIPTION:A mikoshi procession in Heian-style dress\; a thousand lights 
+ on the 25th\, 8pm. Same date every year or fixed rule\, 2027 not yet print
+ ed: check before you go. Source: https://www.dazaifutenmangu.or.jp/omatsur
+ i/jinkousiki
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-seimei-matsuri-seimei-jinja-2027-09-22@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+TRANSP:TRANSPARENT
+SUMMARY:Seimei Matsuri\, Seimei Jinja
+LOCATION:Seimei Jinja\, Kyoto\, Japan
+DESCRIPTION:Lanterns and a hot-water dance on the eve\, a parade of 500 th
+ e next day. Same date every year or fixed rule\, 2027 not yet printed: che
+ ck before you go. Source: https://ja.kyoto.travel/event/single.php?event_i
+ d=2403
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-zuiki-festival-kitano-tenmangu-2027-10-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271006
+TRANSP:TRANSPARENT
+SUMMARY:Zuiki Festival\, Kitano Tenmangu
+LOCATION:Kitano Tenmangu\, Kyoto\, Japan
+DESCRIPTION:A portable shrine decorated with vegetables is on show\; proce
+ ssions Oct 1 and 4. Same date every year or fixed rule\, 2027 not yet prin
+ ted: check before you go. Source: https://kitanotenmangu.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-secret-statue-opens-todai-ji-2027-10-05@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+TRANSP:TRANSPARENT
+SUMMARY:Secret statue opens\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:A hidden statue of the god Hachiman from 1201 is shown on this
+  one day. Same date every year or fixed rule\, 2027 not yet printed: check
+  before you go. Source: https://www.todaiji.or.jp/annual/hibutsu/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nagasaki-kunchi-suwa-jinja-nagasaki-2027-10-07@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271010
+TRANSP:TRANSPARENT
+SUMMARY:Nagasaki Kunchi\, Suwa Jinja Nagasaki
+LOCATION:Suwa Jinja Nagasaki\, Nagasaki\, Japan
+DESCRIPTION:Town districts offer dances and ship pieces at the festival of
+  Suwa Shrine. Same date every year or fixed rule\, 2027 not yet printed: c
+ heck before you go. Source: https://nagasaki-kunchi.com/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-takayama-festival-sakurayama-hachimangu-2027-10-09@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:Takayama Festival\, Sakurayama Hachimangu
+LOCATION:Sakurayama Hachimangu\, Takayama\, Gifu\, Japan
+DESCRIPTION:Decorated floats on show\; on the night of Oct 9 they go round
+  with lanterns. Same date every year or fixed rule\, 2027 not yet printed:
+  check before you go. Source: https://www.kankou-gifu.jp/event/detail_1074
+ .html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-oeshiki-lanterns-ikegami-honmon-ji-2027-10-11@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271014
+TRANSP:TRANSPARENT
+SUMMARY:Oeshiki lanterns\, Ikegami Honmon-ji
+LOCATION:Ikegami Honmon-ji\, Tokyo\, Japan
+DESCRIPTION:On Oct 12 from 6pm about 3\,000 people walk to the temple with
+  lanterns. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://honmonji.jp/outline/gyoji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nada-fighting-fest-matsubara-hachiman-shrine-2027-10-14@gosyuinma
+ p.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271016
+TRANSP:TRANSPARENT
+SUMMARY:Nada Fighting Fest\, Matsubara Hachiman Shrine
+LOCATION:Matsubara Hachiman Shrine\, Himeji\, Hyogo\, Japan
+DESCRIPTION:Three portable shrines are crashed together\, and seven decora
+ ted floats join in. Same date every year or fixed rule\, 2027 not yet prin
+ ted: check before you go. Source: https://www.nadamatsuri.jp/index.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-blue-dragon-parade-kiyomizu-dera-2027-10-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+TRANSP:TRANSPARENT
+SUMMARY:Blue Dragon parade\, Kiyomizu-dera
+LOCATION:Kiyomizu-dera\, Kyoto\, Japan
+DESCRIPTION:An 18 m blue dragon parades through the temple and its temple 
+ town from 2pm. Source: https://www.kiyomizudera.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kawagoe-festival-kawagoe-hikawa-jinja-2027-10-16@gosyuinmap.githu
+ b.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:Kawagoe Festival\, Kawagoe Hikawa Jinja
+LOCATION:Kawagoe Hikawa Jinja\, Kawagoe\, Saitama\, Japan
+DESCRIPTION:Floats carry dolls and musicians\, in a town known for its old
+  storehouses. Same date every year or fixed rule\, 2027 not yet printed: c
+ heck before you go. Source: https://www.kawagoematsuri.jp/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-samurai-procession-toshogu-nikko-2027-10-16@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:Samurai procession\, Toshogu (Nikko)
+LOCATION:Toshogu (Nikko)\, Nikko\, Tochigi\, Japan
+DESCRIPTION:Horseback archery on Oct 16\, a parade in samurai dress on Oct
+  17 at 11am. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://www.nikko-kankou.org/event/506
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-zoshigaya-oeshiki-kishimojin-do-zoshigaya-2027-10-16@gosyuinmap.g
+ ithub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271019
+TRANSP:TRANSPARENT
+SUMMARY:Zoshigaya Oeshiki\, Kishimojin-do (Zoshigaya)
+LOCATION:Kishimojin-do (Zoshigaya)\, Tokyo\, Japan
+DESCRIPTION:Lantern processions in Zoshigaya on the nights of Oct 16 to 18
+ . Same date every year or fixed rule\, 2027 not yet printed: check before 
+ you go. Source: https://www.homyoji.or.jp/kishimojin/union/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-golden-dragon-dance-senso-ji-2027-10-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+TRANSP:TRANSPARENT
+SUMMARY:Golden Dragon Dance\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:Chrysanthemum service and the Golden Dragon Dance at Asakusa. 
+ Same date every year or fixed rule\, 2027 not yet printed: check before yo
+ u go. Source: https://www.senso-ji.jp/annual_event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-jidai-matsuri-heian-jingu-2027-10-22@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+TRANSP:TRANSPARENT
+SUMMARY:Jidai Matsuri\, Heian Jingu
+LOCATION:Heian Jingu\, Kyoto\, Japan
+DESCRIPTION:About 2\,000 people in historical dress leave the Imperial Pal
+ ace Park at noon. Same date every year or fixed rule\, 2027 not yet printe
+ d: check before you go. Source: https://www.heianjingu.or.jp/ritual/jidaim
+ atsuri/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kurama-fire-festival-yuki-shrine-2027-10-22@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+TRANSP:TRANSPARENT
+SUMMARY:Kurama Fire Festival\, Yuki Shrine
+LOCATION:Yuki Shrine\, Kyoto\, Japan
+DESCRIPTION:From 6pm fires are lit in Kurama and people carry torches\, sm
+ all and large. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: http://www.yukijinjya.jp/about/index.html?id=
+ about05
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tori-no-ichi-1-of-3-hanazono-jinja-2027-11-01@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271103
+TRANSP:TRANSPARENT
+SUMMARY:Tori-no-ichi 1 of 3\, Hanazono Jinja
+LOCATION:Hanazono Jinja\, Tokyo\, Japan
+DESCRIPTION:Rooster festival of this Shinjuku shrine: the eve\, then the m
+ ain day. Source: http://hanazono-jinja.or.jp/ceremony/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-chrysanthemum-show-yushima-tenmangu-2027-11-01@gosyuinmap.github.
+ io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271124
+TRANSP:TRANSPARENT
+SUMMARY:Chrysanthemum Show\, Yushima Tenmangu
+LOCATION:Yushima Tenmangu\, Tokyo\, Japan
+DESCRIPTION:Trained chrysanthemums and dolls dressed in flowers fill the s
+ hrine grounds. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://www.city.bunkyo.lg.jp/bunka/kanko/eve
+ nt/matsuri/kiku.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-chrysanthemum-fest-yahiko-jinja-2027-11-01@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271125
+TRANSP:TRANSPARENT
+SUMMARY:Chrysanthemum Fest\, Yahiko Jinja
+LOCATION:Yahiko Jinja\, Yahiko\, Niigata\, Japan
+DESCRIPTION:The chrysanthemum festival of the shrine\, held from Nov 1 to 
+ 24. Same date every year or fixed rule\, 2027 not yet printed: check befor
+ e you go. Source: https://www.yahiko-jinjya.or.jp/event/index.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tori-no-ichi-1-of-3-otori-jinja-asakusa-2027-11-02@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+TRANSP:TRANSPARENT
+SUMMARY:Tori-no-ichi 1 of 3\, Otori Jinja Asakusa
+LOCATION:Otori Jinja Asakusa\, Tokyo\, Japan
+DESCRIPTION:First Rooster Day market: lucky rakes sold for 24 hours from m
+ idnight. Source: https://otorisama.or.jp/kotoshi.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-autumn-festival-meiji-jingu-2027-11-02@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:Autumn Festival\, Meiji Jingu
+LOCATION:Meiji Jingu\, Tokyo\, Japan
+DESCRIPTION:Main rites at 10am for the birthday of Emperor Meiji\, with an
+  imperial envoy. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://www.meijijingu.or.jp/en/whattosee/r
+ ites/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-karatsu-kunchi-karatsu-shrine-2027-11-02@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+TRANSP:TRANSPARENT
+SUMMARY:Karatsu Kunchi\, Karatsu Shrine
+LOCATION:Karatsu Shrine\, Karatsu\, Saga\, Japan
+DESCRIPTION:Fourteen floats: evening parade with lanterns Nov 2\, to the b
+ each on Nov 3. Same date every year or fixed rule\, 2027 not yet printed: 
+ check before you go. Source: https://www.karatsu-kankou.jp/feature/karatsu
+ kunchi/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-court-dance-offering-yasaka-jinja-2027-11-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:Court dance offering\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:Court dances in front of the dance stage from noon\; anyone ma
+ y watch. Same date every year or fixed rule\, 2027 not yet printed: check 
+ before you go. Source: https://www.yasaka-jinja.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-court-music-kasuga-taisha-2027-11-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:Court music\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Gagaku court music at Kasuga Taisha from 1pm. Same date every 
+ year or fixed rule\, 2027 not yet printed: check before you go. Source: ht
+ tps://www.kasugataisha.or.jp/calendar/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kemari-ball-game-tanzan-jinja-2027-11-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:Kemari ball game\, Tanzan Jinja
+LOCATION:Tanzan Jinja\, Sakurai\, Nara\, Japan
+DESCRIPTION:Players in kemari dress offer the ball game to the shrine from
+  11am. Same date every year or fixed rule\, 2027 not yet printed: check be
+ fore you go. Source: https://www.tanzan.or.jp/gyouji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-white-heron-dance-senso-ji-2027-11-03@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:White Heron Dance\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:Dancers in white heron costume parade with musicians through S
+ enso-ji. Same date every year or fixed rule\, 2027 not yet printed: check 
+ before you go. Source: https://www.senso-ji.jp/annual_event/23.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hidden-buddha-shown-shinnyo-do-2027-11-05@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271116
+TRANSP:TRANSPARENT
+SUMMARY:Hidden Buddha shown\, Shinnyo-do
+LOCATION:Shinnyo-do\, Kyoto\, Japan
+DESCRIPTION:The main Buddha is shown\; on Nov 15 you may go close to it fr
+ om 9am. Same date every year or fixed rule\, 2027 not yet printed: check b
+ efore you go. Source: https://shin-nyo-do.jp/info/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-welcoming-the-gods-izumo-taisha-2027-11-07@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271115
+TRANSP:TRANSPARENT
+SUMMARY:Welcoming the gods\, Izumo Taisha
+LOCATION:Izumo Taisha\, Izumo\, Shimane\, Japan
+DESCRIPTION:Rite to welcome the gods on Nov 7 at 7pm\; farewell rite on No
+ v 14 at 4pm. Source: https://izumooyashiro.or.jp/saiten-gyouzi/plans_r9
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-great-fire-rite-fushimi-inari-taisha-2027-11-08@gosyuinmap.github
+ .io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+TRANSP:TRANSPARENT
+SUMMARY:Great fire rite\, Fushimi Inari Taisha
+LOCATION:Fushimi Inari Taisha\, Kyoto\, Japan
+DESCRIPTION:Over 100\,000 prayer sticks burn after the 1pm rite\; sacred d
+ ance at 6pm. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://inari.jp/rite/?month=11%E6%9C%88
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tori-no-ichi-2-of-3-hanazono-jinja-2027-11-13@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271115
+TRANSP:TRANSPARENT
+SUMMARY:Tori-no-ichi 2 of 3\, Hanazono Jinja
+LOCATION:Hanazono Jinja\, Tokyo\, Japan
+DESCRIPTION:Rooster festival of this Shinjuku shrine: the eve\, then the m
+ ain day. Source: http://hanazono-jinja.or.jp/ceremony/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-arashiyama-boats-arashiyama-togetsukyo-bridge-2027-11-14@gosyuinm
+ ap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+TRANSP:TRANSPARENT
+SUMMARY:Arashiyama boats\, Arashiyama\, Togetsukyo Bridge
+LOCATION:Arashiyama\, Togetsukyo Bridge\, Kyoto\, Japan
+DESCRIPTION:Boat parties of Heian nobles are replayed on the river\, with 
+ music and dance. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://ja.kyoto.travel/event/single.php?ev
+ ent_id=4066
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tori-no-ichi-2-of-3-otori-jinja-asakusa-2027-11-14@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+TRANSP:TRANSPARENT
+SUMMARY:Tori-no-ichi 2 of 3\, Otori Jinja Asakusa
+LOCATION:Otori Jinja Asakusa\, Tokyo\, Japan
+DESCRIPTION:Second Rooster Day market: lucky rakes sold for 24 hours from 
+ midnight. Source: https://otorisama.or.jp/kotoshi.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-outdoor-fire-rite-daisho-in-2027-11-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+TRANSP:TRANSPARENT
+SUMMARY:Outdoor fire rite\, Daisho-in
+LOCATION:Daisho-in\, Miyajima\, Hiroshima\, Japan
+DESCRIPTION:Autumn festival of the temple with an outdoor fire rite from 1
+ 1am. Source: https://daisho-in.com/annual_events.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-maple-light-up-daisho-in-2027-11-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271129
+TRANSP:TRANSPARENT
+SUMMARY:Maple light-up\, Daisho-in
+LOCATION:Daisho-in\, Miyajima\, Hiroshima\, Japan
+DESCRIPTION:The maples of this temple on Miyajima are lit in the evening. 
+ Source: https://daisho-in.com/annual_events.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-autumn-night-opening-kiyomizu-dera-2027-11-20@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271206
+TRANSP:TRANSPARENT
+SUMMARY:Autumn night opening\, Kiyomizu-dera
+LOCATION:Kiyomizu-dera\, Kyoto\, Japan
+DESCRIPTION:Evening opening in the maple season\; last entry 9pm\, gate cl
+ oses 9:30pm. Source: https://www.kiyomizudera.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-shinno-festival-sukunahikona-jinja-2027-11-22@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271124
+TRANSP:TRANSPARENT
+SUMMARY:Shinno Festival\, Sukunahikona Jinja
+LOCATION:Sukunahikona Jinja\, Osaka\, Japan
+DESCRIPTION:Paper tigers on bamboo are sold as charms for good health\, fr
+ om 10am. Same date every year or fixed rule\, 2027 not yet printed: check 
+ before you go. Source: https://www.sinnosan.jp/news/2614
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tori-no-ichi-3-of-3-hanazono-jinja-2027-11-25@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271127
+TRANSP:TRANSPARENT
+SUMMARY:Tori-no-ichi 3 of 3\, Hanazono Jinja
+LOCATION:Hanazono Jinja\, Tokyo\, Japan
+DESCRIPTION:Rooster festival of this Shinjuku shrine: the eve\, then the m
+ ain day. Source: http://hanazono-jinja.or.jp/ceremony/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-tori-no-ichi-3-of-3-otori-jinja-asakusa-2027-11-26@gosyuinmap.git
+ hub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+TRANSP:TRANSPARENT
+SUMMARY:Tori-no-ichi 3 of 3\, Otori Jinja Asakusa
+LOCATION:Otori Jinja Asakusa\, Tokyo\, Japan
+DESCRIPTION:Third Rooster Day market: lucky rakes sold for 24 hours from m
+ idnight. Source: https://otorisama.or.jp/kotoshi.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-chichibu-night-fest-chichibu-jinja-2027-12-03@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+TRANSP:TRANSPARENT
+SUMMARY:Chichibu Night Fest\, Chichibu Jinja
+LOCATION:Chichibu Jinja\, Chichibu\, Saitama\, Japan
+DESCRIPTION:Six floats follow the portable shrine from about 5:30pm\; ther
+ e are fireworks. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://www.chichibu-jinja.or.jp/saiten/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-hot-radish-prayer-daihoon-ji-senbon-shakado-2027-12-07@gosyuinmap
+ .github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271209
+TRANSP:TRANSPARENT
+SUMMARY:Hot radish prayer\, Daihoon-ji (Senbon Shakado)
+LOCATION:Daihoon-ji (Senbon Shakado)\, Kyoto\, Japan
+DESCRIPTION:Eat hot stewed radish\, blessed with Sanskrit letters\, agains
+ t illness. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://ja.kyoto.travel/event/single.php?event_id
+ =3813
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-ohitaki-fire-rite-yutoku-inari-jinja-2027-12-08@gosyuinmap.github
+ .io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+TRANSP:TRANSPARENT
+SUMMARY:Ohitaki fire rite\, Yutoku Inari Jinja
+LOCATION:Yutoku Inari Jinja\, Kashima\, Saga\, Japan
+DESCRIPTION:Night fire rite of the autumn festival\; in 2026 it began at 8
+ pm. Same date every year or fixed rule\, 2027 not yet printed: check befor
+ e you go. Source: https://www.yutokusan.jp/event/annual/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dancing-prayer-rokuharamitsu-ji-2027-12-13@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271231
+TRANSP:TRANSPARENT
+SUMMARY:Dancing prayer\, Rokuharamitsu-ji
+LOCATION:Rokuharamitsu-ji\, Kyoto\, Japan
+DESCRIPTION:A dancing prayer against plague\, said to have been started by
+  the monk Kuya. Same date every year or fixed rule\, 2027 not yet printed:
+  check before you go. Source: https://rokuhara.or.jp/event
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-47-ronin-memorial-sengaku-ji-2027-12-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+TRANSP:TRANSPARENT
+SUMMARY:47 Ronin memorial\, Sengaku-ji
+LOCATION:Sengaku-ji\, Tokyo\, Japan
+DESCRIPTION:Festival for the 47 ronin\, with stalls and a parade in samura
+ i dress. Same date every year or fixed rule\, 2027 not yet printed: check 
+ before you go. Source: https://www.japan.travel/en/spot/372/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-47-ronin-parade-ako-castle-town-2027-12-14@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+TRANSP:TRANSPARENT
+SUMMARY:47 Ronin parade\, Ako (castle town)
+LOCATION:Ako (castle town)\, Ako\, Hyogo\, Japan
+DESCRIPTION:Parades in Ako tell the story of the 47 ronin\; there are stal
+ ls too. Same date every year or fixed rule\, 2027 not yet printed: check b
+ efore you go. Source: https://www.city.ako.lg.jp/kensetsu/kankou/gishisai.
+ html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-wakamiya-onmatsuri-kasuga-taisha-2027-12-15@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271219
+TRANSP:TRANSPARENT
+SUMMARY:Wakamiya Onmatsuri\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Costume procession Dec 17 at noon\; rite at the resting place 
+ from 2:30pm. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://onmatsuri.kasugataisha.or.jp/owatarishi
+ ki/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dance-by-firelight-tsurugaoka-hachimangu-2027-12-16@gosyuinmap.gi
+ thub.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+TRANSP:TRANSPARENT
+SUMMARY:Dance by firelight\, Tsurugaoka Hachimangu
+LOCATION:Tsurugaoka Hachimangu\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:After a 5pm rite\, sacred dances 800 years old are performed b
+ y bonfire light. Same date every year or fixed rule\, 2027 not yet printed
+ : check before you go. Source: https://www.hachimangu.or.jp/matsuri/index.
+ html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-founder-statue-shown-todai-ji-2027-12-16@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+TRANSP:TRANSPARENT
+SUMMARY:Founder statue shown\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:The hidden statue of the founder Roben is shown on this one da
+ y. Same date every year or fixed rule\, 2027 not yet printed: check before
+  you go. Source: https://www.todaiji.or.jp/annual/hibutsu/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-battledore-fair-senso-ji-2027-12-17@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271220
+TRANSP:TRANSPARENT
+SUMMARY:Battledore Fair\, Senso-ji
+LOCATION:Senso-ji\, Tokyo\, Japan
+DESCRIPTION:Dozens of stalls sell hagoita paddles\; buyers get a hand-clap
+  cheer. Same date every year or fixed rule\, 2027 not yet printed: check b
+ efore you go. Source: https://www.senso-ji.jp/annual_event/21.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-touch-the-kannon-hasedera-2027-12-18@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+TRANSP:TRANSPARENT
+SUMMARY:Touch the Kannon\, Hasedera
+LOCATION:Hasedera\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:Once a year visitors may enter the inner hall and touch the fe
+ et of the Kannon. Same date every year or fixed rule\, 2027 not yet printe
+ d: check before you go. Source: https://www.hasedera.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-laughing-rite-hiraoka-jinja-2027-12-19@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+TRANSP:TRANSPARENT
+SUMMARY:Laughing rite\, Hiraoka Jinja
+LOCATION:Hiraoka Jinja\, Higashiosaka\, Osaka\, Japan
+DESCRIPTION:At the rope-hanging rite\, people laugh together about the pas
+ t year. Same date every year or fixed rule\, 2027 not yet printed: check b
+ efore you go. Source: https://hiraoka-jinja.org/special/owarai-shinji.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-last-kobo-market-to-ji-2027-12-21@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+TRANSP:TRANSPARENT
+SUMMARY:Last Kobo Market\, To-ji
+LOCATION:To-ji\, Kyoto\, Japan
+DESCRIPTION:The last market of the year: close to 1\,000 stalls in the tem
+ ple grounds. Service in the Miedo 10am. Same date every year or fixed rule
+ \, 2027 not yet printed: check before you go. Source: https://toji.or.jp/m
+ ieku/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-last-tenjin-market-kitano-tenmangu-2027-12-25@gosyuinmap.github.i
+ o
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+TRANSP:TRANSPARENT
+SUMMARY:Last Tenjin Market\, Kitano Tenmangu
+LOCATION:Kitano Tenmangu\, Kyoto\, Japan
+DESCRIPTION:The last Tenjin market of the year\, with stalls and lanterns 
+ lit after sunset. Same date every year or fixed rule\, 2027 not yet printe
+ d: check before you go. Source: https://kitanotenmangu.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-new-year-bells-todai-ji-2027-12-31@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280102
+TRANSP:TRANSPARENT
+SUMMARY:New Year bells\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:A little over 800 people can help ring the bell\; tickets from
+  about 10:30pm. Same date every year or fixed rule\, 2027 not yet printed:
+  check before you go. Source: https://www.todaiji.or.jp/annual/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sacred-fire-for-home-yasaka-jinja-2027-12-31@gosyuinmap.github.io
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280102
+TRANSP:TRANSPARENT
+SUMMARY:Sacred fire for home\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:Light a rope at the sacred lanterns from about 7:30pm until ea
+ rly morning. Same date every year or fixed rule\, 2027 not yet printed: ch
+ eck before you go. Source: https://www.yasaka-jinja.or.jp/event/shougatsu/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+END:VCALENDAR
