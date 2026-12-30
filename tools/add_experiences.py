@@ -76,7 +76,7 @@ def block(name, region, slug, partner_id):
         f'  <section class="experiences" aria-labelledby="experiences">\n'
         f'    <h2 id="experiences">Book nearby experiences</h2>\n'
         f"    <p>Visiting {html.escape(name)}? Guided walks, tea ceremonies, kimono rental and day trips around {r} can be booked on GetYourGuide.</p>\n"
-        f'    <a class="experiences-link" data-td-button="place_experiences" href="{href}" rel="sponsored noopener" target="_blank">See experiences around {r}</a>\n'
+        f'    <a class="experiences-link" data-td-button="place_experiences" href="{href}" rel="sponsored noopener" target="_blank">See experiences nearby</a>\n'
         f'    <p class="fine">Affiliate link. If you book through it, GosyuinMap earns a commission from GetYourGuide; the price you pay is the same. No shrine, temple or tour company pays to be listed here.</p>\n'
         f"  </section>\n"
         f"{END}\n"
