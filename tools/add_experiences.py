@@ -70,13 +70,22 @@ def link(region, slug, partner_id):
 
 def block(name, region, slug, partner_id):
     r = html.escape(region)
+    n = html.escape(name)
     href = html.escape(link(region, slug, partner_id))
+    if location(region, slug) == JAPAN:
+        heading = "Book experiences in Japan"
+        text = f"Visiting {n}? This link opens tours and activities across Japan on GetYourGuide."
+        button = "See experiences in Japan"
+    else:
+        heading = "Book nearby experiences"
+        text = f"Visiting {n}? Tours and activities around {r} can be booked on GetYourGuide."
+        button = "See experiences nearby"
     return (
         f"{START}\n"
         f'  <section class="experiences" aria-labelledby="experiences">\n'
-        f'    <h2 id="experiences">Book nearby experiences</h2>\n'
-        f"    <p>Visiting {html.escape(name)}? Guided walks, tea ceremonies, kimono rental and day trips around {r} can be booked on GetYourGuide.</p>\n"
-        f'    <a class="experiences-link" data-td-button="place_experiences" href="{href}" rel="sponsored noopener" target="_blank">See experiences nearby</a>\n'
+        f'    <h2 id="experiences">{heading}</h2>\n'
+        f"    <p>{text}</p>\n"
+        f'    <a class="experiences-link" data-td-button="place_experiences" href="{href}" rel="sponsored noopener" target="_blank">{button}</a>\n'
         f'    <p class="fine">Affiliate link. If you book through it, GosyuinMap earns a commission from GetYourGuide; the price you pay is the same. No shrine, temple or tour company pays to be listed here.</p>\n'
         f"  </section>\n"
         f"{END}\n"
