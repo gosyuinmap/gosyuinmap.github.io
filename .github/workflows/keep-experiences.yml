@@ -1,0 +1,54 @@
+# Puts the "Book nearby experiences" box back on every place page
+# whenever place pages change on main, for example after the Mac
+# regenerates them. The box is made by tools/add_experiences.py,
+# which replaces an existing box and adds a missing one, so running
+# it again changes nothing when every page already has it.
+name: Keep experiences box
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "places/**.html"
+      - "tools/add_experiences.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: keep-experiences
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Add the box where it is missing
+        run: python3 tools/add_experiences.py --partner-id PECMKMP
+
+      - name: Commit and push if anything changed
+        id: commit
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Every place page already has the box."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add places
+          git commit -m "Restore experiences box on place pages"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # A push made with GITHUB_TOKEN may not start a Pages build by
+      # itself, so ask for one.
+      - name: Rebuild the site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
