@@ -9,6 +9,8 @@
 //   web.appstore_click  an App Store link pressed: page, button, source.
 //   web.android_tester_click  the Android tester group link pressed: page,
 //                       button, the arrival ct, source.
+//   web.experience_click  a GetYourGuide (affiliate) link pressed: page,
+//                       button, the arrival ct, source.
 //
 // source is where the visit came from. It is on every signal and never empty,
 // so no visit is left as plain "direct":
@@ -227,8 +229,18 @@ function isAndroidTest(a) {
   try { const u = new URL(a.href); return u.hostname === "groups.google.com" || (u.hostname === "play.google.com" && (u.pathname.startsWith("/apps/testing/") || u.searchParams.get("id") === "com.takumiyasuda.gosyuinmap")); } catch (e) { return false; }
 }
 
+function isExperience(a) {
+  try { return new URL(a.href).hostname === "www.getyourguide.com"; } catch (e) { return false; }
+}
+
 document.addEventListener("click", (event) => {
   const a = event.target.closest && event.target.closest("a[href]");
+  if (a && isExperience(a)) {
+    const payload = { path: pagePath(), button: buttonName(a), source };
+    if (arrivalCt) payload.ct = arrivalCt;
+    send("web.experience_click", payload);
+    return;
+  }
   if (a && isAndroidTest(a)) {
     const payload = { path: pagePath(), button: buttonName(a), source };
     if (arrivalCt) payload.ct = arrivalCt;

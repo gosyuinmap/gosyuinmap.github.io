@@ -32,3 +32,8 @@
 .place-stamp .store-badge { margin-top: 6px; height: 44px; padding: 0 14px 0 10px; }
 .place-stamp .store-badge b { font-size: 18px; }
 .place-stamp .store-badge small { font-size: 10px; }
+.experiences { margin: 28px 0; padding: 16px 18px; background: var(--paper-raised); border: 1px solid var(--line); border-radius: 14px; }
+.experiences h2 { margin-top: 0; }
+.experiences-link { display: inline-block; margin: 4px 0 2px; padding: 10px 16px; border-radius: 999px; background: var(--shu); color: var(--shu-ink); text-decoration: none; font-weight: 600; }
+.experiences-link:hover { filter: brightness(1.05); }
+.experiences .fine { margin-bottom: 0; font-size: 14px; color: var(--ink-soft); }
