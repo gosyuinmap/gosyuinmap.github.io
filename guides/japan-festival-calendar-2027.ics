@@ -7,7 +7,7 @@ X-WR-CALNAME:Japan shrine and temple festivals 2027
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:2027-daruma-market-kitain-2027-01-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tamaseseri-fukuoka-hakozaki-hachimangu-2027-01-03@gosyuinmap.gith
  ub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-archery-against-evil-tsurugaoka-hachimangu-2027-01-05@gosyuinmap.
  github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -49,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-bugaku-by-firelight-kamigamo-jinja-2027-01-05@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-edo-ladder-stunt-show-nishiarai-daishi-2027-01-06@gosyuinmap.gith
  ub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
@@ -77,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-all-night-daruma-market-shorinzan-daruma-ji-2027-01-06@gosyuinmap
  .github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -91,7 +91,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-daikon-festival-matsuchiyama-shoden-2027-01-07@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -105,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-usokae-and-onisube-dazaifu-tenmangu-2027-01-07@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -119,7 +119,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-white-horse-rite-kamigamo-jinja-2027-01-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -131,7 +131,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-white-horse-run-sumiyoshi-taisha-2027-01-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
@@ -145,7 +145,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-toka-ebisu-imamiya-ebisu-jinja-2027-01-09@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -157,7 +157,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-toka-ebisu-nishinomiya-jinja-2027-01-09@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -171,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-first-konpira-festival-toranomon-kotohiragu-2027-01-10@gosyuinmap
  .github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 TRANSP:TRANSPARENT
@@ -184,7 +184,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-first-bugaku-dance-kasuga-taisha-2027-01-11@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -198,7 +198,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-karuta-festival-omi-jingu-2027-01-11@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -211,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-winter-sea-purification-aoshima-jinja-2027-01-11@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -223,7 +223,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-dontosai-osaki-hachimangu-2027-01-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
@@ -237,7 +237,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-doya-doya-shitennoji-2027-01-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
@@ -249,7 +249,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hino-naked-dance-hokai-ji-hino-2027-01-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
@@ -261,7 +261,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-black-buddha-shown-zojo-ji-2027-01-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -275,7 +275,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hadaka-mairi-morioka-hachimangu-2027-01-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -288,7 +288,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-daikoku-festival-kanda-myojin-2027-01-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -301,7 +301,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-giant-tea-bowls-saidai-ji-2027-01-16@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
@@ -313,7 +313,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-archery-contest-sanjusangendo-2027-01-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-giant-rope-pulling-namba-yasaka-jinja-2027-01-17@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -340,7 +340,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-demon-dance-engyoji-2027-01-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -354,7 +354,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-torch-demons-at-night-senso-ji-2027-01-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -368,7 +368,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-first-kobo-market-to-ji-2027-01-21@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 TRANSP:TRANSPARENT
@@ -381,7 +381,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-wakakusa-yamayaki-kasuga-taisha-2027-01-23@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
@@ -393,7 +393,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hatsu-tenjin-osaka-tenmangu-2027-01-24@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270126
 TRANSP:TRANSPARENT
@@ -405,7 +405,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-usokae-kameido-tenjin-sha-2027-01-24@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270126
 TRANSP:TRANSPARENT
@@ -418,7 +418,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hatsu-tenjin-kitano-tenmangu-2027-01-25@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 TRANSP:TRANSPARENT
@@ -431,7 +431,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-setsubun-festival-yoshida-jinja-2027-02-02@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270205
 TRANSP:TRANSPARENT
@@ -444,7 +444,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-setsubun-senso-ji-2027-02-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -457,7 +457,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-setsubun-naritasan-shinshoji-2027-02-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -469,7 +469,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-setsubun-mantoro-kasuga-taisha-2027-02-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -482,7 +482,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-lunar-new-year-yokohama-kanteibyo-2027-02-05@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 TRANSP:TRANSPARENT
@@ -496,7 +496,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-dolls-on-118-steps-susanoo-shrine-inatori-2027-02-06@gosyuinmap.g
  ithub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -509,7 +509,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hatsuuma-fushimi-inari-taisha-2027-02-08@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 TRANSP:TRANSPARENT
@@ -521,7 +521,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-needle-memorial-senso-ji-2027-02-08@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 TRANSP:TRANSPARENT
@@ -534,7 +534,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-nara-rurie-kasuga-taisha-2027-02-08@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -546,7 +546,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-mito-ume-matsuri-tokiwa-jinja-2027-02-11@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270323
 TRANSP:TRANSPARENT
@@ -559,7 +559,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-weeping-plum-and-camellia-festival-jonan-gu-2027-02-18@gosyuinmap
  .github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270323
 TRANSP:TRANSPARENT
@@ -571,7 +571,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-big-hina-festival-tomisaki-shrine-2027-02-20@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -583,7 +583,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-baika-sai-kitano-tenmangu-2027-02-25@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 TRANSP:TRANSPARENT
@@ -596,7 +596,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-shuni-e-omizutori-todai-ji-2027-03-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -609,7 +609,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-giant-nirvana-scroll-shinnyo-do-2027-03-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -622,7 +622,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-omizu-okuri-wakasa-jingu-ji-2027-03-02@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
@@ -637,7 +637,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-dolls-set-out-to-sea-awashima-shrine-kada-2027-03-03@gosyuinmap.g
  ithub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -650,7 +650,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-floating-dolls-shimogamo-jinja-2027-03-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -663,7 +663,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-free-peach-day-sanjusangendo-2027-03-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -677,7 +677,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-peach-blossom-rite-kamigamo-jinja-2027-03-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -691,7 +691,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-daruma-market-jindai-ji-2027-03-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270305
 TRANSP:TRANSPARENT
@@ -705,7 +705,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-urasa-naked-festival-fuko-ji-urasa-bishamondo-2027-03-05@gosyuinm
  ap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -719,7 +719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-kyokusui-no-utage-dazaifu-tenmangu-2027-03-07@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -733,7 +733,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-nagatoro-fire-rite-nagatoro-fudo-ji-2027-03-07@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -746,7 +746,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hote-festival-shiogama-jinja-2027-03-10@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 TRANSP:TRANSPARENT
@@ -760,7 +760,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-saito-sai-parade-kashima-jingu-2027-03-13@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -775,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-sagicho-festival-himure-hachimangu-2027-03-13@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -788,7 +788,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-korin-in-opens-daitoku-ji-2027-03-13@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
@@ -800,7 +800,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-fire-walking-takao-san-yakuo-in-2027-03-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -812,7 +812,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-oagata-honen-sai-oagata-shrine-2027-03-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -825,7 +825,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-nirvana-rite-tofuku-ji-2027-03-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270317
 TRANSP:TRANSPARENT
@@ -838,7 +838,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-nirvana-scroll-16-m-sennyu-ji-2027-03-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270317
 TRANSP:TRANSPARENT
@@ -852,7 +852,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-blue-dragon-parade-kiyomizu-dera-2027-03-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -866,7 +866,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-otaimatsu-fire-seiryo-ji-saga-shakado-2027-03-15@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -880,7 +880,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-rice-planting-dance-kasuga-taisha-2027-03-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -893,7 +893,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-tagata-honen-sai-tagata-shrine-2027-03-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -906,7 +906,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hatsuuma-festival-takekoma-shrine-2027-03-16@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270323
 TRANSP:TRANSPARENT
@@ -920,7 +920,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-golden-dragon-dance-senso-ji-2027-03-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 TRANSP:TRANSPARENT
@@ -934,7 +934,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-mieku-festival-kawasaki-daishi-2027-03-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
@@ -947,7 +947,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-spring-equinox-week-shitennoji-2027-03-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
@@ -960,7 +960,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-eleven-faced-kannon-hokke-ji-2027-03-20@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270408
 TRANSP:TRANSPARENT
@@ -973,7 +973,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-shomieku-koyasan-okunoin-2027-03-21@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -987,7 +987,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-prince-shotoku-rite-horyu-ji-2027-03-22@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
@@ -1001,7 +1001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-yellow-dumpling-days-domyoji-tenmangu-2027-03-24@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270327
 TRANSP:TRANSPARENT
@@ -1015,7 +1015,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hana-eshiki-yakushi-ji-2027-03-25@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -1029,7 +1029,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-zao-gongen-on-view-kinpusen-ji-2027-03-26@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270506
 TRANSP:TRANSPARENT
@@ -1041,7 +1041,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-nobunaga-s-temple-daitoku-ji-2027-03-27@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270506
 TRANSP:TRANSPARENT
@@ -1054,7 +1054,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hanezu-odori-zuishin-in-2027-03-28@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 TRANSP:TRANSPARENT
@@ -1066,8 +1066,22 @@ DESCRIPTION:Usually the last Sunday of March\; local girls dance the Komac
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-buddha-s-birthday-week-kawasaki-daishi-2027-04-01@gosyuinmap.gith
+ ub.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:Buddha's birthday week\, Kawasaki Daishi
+LOCATION:Kawasaki Daishi\, Kawasaki\, Kanagawa\, Japan
+DESCRIPTION:Sweet tea is poured over a small Buddha in a hall of flowers\,
+  and there is tea to drink. Source: https://www.kawasakidaishi.com/event/a
+ pr/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-azalea-festival-nezu-jinja-2027-04-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270501
 TRANSP:TRANSPARENT
@@ -1080,7 +1094,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-forced-rice-rite-rinno-ji-2027-04-02@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 TRANSP:TRANSPARENT
@@ -1093,7 +1107,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-blue-dragon-parade-kiyomizu-dera-2027-04-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -1105,8 +1119,21 @@ DESCRIPTION:An 18 m blue dragon leads a parade through the temple and its
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-horseback-archery-miyazaki-jingu-2027-04-03@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:Horseback archery\, Miyazaki Jingu
+LOCATION:Miyazaki Jingu\, Miyazaki\, Japan
+DESCRIPTION:Riders shoot at targets from galloping horses at 2pm. Same dat
+ e every year or fixed rule\, 2027 not yet printed: check before you go. So
+ urce: https://www.miyazakijingu.or.jp/publics/index/21/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-inuyama-festival-haritsuna-jinja-2027-04-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1119,7 +1146,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kanamara-festival-kanayama-shrine-2027-04-04@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1133,7 +1160,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-zenkoji-gokaicho-zenko-ji-2027-04-04@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270620
 TRANSP:TRANSPARENT
@@ -1144,8 +1171,34 @@ DESCRIPTION:The stand-in for the temple's hidden main statue is on view fo
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-buddha-s-birthday-todai-ji-2027-04-08@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:Buddha's birthday\, Todai-ji
+LOCATION:Todai-ji\, Nara\, Japan
+DESCRIPTION:Visitors pour sweet tea over the small Buddha in front of the 
+ Great Buddha Hall until about 5pm. Source: https://narashikanko.or.jp/even
+ t/detail_10279.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-buddha-s-birthday-kofuku-ji-2027-04-08@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:Buddha's birthday\, Kofuku-ji
+LOCATION:Kofuku-ji\, Nara\, Japan
+DESCRIPTION:A rite in front of the Nan'en-do from 10am\, then sweet tea is
+  poured with ladles. Source: https://narashikanko.or.jp/event/detail_10244
+ .html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-flower-offering-kinpusen-ji-2027-04-10@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270413
 TRANSP:TRANSPARENT
@@ -1159,7 +1212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-winding-stream-poems-kamigamo-jinja-2027-04-11@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1172,7 +1225,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-yasurai-festival-imamiya-jinja-2027-04-11@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1187,7 +1240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-kamakura-festival-tsurugaoka-hachimangu-2027-04-11@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1201,7 +1254,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hidden-kannon-shown-horyu-ji-2027-04-11@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270519
 TRANSP:TRANSPARENT
@@ -1214,7 +1267,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-sanno-festival-hiyoshi-taisha-2027-04-12@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270415
 TRANSP:TRANSPARENT
@@ -1230,7 +1283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-kumano-hongu-rites-kumano-hongu-taisha-2027-04-13@gosyuinmap.gith
  ub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -1244,7 +1297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-children-s-kabuki-nagahama-hachimangu-2027-04-13@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270417
 TRANSP:TRANSPARENT
@@ -1259,7 +1312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-yayoi-festival-nikko-futarasan-jinja-2027-04-13@gosyuinmap.github
  .io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -1273,7 +1326,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-bodhisattva-walk-taima-dera-2027-04-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 TRANSP:TRANSPARENT
@@ -1288,7 +1341,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-hachiman-festival-himure-hachimangu-2027-04-14@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -1303,7 +1356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-takayama-spring-fest-hie-jinja-takayama-2027-04-14@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -1316,7 +1369,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-noh-and-court-dance-itsukushima-jinja-2027-04-15@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1327,8 +1380,34 @@ DESCRIPTION:Court dance after the rite on April 15\, then Noh on April 16
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-wisteria-in-lights-fujii-dera-2027-04-16@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:Wisteria in lights\, Fujii-dera
+LOCATION:Fujii-dera\, Fujiidera\, Osaka\, Japan
+DESCRIPTION:The wisteria of the temple is lit on two evenings. Source: htt
+ ps://saikoku33.gr.jp/event_schedule_2027.pdf
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-asakusa-yabusame-asakusa-sumida-park-2027-04-17@gosyuinmap.github
+ .io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:Asakusa Yabusame\, Asakusa\, Sumida Park
+LOCATION:Asakusa\, Sumida Park\, Tokyo\, Japan
+DESCRIPTION:Horseback archery by the river\, 1pm to 2:30pm. Seats cost 4\,
+ 000 yen\, on sale March 1. Source: https://www.city.taito.lg.jp/bunka_kank
+ o/other/yabusame43.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-hidden-statue-shown-kanshin-ji-2027-04-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1342,7 +1421,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-narita-drum-festival-naritasan-shinshoji-2027-04-17@gosyuinmap.gi
  thub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1353,9 +1432,24 @@ DESCRIPTION:Taiko groups from all over Japan play at the temple and parade
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-horseback-archery-kamakura-festival-tsurugaoka-hachimangu-2027-04
+ -18@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Horseback archery\, Kamakura Festival\, Tsurugaoka Hachimangu
+LOCATION:Tsurugaoka Hachimangu\, Kamakura\, Kanagawa\, Japan
+DESCRIPTION:On the third Sunday of April riders shoot at three targets acr
+ oss the main approach\, from 1pm in 2026. Same date every year or fixed ru
+ le\, 2027 not yet printed: check before you go. Source: https://www.trip-k
+ amakura.com/subsite/detail.php?id=8
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-inari-festival-fushimi-inari-taisha-2027-04-18@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1369,7 +1463,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-furukawa-festival-keta-wakamiya-shrine-2027-04-19@gosyuinmap.gith
  ub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270421
 TRANSP:TRANSPARENT
@@ -1382,7 +1476,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-shoryo-e-court-dance-shitennoji-2027-04-22@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 TRANSP:TRANSPARENT
@@ -1395,8 +1489,21 @@ DESCRIPTION:Buddhist chant and court dance on a stone stage\, in memory of
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-festival-of-1-125-years-osaka-tenmangu-2027-04-25@gosyuinmap.gith
+ ub.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:Festival of 1\,125 years\, Osaka Tenmangu
+LOCATION:Osaka Tenmangu\, Osaka\, Japan
+DESCRIPTION:A festival held once in 25 years for Sugawara no Michizane\, w
+ ith dance\, tea and incense. Source: https://osakatemmangu.or.jp/4077
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-spring-kagura-sai-ise-jingu-naiku-2027-04-28@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -1408,7 +1515,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kemari-ball-game-tanzan-jinja-2027-04-29@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 TRANSP:TRANSPARENT
@@ -1421,7 +1528,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-winding-stream-poems-jonan-gu-2027-04-29@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 TRANSP:TRANSPARENT
@@ -1435,7 +1542,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-mibu-kyogen-plays-mibu-dera-2027-04-29@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270506
 TRANSP:TRANSPARENT
@@ -1448,7 +1555,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-darkness-festival-okunitama-jinja-2027-04-30@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270507
 TRANSP:TRANSPARENT
@@ -1462,7 +1569,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-fujiwara-festival-chuson-ji-2027-05-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270506
 TRANSP:TRANSPARENT
@@ -1475,8 +1582,21 @@ DESCRIPTION:Yoshitsune's arrival is replayed on May 3 by a costumed parade
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-wisteria-dance-jonan-gu-2027-05-01@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Wisteria dance\, Jonan-gu
+LOCATION:Jonan-gu\, Kyoto\, Japan
+DESCRIPTION:A shrine maiden with wisteria in her crown dances at 10am and 
+ 3pm. Also on the weekends of May. Source: https://www.jonangu.com/harunomi
+ sono.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-emperor-shomu-rite-todai-ji-2027-05-02@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -1490,7 +1610,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-sentei-festival-akama-jingu-2027-05-02@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270505
 TRANSP:TRANSPARENT
@@ -1503,7 +1623,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-horseback-archery-shimogamo-jinja-2027-05-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 TRANSP:TRANSPARENT
@@ -1517,7 +1637,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-kechien-kanjo-rite-koyasan-danjo-garan-2027-05-03@gosyuinmap.gith
  ub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 TRANSP:TRANSPARENT
@@ -1531,7 +1651,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-saio-dai-cleansing-kamigamo-jinja-2027-05-04@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 TRANSP:TRANSPARENT
@@ -1544,8 +1664,22 @@ DESCRIPTION:The woman chosen for the Aoi Festival cleanses her hands in th
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-children-s-day-court-music-kasuga-taisha-2027-05-05@gosyuinmap.gi
+ thub.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:Children's Day court music\, Kasuga Taisha
+LOCATION:Kasuga Taisha\, Nara\, Japan
+DESCRIPTION:Court music and dance from 1pm\, after the iris rite at 10am. 
+ Same date every year or fixed rule\, 2027 not yet printed: check before yo
+ u go. Source: https://www.kasugataisha.or.jp/calendar/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-kamo-horse-races-kamigamo-jinja-2027-05-05@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 TRANSP:TRANSPARENT
@@ -1559,7 +1693,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-trick-riding-rite-fujinomori-jinja-2027-05-05@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 TRANSP:TRANSPARENT
@@ -1571,21 +1705,36 @@ DESCRIPTION:Riders do stunts on galloping horses at 1pm and 3pm\, and warr
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-buddha-s-birthday-one-month-later-gango-ji-2027-05-08@gosyuinmap.
+ github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:Buddha's birthday\, one month later\, Gango-ji
+LOCATION:Gango-ji\, Nara\, Japan
+DESCRIPTION:Visitors pour sweet tea over a small Buddha in front of the ma
+ in hall. Open 9am. Source: https://narashikanko.or.jp/event/detail_10318.h
+ tml
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-okihiki-log-pulling-ise-jingu-geku-2027-05-08@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270613
 TRANSP:TRANSPARENT
 SUMMARY:Okihiki log pulling\, Ise Jingu (Geku)
 LOCATION:Ise Jingu (Geku)\, Ise\, Mie\, Japan
-DESCRIPTION:Townspeople pull timber for the new shrine on large carts to t
- he Outer Shrine. Source: https://www.kankomie.or.jp/event/43667
+DESCRIPTION:On Saturdays and Sundays only (not June 13)\, people pull timb
+ er for the new shrine on huge carts to the Outer Shrine. Source: https://i
+ sesengu.jp/okihiki.html
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-izumo-annual-rites-izumo-taisha-2027-05-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -1598,7 +1747,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kanda-festival-kanda-myojin-2027-05-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -1610,7 +1759,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-sanja-festival-asakusa-jinja-2027-05-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -1622,7 +1771,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-aoi-festival-shimogamo-jinja-2027-05-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -1636,7 +1785,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-nanmin-festival-naminoue-gu-2027-05-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 TRANSP:TRANSPARENT
@@ -1649,7 +1798,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-toshogu-festival-toshogu-nikko-2027-05-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270519
 TRANSP:TRANSPARENT
@@ -1663,7 +1812,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-fan-throwing-toshodai-ji-2027-05-19@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 TRANSP:TRANSPARENT
@@ -1676,7 +1825,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-may-full-moon-rite-kurama-dera-2027-05-20@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 TRANSP:TRANSPARENT
@@ -1689,7 +1838,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-takigi-o-noh-kasuga-taisha-2027-05-21@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT
@@ -1702,7 +1851,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-saga-festival-nonomiya-jinja-2027-05-23@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -1716,7 +1865,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-winding-stream-poems-motsu-ji-2027-05-23@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -1729,7 +1878,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hanazono-festival-hanazono-jinja-2027-05-28@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270601
 TRANSP:TRANSPARENT
@@ -1741,7 +1890,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hydrangea-garden-mimuroto-ji-2027-05-29@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
@@ -1753,7 +1902,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kifune-festival-kifune-jinja-2027-06-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 TRANSP:TRANSPARENT
@@ -1767,7 +1916,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-hydrangea-festival-takahatafudo-kongoji-2027-06-01@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
@@ -1780,7 +1929,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kyoto-takigi-noh-heian-jingu-2027-06-04@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270606
 TRANSP:TRANSPARENT
@@ -1794,7 +1943,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-atsuta-festival-atsuta-jingu-2027-06-05@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 TRANSP:TRANSPARENT
@@ -1808,7 +1957,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-ganjin-statue-shown-toshodai-ji-2027-06-05@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270608
 TRANSP:TRANSPARENT
@@ -1820,8 +1969,21 @@ DESCRIPTION:The statue of the monk Ganjin is shown for three days\, 9am to
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-horseback-archery-omi-jingu-2027-06-06@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:Horseback archery\, Omi Jingu
+LOCATION:Omi Jingu\, Otsu\, Shiga\, Japan
+DESCRIPTION:On the first Sunday of June\, 1pm to 2pm in 2026. Cancelled in
+  rain. Same date every year or fixed rule\, 2027 not yet printed: check be
+ fore you go. Source: https://oumijingu.org/pages/134/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-iris-festival-motsu-ji-2027-06-10@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
@@ -1835,7 +1997,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tsukiji-festival-namiyoke-inari-jinja-2027-06-11@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
@@ -1849,7 +2011,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-chagu-chagu-umakko-onikoshi-sozen-shrine-2027-06-12@gosyuinmap.gi
  thub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 TRANSP:TRANSPARENT
@@ -1862,7 +2024,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hydrangeas-by-night-mimuroto-ji-2027-06-12@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
@@ -1875,7 +2037,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-rice-planting-rite-sumiyoshi-taisha-2027-06-14@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 TRANSP:TRANSPARENT
@@ -1889,7 +2051,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-sapporo-festival-hokkaido-jingu-2027-06-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 TRANSP:TRANSPARENT
@@ -1902,7 +2064,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-aoba-festival-koyasan-kongobu-ji-2027-06-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 TRANSP:TRANSPARENT
@@ -1916,7 +2078,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-bamboo-cutting-rite-kurama-dera-2027-06-20@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
@@ -1929,7 +2091,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-bamboo-sake-festival-daian-ji-2027-06-23@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 TRANSP:TRANSPARENT
@@ -1943,7 +2105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-summer-purification-kamigamo-jinja-2027-06-30@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
@@ -1955,8 +2117,32 @@ DESCRIPTION:Paper dolls carrying people's faults are cast into the stream\
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-summer-purification-kanda-myojin-2027-06-30@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Summer purification\, Kanda Myojin
+LOCATION:Kanda Myojin\, Tokyo\, Japan
+DESCRIPTION:Anybody may attend\, at 11am and 3pm. The grass ring stands fr
+ om June 15. Source: https://www.kandamyoujin.or.jp/event/detail/?id=135
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-summer-purification-omiwa-jinja-2027-06-30@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Summer purification\, Omiwa Jinja
+LOCATION:Omiwa Jinja\, Sakurai\, Nara\, Japan
+DESCRIPTION:People walk through the grass ring of Miwa at 3pm. Source: htt
+ ps://oomiwa.or.jp/omatsuri/nenkan/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-aizen-festival-shoman-in-aizendo-2027-06-30@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270703
 TRANSP:TRANSPARENT
@@ -1969,7 +2155,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hakata-yamakasa-kushida-jinja-2027-07-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270716
 TRANSP:TRANSPARENT
@@ -1983,7 +2169,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-gion-matsuri-yasaka-jinja-2027-07-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270801
 TRANSP:TRANSPARENT
@@ -1996,7 +2182,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-frog-hop-rite-kinpusen-ji-2027-07-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 TRANSP:TRANSPARENT
@@ -2010,7 +2196,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-tanabata-night-zojo-ji-2027-07-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 TRANSP:TRANSPARENT
@@ -2023,7 +2209,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-tanabata-prayer-tokyo-daijingu-2027-07-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 TRANSP:TRANSPARENT
@@ -2036,7 +2222,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-water-festival-kifune-jinja-2027-07-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 TRANSP:TRANSPARENT
@@ -2049,7 +2235,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hozuki-ichi-senso-ji-2027-07-09@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270711
 TRANSP:TRANSPARENT
@@ -2062,7 +2248,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-narita-gion-naritasan-shinshoji-2027-07-09@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
@@ -2077,7 +2263,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-namba-boat-festival-namba-yasaka-jinja-2027-07-13@gosyuinmap.gith
  ub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270715
 TRANSP:TRANSPARENT
@@ -2091,7 +2277,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-nachi-fire-festival-kumano-nachi-taisha-2027-07-14@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 TRANSP:TRANSPARENT
@@ -2104,7 +2290,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-gion-float-nights-yasaka-jinja-2027-07-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270717
 TRANSP:TRANSPARENT
@@ -2117,7 +2303,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-gion-first-parade-yasaka-jinja-2027-07-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 TRANSP:TRANSPARENT
@@ -2130,7 +2316,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kawase-matsuri-chichibu-jinja-2027-07-19@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270721
 TRANSP:TRANSPARENT
@@ -2144,7 +2330,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kangensai-itsukushima-jinja-2027-07-20@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 TRANSP:TRANSPARENT
@@ -2156,7 +2342,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-plum-festival-okunitama-jinja-2027-07-20@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 TRANSP:TRANSPARENT
@@ -2169,8 +2355,23 @@ DESCRIPTION:About 120 stalls\, some selling plums\; crow fans are offered
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-gion-float-nights-second-round-yasaka-jinja-2027-07-21@gosyuinmap
+ .github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270724
+TRANSP:TRANSPARENT
+SUMMARY:Gion float nights\, second round\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:The floats of the second parade are on show from evening. No f
+ ood stalls\, and the streets stay open. Same date every year or fixed rule
+ \, 2027 not yet printed: check before you go. Source: https://ja.kyoto.tra
+ vel/event/single.php?event_id=6603
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-gion-second-parade-yasaka-jinja-2027-07-24@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 TRANSP:TRANSPARENT
@@ -2183,7 +2384,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-motomiya-sai-fushimi-inari-taisha-2027-07-24@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
@@ -2196,8 +2397,22 @@ DESCRIPTION:On Saturday evening stone lamps and thousands of lanterns ligh
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-okihiki-on-the-river-ise-jingu-naiku-2027-07-24@gosyuinmap.github
+ .io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:Okihiki on the river\, Ise Jingu (Naiku)
+LOCATION:Ise Jingu (Naiku)\, Ise\, Mie\, Japan
+DESCRIPTION:Logs for the new shrine are pulled up the Isuzu River to the I
+ nner Shrine\, six on Saturday\, two on Sunday. Source: https://isesengu.jp
+ /okihiki.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-tenjin-matsuri-osaka-tenmangu-2027-07-24@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
@@ -2210,8 +2425,35 @@ DESCRIPTION:On the 25th a parade\, boats with fires on the river\, and fir
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-last-rite-of-gion-yasaka-jinja-2027-07-31@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+TRANSP:TRANSPARENT
+SUMMARY:Last rite of Gion\, Yasaka Jinja
+LOCATION:Yasaka Jinja\, Kyoto\, Japan
+DESCRIPTION:People walk through a ring of reeds at Eki Shrine in the groun
+ ds\, 10am in 2026. It ends Gion Matsuri. Same date every year or fixed rul
+ e\, 2027 not yet printed: check before you go. Source: https://www.yasaka-
+ jinja.or.jp/event/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-okihiki-on-the-river-last-days-ise-jingu-naiku-2027-07-31@gosyuin
+ map.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:Okihiki on the river\, last days\, Ise Jingu (Naiku)
+LOCATION:Ise Jingu (Naiku)\, Ise\, Mie\, Japan
+DESCRIPTION:The last logs go up the Isuzu River to the Inner Shrine\, four
+  on Saturday\, five on Sunday. Source: https://isesengu.jp/okihiki.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-lake-ashi-week-hakone-jinja-2027-07-31@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270807
 TRANSP:TRANSPARENT
@@ -2226,7 +2468,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-mt-nantai-climb-futarasan-jinja-chugushi-2027-07-31@gosyuinmap.gi
  thub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270808
 TRANSP:TRANSPARENT
@@ -2239,7 +2481,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-boat-festival-suwa-taisha-2027-08-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 TRANSP:TRANSPARENT
@@ -2253,7 +2495,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-arrow-grabbing-rite-shimogamo-jinja-2027-08-07@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 TRANSP:TRANSPARENT
@@ -2266,7 +2508,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-great-buddha-dusting-todai-ji-2027-08-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 TRANSP:TRANSPARENT
@@ -2280,7 +2522,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-tanabata-rite-kitano-tenmangu-2027-08-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 TRANSP:TRANSPARENT
@@ -2294,7 +2536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-bonbori-festival-tsurugaoka-hachimangu-2027-08-07@gosyuinmap.gith
  ub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270810
 TRANSP:TRANSPARENT
@@ -2307,7 +2549,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-rokudo-mairi-rokudo-chinno-ji-2027-08-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270811
 TRANSP:TRANSPARENT
@@ -2320,7 +2562,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-mando-e-lamps-rokuharamitsu-ji-2027-08-08@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270811
 TRANSP:TRANSPARENT
@@ -2333,7 +2575,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-bon-candles-shitennoji-2027-08-09@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270817
 TRANSP:TRANSPARENT
@@ -2345,7 +2587,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-thousand-day-visit-kiyomizu-dera-2027-08-09@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270817
 TRANSP:TRANSPARENT
@@ -2359,7 +2601,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-46-000-day-visit-hasedera-2027-08-10@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 TRANSP:TRANSPARENT
@@ -2372,7 +2614,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-shitennoji-bon-dance-shitennoji-2027-08-11@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270813
 TRANSP:TRANSPARENT
@@ -2384,7 +2626,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-candle-festival-koyasan-okunoin-2027-08-13@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 TRANSP:TRANSPARENT
@@ -2398,7 +2640,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-torchlit-noh-chuson-ji-2027-08-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 TRANSP:TRANSPARENT
@@ -2411,7 +2653,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-chugen-mantoro-kasuga-taisha-2027-08-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
@@ -2424,7 +2666,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-lantern-prayer-senso-ji-2027-08-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
@@ -2438,7 +2680,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-mando-kuyo-e-todai-ji-2027-08-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
@@ -2452,7 +2694,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-gozan-okuribi-five-hills-of-kyoto-2027-08-16@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 TRANSP:TRANSPARENT
@@ -2466,7 +2708,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-jizo-e-gango-ji-2027-08-23@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270825
 TRANSP:TRANSPARENT
@@ -2480,7 +2722,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-yoshida-fire-festival-kitaguchi-hongu-fuji-sengen-jinja-2027-08-2
  6@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270828
 TRANSP:TRANSPARENT
@@ -2496,7 +2738,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-thousand-candles-adashino-nenbutsu-ji-2027-08-28@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
 TRANSP:TRANSPARENT
@@ -2509,7 +2751,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-jinko-sai-lanterns-kashima-jingu-2027-09-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 TRANSP:TRANSPARENT
@@ -2523,7 +2765,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-crow-sumo-kamigamo-jinja-2027-09-09@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 TRANSP:TRANSPARENT
@@ -2537,7 +2779,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-daradara-festival-shiba-daijingu-2027-09-11@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270922
 TRANSP:TRANSPARENT
@@ -2551,7 +2793,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-hojoya-fukuoka-hakozaki-hachimangu-2027-09-12@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270919
 TRANSP:TRANSPARENT
@@ -2566,7 +2808,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-yabusame-reitaisai-tsurugaoka-hachimangu-2027-09-14@gosyuinmap.gi
  thub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 TRANSP:TRANSPARENT
@@ -2580,7 +2822,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-iwashimizu-sai-iwashimizu-hachimangu-2027-09-15@gosyuinmap.github
  .io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 TRANSP:TRANSPARENT
@@ -2595,7 +2837,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-moon-viewing-kamigamo-jinja-2027-09-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 TRANSP:TRANSPARENT
@@ -2609,7 +2851,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-moon-viewing-sumiyoshi-taisha-2027-09-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 TRANSP:TRANSPARENT
@@ -2623,7 +2865,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-moon-viewing-toshodai-ji-2027-09-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 TRANSP:TRANSPARENT
@@ -2636,7 +2878,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-moon-viewing-yasaka-jinja-2027-09-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 TRANSP:TRANSPARENT
@@ -2651,7 +2893,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-uneme-matsuri-uneme-jinja-sarusawa-pond-2027-09-15@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 TRANSP:TRANSPARENT
@@ -2666,7 +2908,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-jushichiya-dance-todai-ji-2027-09-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 TRANSP:TRANSPARENT
@@ -2679,7 +2921,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-mask-parade-goryo-jinja-2027-09-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 TRANSP:TRANSPARENT
@@ -2693,7 +2935,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-kishiwada-danjiri-kishiwada-around-kishiki-jinja-2027-09-18@gosyu
  inmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
@@ -2706,7 +2948,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-equinox-sunset-rite-shitennoji-2027-09-20@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
@@ -2718,7 +2960,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-jinko-shiki-dazaifu-tenmangu-2027-09-21@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270926
 TRANSP:TRANSPARENT
@@ -2732,7 +2974,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-seimei-matsuri-seimei-jinja-2027-09-22@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270924
 TRANSP:TRANSPARENT
@@ -2746,7 +2988,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-zuiki-festival-kitano-tenmangu-2027-10-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271006
 TRANSP:TRANSPARENT
@@ -2759,7 +3001,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-secret-statue-opens-todai-ji-2027-10-05@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 TRANSP:TRANSPARENT
@@ -2773,7 +3015,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-nagasaki-kunchi-suwa-jinja-nagasaki-2027-10-07@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271010
 TRANSP:TRANSPARENT
@@ -2787,7 +3029,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-takayama-festival-sakurayama-hachimangu-2027-10-09@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
@@ -2802,7 +3044,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-oeshiki-lanterns-ikegami-honmon-ji-2027-10-11@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271014
 TRANSP:TRANSPARENT
@@ -2816,7 +3058,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-nada-fighting-fest-matsubara-hachiman-shrine-2027-10-14@gosyuinma
  p.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271016
 TRANSP:TRANSPARENT
@@ -2829,7 +3071,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-blue-dragon-parade-kiyomizu-dera-2027-10-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 TRANSP:TRANSPARENT
@@ -2842,7 +3084,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-kawagoe-festival-kawagoe-hikawa-jinja-2027-10-16@gosyuinmap.githu
  b.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
@@ -2855,7 +3097,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-samurai-procession-toshogu-nikko-2027-10-16@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
@@ -2869,7 +3111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-zoshigaya-oeshiki-kishimojin-do-zoshigaya-2027-10-16@gosyuinmap.g
  ithub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271019
 TRANSP:TRANSPARENT
@@ -2882,7 +3124,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-golden-dragon-dance-senso-ji-2027-10-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 TRANSP:TRANSPARENT
@@ -2895,7 +3137,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-jidai-matsuri-heian-jingu-2027-10-22@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 TRANSP:TRANSPARENT
@@ -2909,7 +3151,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kurama-fire-festival-yuki-shrine-2027-10-22@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 TRANSP:TRANSPARENT
@@ -2924,7 +3166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tori-no-ichi-1-of-3-hanazono-jinja-2027-11-01@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271103
 TRANSP:TRANSPARENT
@@ -2937,7 +3179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-chrysanthemum-show-yushima-tenmangu-2027-11-01@gosyuinmap.github.
  io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271124
 TRANSP:TRANSPARENT
@@ -2951,7 +3193,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-chrysanthemum-fest-yahiko-jinja-2027-11-01@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271125
 TRANSP:TRANSPARENT
@@ -2965,7 +3207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tori-no-ichi-1-of-3-otori-jinja-asakusa-2027-11-02@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 TRANSP:TRANSPARENT
@@ -2977,7 +3219,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-autumn-festival-meiji-jingu-2027-11-02@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271104
 TRANSP:TRANSPARENT
@@ -2991,7 +3233,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-karatsu-kunchi-karatsu-shrine-2027-11-02@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271105
 TRANSP:TRANSPARENT
@@ -3005,7 +3247,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-court-dance-offering-yasaka-jinja-2027-11-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 TRANSP:TRANSPARENT
@@ -3018,7 +3260,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-court-music-kasuga-taisha-2027-11-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 TRANSP:TRANSPARENT
@@ -3031,7 +3273,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-kemari-ball-game-tanzan-jinja-2027-11-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 TRANSP:TRANSPARENT
@@ -3044,7 +3286,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-white-heron-dance-senso-ji-2027-11-03@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 TRANSP:TRANSPARENT
@@ -3057,7 +3299,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-hidden-buddha-shown-shinnyo-do-2027-11-05@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271116
 TRANSP:TRANSPARENT
@@ -3070,7 +3312,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-welcoming-the-gods-izumo-taisha-2027-11-07@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271115
 TRANSP:TRANSPARENT
@@ -3083,7 +3325,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-great-fire-rite-fushimi-inari-taisha-2027-11-08@gosyuinmap.github
  .io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 TRANSP:TRANSPARENT
@@ -3097,7 +3339,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tori-no-ichi-2-of-3-hanazono-jinja-2027-11-13@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271113
 DTEND;VALUE=DATE:20271115
 TRANSP:TRANSPARENT
@@ -3110,7 +3352,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-arashiyama-boats-arashiyama-togetsukyo-bridge-2027-11-14@gosyuinm
  ap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
 TRANSP:TRANSPARENT
@@ -3125,7 +3367,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tori-no-ichi-2-of-3-otori-jinja-asakusa-2027-11-14@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
 TRANSP:TRANSPARENT
@@ -3137,7 +3379,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-outdoor-fire-rite-daisho-in-2027-11-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271115
 DTEND;VALUE=DATE:20271116
 TRANSP:TRANSPARENT
@@ -3149,7 +3391,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-maple-light-up-daisho-in-2027-11-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271129
 TRANSP:TRANSPARENT
@@ -3162,7 +3404,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-autumn-night-opening-kiyomizu-dera-2027-11-20@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271206
 TRANSP:TRANSPARENT
@@ -3175,7 +3417,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-shinno-festival-sukunahikona-jinja-2027-11-22@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271122
 DTEND;VALUE=DATE:20271124
 TRANSP:TRANSPARENT
@@ -3189,7 +3431,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tori-no-ichi-3-of-3-hanazono-jinja-2027-11-25@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271127
 TRANSP:TRANSPARENT
@@ -3202,7 +3444,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-tori-no-ichi-3-of-3-otori-jinja-asakusa-2027-11-26@gosyuinmap.git
  hub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 TRANSP:TRANSPARENT
@@ -3215,7 +3457,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-chichibu-night-fest-chichibu-jinja-2027-12-03@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 TRANSP:TRANSPARENT
@@ -3229,7 +3471,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-hot-radish-prayer-daihoon-ji-senbon-shakado-2027-12-07@gosyuinmap
  .github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271209
 TRANSP:TRANSPARENT
@@ -3244,7 +3486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-ohitaki-fire-rite-yutoku-inari-jinja-2027-12-08@gosyuinmap.github
  .io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
 TRANSP:TRANSPARENT
@@ -3257,7 +3499,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-dancing-prayer-rokuharamitsu-ji-2027-12-13@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271231
 TRANSP:TRANSPARENT
@@ -3270,7 +3512,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-47-ronin-memorial-sengaku-ji-2027-12-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 TRANSP:TRANSPARENT
@@ -3283,7 +3525,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-47-ronin-parade-ako-castle-town-2027-12-14@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 TRANSP:TRANSPARENT
@@ -3297,7 +3539,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-wakamiya-onmatsuri-kasuga-taisha-2027-12-15@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271219
 TRANSP:TRANSPARENT
@@ -3312,7 +3554,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-dance-by-firelight-tsurugaoka-hachimangu-2027-12-16@gosyuinmap.gi
  thub.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 TRANSP:TRANSPARENT
@@ -3326,7 +3568,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-founder-statue-shown-todai-ji-2027-12-16@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 TRANSP:TRANSPARENT
@@ -3339,7 +3581,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-battledore-fair-senso-ji-2027-12-17@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271220
 TRANSP:TRANSPARENT
@@ -3352,7 +3594,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-touch-the-kannon-hasedera-2027-12-18@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271218
 DTEND;VALUE=DATE:20271219
 TRANSP:TRANSPARENT
@@ -3365,7 +3607,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-laughing-rite-hiraoka-jinja-2027-12-19@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271219
 DTEND;VALUE=DATE:20271220
 TRANSP:TRANSPARENT
@@ -3378,7 +3620,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-last-kobo-market-to-ji-2027-12-21@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 TRANSP:TRANSPARENT
@@ -3393,7 +3635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-last-tenjin-market-kitano-tenmangu-2027-12-25@gosyuinmap.github.i
  o
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
 TRANSP:TRANSPARENT
@@ -3406,7 +3648,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-new-year-bells-todai-ji-2027-12-31@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280102
 TRANSP:TRANSPARENT
@@ -3419,7 +3661,7 @@ URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-sacred-fire-for-home-yasaka-jinja-2027-12-31@gosyuinmap.github.io
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280102
 TRANSP:TRANSPARENT
