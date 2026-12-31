@@ -20,6 +20,7 @@ const ua = navigator.userAgent;
 const isAndroid = /Android/i.test(ua);
 const isIos = /iPhone|iPod|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
 const isArticle = /\/(guides|places)\//.test(location.pathname) && !!document.querySelector("main.doc .wrap.narrow");
+const isGuide = isArticle && /\/guides\//.test(location.pathname);
 const root = new URL("../", import.meta.url);
 const STORE = "https://apps.apple.com/app/apple-store/id6840333999?pt=128861493&ct=site&mt=8";
 
@@ -47,8 +48,17 @@ const CSS = `
 .ga-help .ga-x{position:absolute;top:6px;right:6px}
 .ga-help button.copy{width:100%;min-height:48px;border:0;border-radius:12px;background:#1d1a17;color:#fff;font:inherit;font-weight:700;cursor:pointer}
 .ga-bar :focus-visible,.ga-card :focus-visible,.ga-help :focus-visible{outline:3px solid #1d1a17;outline-offset:2px}
+.ga-near{margin:28px 0;padding:18px;border:1px solid rgba(29,26,23,.14);border-radius:18px;background:#fffdf9;color:#1d1a17;box-sizing:border-box}
+.ga-near .row{display:flex;gap:8px;margin:0 0 12px}
+.ga-near .row img{width:56px;height:56px;margin:0;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.2)}
+.ga-near b{display:block;font-size:19px;line-height:1.3}
+.ga-near p{margin:6px 0 14px;font-size:16px;line-height:1.5}
+.ga-near .ga-get{min-height:48px}
+.ga-near a.ga-get,.ga-near a.ga-get:visited{color:#fff;text-decoration:none}
+.ga-near small{display:block;margin-top:8px;font-size:13px;color:#5d544a}
+.ga-near a:focus-visible{outline:3px solid #1d1a17;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.ga-bar,.ga-card{transition:none}}
-@media print{.ga-bar,.ga-card,.ga-help{display:none}}
+@media print{.ga-bar,.ga-card,.ga-help,.ga-near{display:none}}
 `;
 
 function el(tag, attrs, ...children) {
@@ -73,6 +83,21 @@ function closeButton(onClose) {
 
 // What the reader gets here: the stamp of this very place, or, in a guide, the
 // stamp of the first place it links to.
+// The places a guide links to, each once.
+function linkedPlaces() {
+  return Array.from(new Set(Array.from(document.querySelectorAll('main a[href*="places/"]'))
+    .map((a) => (/\/places\/([a-z0-9-]+)\.html$/.exec(new URL(a.href).pathname) || [])[1]).filter(Boolean)));
+}
+
+// What a guide offers. People come to a guide for hours, routes and dates, so
+// it offers the map. Until 2026-12-31 it offered a stamp, and none of the 218
+// readers of 25 to 31 December pressed it.
+function guideWords(n) {
+  if (n >= 3) return { title: "Which of these are near you?", text: `All ${n} places linked in this guide are on one map in GosyuinMap, an iPhone app. It shows where you are, and the way there.` };
+  if (n) return { title: "What else is nearby?", text: "GosyuinMap, an iPhone app, shows the shrines and temples around you on one map, and the way there." };
+  return { title: "Shrines and temples near you", text: "GosyuinMap, an iPhone app, has 1,000+ of them on one map. It shows where you are, and the way there." };
+}
+
 function offer() {
   const stamp = document.querySelector(".place-stamp img");
   const h1 = document.querySelector("main.doc h1");
@@ -80,7 +105,7 @@ function offer() {
   const place = Array.from(document.querySelectorAll('main a[href*="places/"]'))
     .map((a) => /\/places\/([a-z0-9-]+)\.html$/.exec(new URL(a.href).pathname)).find(Boolean);
   const file = place ? `places/img/${place[1]}-stamp.webp` : "images/lp/stamp-sensoji.webp";
-  return { image: new URL(file, root).href, title: "Each place has its own stamp" };
+  return { image: new URL(file, root).href, title: isGuide ? guideWords(linkedPlaces().length).title : "Each place has its own stamp" };
 }
 
 function stampImage(src, size) {
@@ -96,7 +121,7 @@ function showWhileReading(node) {
   const update = () => node.classList.toggle("on", scrolled && !ownButton && !closed);
   const onScroll = () => { scrolled = scrollY > 300; update(); };
   addEventListener("scroll", onScroll, { passive: true });
-  const own = document.querySelectorAll("main .store-badge");
+  const own = document.querySelectorAll("main .store-badge, main .store-badge-like");
   if (own.length && "IntersectionObserver" in window) {
     const seen = new Set();
     const io = new IntersectionObserver((entries) => {
@@ -118,7 +143,7 @@ function addBar() {
     : el("a", { class: "ga-get", "data-td-button": "article_bar", href: own ? own.href : STORE, "aria-label": "Get GosyuinMap on the App Store" }, "Get");
   const bar = el("div", { class: "ga-bar", role: "complementary", "aria-label": "GosyuinMap app" },
     stampImage(image, 50),
-    el("div", { class: "ga-text" }, el("b", {}, title), el("small", {}, isAndroid ? "Free, early Android test" : "Free iPhone app, no ads")),
+    el("div", { class: "ga-text" }, el("b", {}, title), el("small", {}, isAndroid ? "Free, early Android test" : isGuide ? "See the map. Free iPhone app" : "Free iPhone app, no ads")),
     get);
   let close;
   bar.append(closeButton(() => { close(); document.body.style.paddingBottom = ""; }));
@@ -141,8 +166,39 @@ function addCard() {
   close = showWhileReading(card);
 }
 
+// The same offer inside a guide, right after its short answer. Only where it is
+// still below the screen, so nothing the reader is looking at moves.
+function addNear() {
+  const main = document.querySelector("main.doc .wrap.narrow");
+  const spots = [];
+  const answer = main.querySelector(".callout");
+  if (answer) spots.push(answer.nextElementSibling);
+  spots.push(...Array.from(main.querySelectorAll(":scope > h2")).slice(1, 4));
+  const spot = spots.find((s) => s && s.parentElement === main && s.getBoundingClientRect().top > innerHeight);
+  if (!spot) return;
+  const places = linkedPlaces();
+  const { title, text } = guideWords(places.length);
+  const own = document.querySelector('main a[href*="apps.apple.com"]');
+  const box = el("aside", { class: "ga-near", "aria-label": "GosyuinMap app" });
+  if (places.length) {
+    const row = el("div", { class: "row", "aria-hidden": "true" });
+    places.slice(0, 4).forEach((slug) => {
+      const img = el("img", { src: new URL(`places/img/${slug}-stamp.webp`, root).href, alt: "", width: "56", height: "56" });
+      img.addEventListener("error", () => img.remove(), { once: true });
+      row.append(img);
+    });
+    box.append(row);
+  }
+  box.append(el("b", {}, title), el("p", {}, text),
+    isAndroid
+      ? el("a", { class: "ga-get store-badge-like", "data-td-button": "guide_near_android", href: new URL("#android", root).href }, "Join the Android test")
+      : el("a", { class: "ga-get store-badge-like", "data-td-button": "guide_near", href: own ? own.href : STORE }, "Get the map app"),
+    el("small", {}, isAndroid ? "Free. The Android app is in an early test." : "Free on the App Store. iPhone, iOS 26 or later."));
+  spot.before(box);
+}
+
 if (isArticle) {
-  if (isIos || isAndroid) { style(); addBar(); }
+  if (isIos || isAndroid) { style(); if (isGuide) addNear(); addBar(); }
   // The card needs a margin of its own: the text is 720px wide at most.
   else if (matchMedia("(min-width:1180px) and (min-height:560px)").matches) { style(); addCard(); }
 }
