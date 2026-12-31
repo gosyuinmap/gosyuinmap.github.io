@@ -5506,18 +5506,18 @@
       283
     ],
     "kind": "festival",
-    "start": "2027-01-11",
-    "end": "2027-01-11",
+    "start": "2027-01-24",
+    "end": "2027-01-24",
     "title": {
       "en": "Winter sea purification",
       "ja": "裸まいり"
     },
     "line": {
-      "en": "About 400 men and women purify themselves in the winter sea.",
-      "ja": "成人の日に、男女約400人が神社の前の海で禊をします。"
+      "en": "About 350 men and women purify themselves in the winter sea.",
+      "ja": "男女約350人が、神社の前の冬の海で禊をします。"
     },
-    "source": "https://aoshima-jinja.jp/festival/",
-    "checked": "2026-12-30"
+    "source": "https://aoshima-jinja.jp/news/%e4%bb%a4%e5%92%8c%ef%bc%93%e5%b9%b4%e3%80%80%e9%9d%92%e5%b3%b6%e7%a5%9e%e7%a4%be%e8%a3%b8%e3%81%be%e3%81%84%e3%82%8a%e4%b8%ad%e6%ad%a2%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+    "checked": "2027-01-01"
   },
   {
     "id": "sennyu-ji-seven-lucky-gods-walk-2027",
