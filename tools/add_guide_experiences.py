@@ -24,6 +24,9 @@ AREAS = [
     ("kanda", "Tokyo", "Tokyo"), ("sanja-", "Tokyo", "Tokyo"), ("tokyo", "Tokyo", "Tokyo"),
     ("naritasan", "Narita and Chiba", "Chiba"), ("dazaifu-tenmangu", "Fukuoka", "Fukuoka"), ("hakozaki", "Fukuoka", "Fukuoka"),
     ("ise-jingu", "Ise and Mie", "Mie"), ("koyasan", "Koyasan and Wakayama", "Wakayama"),
+    ("kiyomizu-dera-hours", "Kyoto", "Kyoto"), ("kinkakuji", "Kyoto", "Kyoto"), ("todaiji", "Nara", "Nara"),
+    ("nikko", "Nikko", "Tochigi"), ("goshuin-kanazawa", "Kanazawa", "Ishikawa"), ("goshuin-nagoya", "Nagoya", "Aichi"),
+    ("goshuin-hokkaido", "Hokkaido", "Hokkaido"), ("goshuin-fukuoka", "Fukuoka", "Fukuoka"),
     ("miyajima", "Hiroshima and Miyajima", "Hiroshima"), ("zenkoji", "Nagano", "Nagano"),
 ]
 PAST = {"kasuga-wakamiya-onmatsuri-2026", "kiyomizu-dera-kanji-of-the-year-2026", "okera-mairi-yasaka-2026",
