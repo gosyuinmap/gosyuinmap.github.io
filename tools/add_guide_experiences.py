@@ -16,6 +16,9 @@ from add_experiences import START, END, BLOCK_RE, LOCATIONS
 
 # first match wins: (word in the address, area name for readers, key in LOCATIONS)
 AREAS = [
+    ("hakone", "Kanagawa", "Kanagawa"), ("takao", "Tokyo", "Tokyo"), ("chureito", "Mount Fuji and Yamanashi", "Yamanashi"),
+    ("engyoji", "Kobe and Hyogo", "Hyogo"), ("itsukushima", "Miyajima and Hiroshima", "Hiroshima"), ("arashiyama", "Kyoto", "Kyoto"),
+    ("kurama-", "Kyoto", "Kyoto"), ("horyuji", "Nara", "Nara"), ("gotokuji", "Tokyo", "Tokyo"),
     ("fushimi", "Kyoto", "Kyoto"), ("sanjusangendo", "Kyoto", "Kyoto"), ("saiho-ji", "Kyoto", "Kyoto"),
     ("kyoto", "Kyoto", "Kyoto"), ("kamakura", "Kamakura", "Kanagawa"), ("tsurugaoka", "Kamakura", "Kanagawa"),
     ("kasuga", "Nara", "Nara"), ("omizutori", "Nara", "Nara"), ("nara-new", "Nara", "Nara"), ("goshuin-nara", "Nara", "Nara"),
