@@ -5,12 +5,15 @@
 //
 //   web.pageview        every page: path, referrer host (never the full
 //                       address), ct / utm_source / utm_campaign if present,
-//                       browser language, and source (below).
+//                       browser language, device and source (below).
 //   web.appstore_click  an App Store link pressed: page, button, source.
 //   web.android_tester_click  the Android tester group link pressed: page,
 //                       button, the arrival ct, source.
 //   web.experience_click  a GetYourGuide (affiliate) link pressed: page,
 //                       button, the arrival ct, source.
+//
+// device is on every signal too: iphone, ipad, android, computer or other. The
+// app is for iPhone, so this says how many readers could use it at all.
 //
 // source is where the visit came from. It is on every signal and never empty,
 // so no visit is left as plain "direct":
@@ -27,7 +30,7 @@
 //
 // No cookies, no localStorage. A random id, the ct and the source live in
 // sessionStorage only, so they are gone when the tab is closed. Of the browser
-// name (user agent) only the app name or "automated" is sent, never the text
+// name (user agent) only the app name, "automated" and the kind of device are sent, never the text
 // itself: no fingerprinting, no IP handling by us.
 //
 // It also carries the campaign: a visitor who arrived with ?ct=x (a bio link,
@@ -163,6 +166,16 @@ function reopened() {
   return !!nav && (nav.type === "reload" || nav.type === "back_forward");
 }
 
+// One word, no model and no version. An iPad calls itself a Mac; the touch
+// screen tells them apart.
+function deviceKind() {
+  const ua = navigator.userAgent;
+  if (/iPhone|iPod/.test(ua)) return "iphone";
+  if (/iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return "ipad";
+  if (/Android/i.test(ua)) return "android";
+  return /Windows NT|Macintosh|X11|CrOS|Linux/.test(ua) ? "computer" : "other";
+}
+
 function findSource() {
   if (isAutomated()) return "automated";
   if (pageCt) return "link_" + pageCt;
@@ -179,9 +192,10 @@ function findSource() {
 }
 
 const source = findSource();
+const device = deviceKind();
 try { sessionStorage.setItem("td.source", source); } catch (e) {}
 
-const pageview = { path: pagePath(), language: (navigator.language || "").slice(0, 12), source };
+const pageview = { path: pagePath(), language: (navigator.language || "").slice(0, 12), device, source };
 const ref = referrerHost();
 if (ref) pageview.referrerHost = ref;
 if (pageCt) pageview.ct = pageCt;
@@ -236,13 +250,13 @@ function isExperience(a) {
 document.addEventListener("click", (event) => {
   const a = event.target.closest && event.target.closest("a[href]");
   if (a && isExperience(a)) {
-    const payload = { path: pagePath(), button: buttonName(a), source };
+    const payload = { path: pagePath(), button: buttonName(a), device, source };
     if (arrivalCt) payload.ct = arrivalCt;
     send("web.experience_click", payload);
     return;
   }
   if (a && isAndroidTest(a)) {
-    const payload = { path: pagePath(), button: buttonName(a), source };
+    const payload = { path: pagePath(), button: buttonName(a), device, source };
     if (arrivalCt) payload.ct = arrivalCt;
     send("web.android_tester_click", payload);
     return;
@@ -250,7 +264,7 @@ document.addEventListener("click", (event) => {
   if (!a || !isAppStore(a)) return;
   carryCampaign(a);
   const url = new URL(a.href);
-  const payload = { path: pagePath(), button: buttonName(a), source };
+  const payload = { path: pagePath(), button: buttonName(a), device, source };
   const ct = url.searchParams.get("ct");
   if (ct && CT.test(ct)) payload.ct = ct;
   send("web.appstore_click", payload);
