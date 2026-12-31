@@ -2023,12 +2023,12 @@
       "ja": "初天神"
     },
     "line": {
-      "en": "About 1,000 stalls from 7am to sunset; the shrine says 150,000 people come.",
-      "ja": "7時から日没まで約千軒の露店が並びます。人出は約15万人です。"
+      "en": "About 1,000 stalls from the early morning; the shrine says 150,000 people come.",
+      "ja": "早朝から約千軒の露店が並びます。人出は約15万人です。"
     },
     "popular": false,
-    "source": "https://ja.kyoto.travel/event/single.php?event_id=9232",
-    "checked": "2026-12-30"
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=2524",
+    "checked": "2027-01-01"
   },
   {
     "id": "senso-ji-setsubun-2027",
@@ -4827,11 +4827,11 @@
       "ja": "左義長祭"
     },
     "line": {
-      "en": "New Year decorations are burned to pray for a healthy year.",
-      "ja": "正月飾りを焚き上げ、一年の無病息災を祈ります。"
+      "en": "New Year decorations are burned from 11am to 2pm to pray for a healthy year.",
+      "ja": "11時から14時まで正月飾りを焚き上げ、一年の無病息災を祈ります。"
     },
-    "source": "https://www.shirayama.or.jp/event/",
-    "checked": "2026-12-30",
+    "source": "https://www.shirayama.or.jp/information/r09/index.html",
+    "checked": "2027-01-01",
     "times": [
       {
         "label": {
@@ -4839,6 +4839,14 @@
           "ja": "左義長祭"
         },
         "at": "2027-01-15T10:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Burning",
+          "ja": "焚き上げ"
+        },
+        "at": "2027-01-15T11:00:00+09:00",
+        "until": "2027-01-15T14:00:00+09:00"
       }
     ]
   },
@@ -4968,11 +4976,11 @@
       "ja": "大寒禊"
     },
     "line": {
-      "en": "About 200 people from all over Japan take a cold-water purification.",
-      "ja": "全国から集まる約200名が、大寒の日に禊を行います。"
+      "en": "Up to 150 people take a cold-water purification. Sign-up is closed, watching only.",
+      "ja": "最大150名が、大寒の日に禊を行います。参加の受付は終わり、見学のみです。"
     },
-    "source": "https://kashimajingu.jp/event/年間の祭典・行事",
-    "checked": "2026-12-30",
+    "source": "https://kashimajingu.jp/news/%e4%bb%a4%e5%92%8c9%e5%b9%b4%e3%80%80%e5%a4%a7%e5%af%92%e7%a6%8a%e3%81%ae%e3%81%8a%e3%81%97%e3%82%89%e3%81%9b/",
+    "checked": "2027-01-01",
     "times": [
       {
         "label": {
@@ -4999,8 +5007,8 @@
       "en": "Torchlit procession, then old temple dances until around midnight.",
       "ja": "たいまつの行列のあと、常行堂で延年の舞が夜半まで奉納されます。"
     },
-    "source": "https://www.motsuji.or.jp/event/",
-    "checked": "2026-12-30"
+    "source": "https://hiraizumi.or.jp/event/hatsuka.html",
+    "checked": "2027-01-01"
   },
   {
     "id": "kawasaki-daishi-first-daishi-days-2027",
@@ -5519,11 +5527,11 @@
       "ja": "舞楽始式"
     },
     "line": {
-      "en": "Ancient court dance in the shrine's Apple Garden on Coming of Age Day.",
-      "ja": "成人の日に、林檎の庭で舞楽が奉納されます。"
+      "en": "Court dance in the Apple Garden. The shrine says 1pm, the city's 2027 list 1:30pm: come by 1pm.",
+      "ja": "成人の日に、林檎の庭で舞楽が奉納されます。神社の案内は13時、市の2027年の案内は13時半です。"
     },
     "source": "https://www.kasugataisha.or.jp/calendar/winter01/",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "times": [
       {
         "label": {
@@ -5547,11 +5555,20 @@
       "ja": "裸まいり"
     },
     "line": {
-      "en": "About 350 men and women purify themselves in the winter sea.",
-      "ja": "男女約350人が、神社の前の冬の海で禊をします。"
+      "en": "About 350 people walk into the winter sea at about 10:40am. Sign-up is closed, watching only.",
+      "ja": "男女約350人が、10時40分ごろから冬の海で禊をします。参加の受付は終わり、見学のみです。"
     },
     "source": "https://aoshima-jinja.jp/news/%e4%bb%a4%e5%92%8c%ef%bc%93%e5%b9%b4%e3%80%80%e9%9d%92%e5%b3%b6%e7%a5%9e%e7%a4%be%e8%a3%b8%e3%81%be%e3%81%84%e3%82%8a%e4%b8%ad%e6%ad%a2%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-    "checked": "2027-01-01"
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Purification in the sea",
+          "ja": "海での禊"
+        },
+        "at": "2027-01-24T10:40:00+09:00"
+      }
+    ]
   },
   {
     "id": "sennyu-ji-seven-lucky-gods-walk-2027",
@@ -6684,25 +6701,6 @@
       "ja": "毎月25日の天神市。7時から日没までで、日没後は境内がライトアップされます。"
     },
     "source": "https://ja.kyoto.travel/event/single.php?event_id=9232",
-    "checked": "2026-12-30"
-  },
-  {
-    "id": "tomioka-hachimangu-antique-market-2027-01-10",
-    "slots": [
-      11
-    ],
-    "kind": "festival",
-    "start": "2027-01-10",
-    "end": "2027-01-10",
-    "title": {
-      "en": "Antique market",
-      "ja": "骨董市"
-    },
-    "line": {
-      "en": "Antiques, old Imari ware and toys on sale from sunrise to sunset.",
-      "ja": "古伊万里や古書、玩具などの店が、日の出から日没まで並びます。"
-    },
-    "source": "http://www.tomiokahachimangu.or.jp/annai/mgyoji/mgyoji.html",
     "checked": "2026-12-30"
   },
   {
