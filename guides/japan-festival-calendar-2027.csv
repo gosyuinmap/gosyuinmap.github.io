@@ -14,7 +14,6 @@ start,end,festival,japanese,place,area,what,date_basis,source
 2027-01-10,2027-01-10,First Konpira Festival,初こんぴら祭,Toranomon Kotohiragu,Tokyo,"Seven Lucky Gods parade at 11am and 2pm, with sacred dances in between.",same date every year,https://www.kotohira.or.jp/pages/25/
 2027-01-11,2027-01-11,First Bugaku Dance,舞楽始式,Kasuga Taisha,Nara,Ancient court dance in the shrine's Apple Garden on Coming of Age Day. Bugaku 1pm.,same date every year,https://www.kasugataisha.or.jp/calendar/winter01/
 2027-01-11,2027-01-11,Karuta Festival,かるた祭,Omi Jingu,"Otsu, Shiga",Women in court dress play a ceremonial first game of karuta. Rite 9am.,2027 announced,https://oumijingu.org/pages/132/
-2027-01-11,2027-01-11,Winter sea purification,裸まいり,Aoshima Jinja,Miyazaki,About 400 men and women purify themselves in the winter sea.,2027 announced,https://aoshima-jinja.jp/festival/
 2027-01-14,2027-01-14,Dontosai,松焚祭（どんと祭）,Osaki Hachimangu,"Sendai, Miyagi","New Year decorations are burned on a great fire lit at sunset, Jan 14.",same date every year,https://www.oosaki-hachiman.or.jp/festival/matsutaki/
 2027-01-14,2027-01-14,Doya-doya,どやどや,Shitennoji,Osaka,The New Year service ends in one of Japan's three great odd festivals.,2027 announced,https://www.shitennoji.or.jp/event/1/
 2027-01-14,2027-01-14,Hino naked dance,日野裸踊り,Hokai-ji (Hino),Kyoto,"In loincloths, boys from about 7:30pm and men from 8pm dance and chant.",2027 announced,https://hino-houkaiji.com/20261219-2/
@@ -30,6 +29,7 @@ start,end,festival,japanese,place,area,what,date_basis,source
 2027-01-23,2027-01-23,Wakakusa Yamayaki,若草山焼き,Kasuga Taisha,Nara,Mt Wakakusa nearby is set alight at 6:30pm after fireworks at 6:15pm.,2027 announced,https://yamayaki.pref.nara.lg.jp/
 2027-01-24,2027-01-25,Hatsu-Tenjin,初天神梅花祭,Osaka Tenmangu,Osaka,First Tenjin festival. Walk-through tickets come with a charm or a prayer. Walk-through 2pm.,2027 announced,https://osakatemmangu.or.jp/4442
 2027-01-24,2027-01-25,Usokae,うそ替え神事,Kameido Tenjin-sha,Tokyo,"Swap last year's wooden bullfinch for a new one, Jan 24-25.",same date every year,https://kameidotenjin-sha.jp/events/
+2027-01-24,2027-01-24,Winter sea purification,裸まいり,Aoshima Jinja,Miyazaki,About 350 men and women purify themselves in the winter sea.,2027 announced,https://aoshima-jinja.jp/festival/
 2027-01-25,2027-01-25,Hatsu-Tenjin,初天神,Kitano Tenmangu,Kyoto,"About 1,000 stalls from 7am to sunset; the shrine says 150,000 people come.",2027 announced,https://ja.kyoto.travel/event/single.php?event_id=9232
 2027-02-02,2027-02-04,Setsubun Festival,節分祭,Yoshida Jinja,Kyoto,Feb 2: oni are chased out. Feb 3: a great fire for old talismans.,same date every year,https://ja.kyoto.travel/event/single.php?event_id=7063
 2027-02-03,2027-02-03,Setsubun,節分,Senso-ji,Tokyo,Men of the zodiac year throw beans from a stage.,same date every year,https://www.senso-ji.jp/annual_event/05.html
@@ -205,6 +205,7 @@ start,end,festival,japanese,place,area,what,date_basis,source
 2027-08-26,2027-08-27,Yoshida Fire Festival,吉田の火祭り,Kitaguchi Hongu Fuji Sengen Jinja,"Fujiyoshida, Yamanashi","Some 80 torches, 3 m high, burn in town on the 26th, as Mt. Fuji season ends.",same date every year,https://sengenjinja.jp/himatsuri/index.html
 2027-08-28,2027-08-29,Thousand candles,千灯供養,Adashino Nenbutsu-ji,Kyoto,"Candles are lit among thousands of old stone Buddhas at dusk. Gates open 5:30pm, Chanting 6pm.",rule,https://www.nenbutsuji.jp/
 2027-09-01,2027-09-01,Jinko-sai lanterns,神幸祭と提灯まち,Kashima Jingu,"Kashima, Ibaraki",Poles hung with hundreds of lanterns are burned; a mikoshi leaves at 8pm.,same date every year,https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/
+2027-09-04,2027-09-20,Kitano Festival,北野祭,Kitano Tenmangu,Kyoto,"Main rite on September 4, processions on September 12 and 19. In other years it is held in October as the Zuiki Festival.",2027 announced,https://kitanotenmangu.or.jp/hanmantousai/
 2027-09-09,2027-09-09,Crow Sumo,烏相撲,Kamigamo Jinja,Kyoto,"Men act and caw like crows by the ring, then children wrestle. Rite, then sumo 10am.",same date every year,https://www.kamigamojinja.jp/hitotose/
 2027-09-11,2027-09-21,Daradara Festival,だらだら祭り,Shiba Daijingu,Tokyo,"Eleven days long, said to be Japan's longest festival, and known for ginger.",same date every year,https://www.shibadaijingu.com/matsuri/
 2027-09-12,2027-09-18,Hojoya,放生会,Fukuoka (Hakozaki) Hachimangu,Fukuoka,"Hundreds of stalls for seven days; in 2027 also the night mikoshi parade. Mikoshi parade 6pm, Mikoshi return 7pm.",same date every year,https://hakozakigu.or.jp/hojoya/
@@ -221,7 +222,6 @@ start,end,festival,japanese,place,area,what,date_basis,source
 2027-09-20,2027-09-26,Equinox sunset rite,秋季彼岸会と日想観,Shitennoji,Osaka,"At 5:20pm on the 23rd, prayers as the sun sets beyond the stone torii.",2027 announced,https://www.shitennoji.or.jp/event/9/
 2027-09-21,2027-09-25,Jinko-shiki,神幸式大祭,Dazaifu Tenmangu,"Dazaifu, Fukuoka","A mikoshi procession in Heian-style dress; a thousand lights on the 25th, 8pm.",rule,https://www.dazaifutenmangu.or.jp/omatsuri/jinkousiki
 2027-09-22,2027-09-23,Seimei Matsuri,晴明祭,Seimei Jinja,Kyoto,"Lanterns and a hot-water dance on the eve, a parade of 500 the next day.",rule,https://ja.kyoto.travel/event/single.php?event_id=2403
-2027-10-01,2027-10-05,Zuiki Festival,北野祭（ずいき祭）,Kitano Tenmangu,Kyoto,A portable shrine decorated with vegetables is on show; processions Oct 1 and 4.,same date every year,https://kitanotenmangu.or.jp/event/
 2027-10-05,2027-10-05,Secret statue opens,転害会・秘仏開扉,Todai-ji,Nara,A hidden statue of the god Hachiman from 1201 is shown on this one day.,same date every year,https://www.todaiji.or.jp/annual/hibutsu/
 2027-10-07,2027-10-09,Nagasaki Kunchi,長崎くんち,Suwa Jinja Nagasaki,Nagasaki,Town districts offer dances and ship pieces at the festival of Suwa Shrine.,same date every year,https://nagasaki-kunchi.com/
 2027-10-09,2027-10-10,Takayama Festival,秋の高山祭（八幡祭）,Sakurayama Hachimangu,"Takayama, Gifu",Decorated floats on show; on the night of Oct 9 they go round with lanterns.,same date every year,https://www.kankou-gifu.jp/event/detail_1074.html

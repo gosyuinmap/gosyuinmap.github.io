@@ -2043,12 +2043,28 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Men of the zodiac year throw beans from a stage.",
-      "ja": "年男たちが舞台から豆をまきます。"
+      "en": "Men of the zodiac year throw beans, at noon and 2pm.",
+      "ja": "正午と14時に、年男たちが豆をまきます。"
     },
     "popular": false,
-    "source": "https://www.senso-ji.jp/annual_event/05.html",
-    "checked": "2026-12-30"
+    "source": "https://www.senso-ji.jp/info/monthly.html",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Service, beans",
+          "ja": "法要と豆まき"
+        },
+        "at": "2027-02-03T12:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Service, beans",
+          "ja": "法要と豆まき"
+        },
+        "at": "2027-02-03T14:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "kanda-myojin-setsubun-2027",
@@ -2632,19 +2648,19 @@
       70
     ],
     "kind": "festival",
-    "start": "2027-02-01",
-    "end": "2027-03-10",
+    "start": "2027-02-06",
+    "end": "2027-03-07",
     "title": {
       "en": "Ume Matsuri",
       "ja": "梅まつり"
     },
     "line": {
-      "en": "Usually early February to early March; over 250 plum trees.",
-      "ja": "例年2月上旬〜3月上旬。境内に250本を超える梅があります。"
+      "en": "About 250 plum trees in the grounds.",
+      "ja": "境内に約250本の梅があります。"
     },
     "popular": false,
-    "source": "https://kameidotenjin-sha.jp/events/梅まつり/",
-    "checked": "2026-12-02"
+    "source": "https://kameidotenjin-sha.jp/news/2026/12/25/%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e3%80%80%e6%a2%85%e3%81%be%e3%81%a4%e3%82%8a%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+    "checked": "2027-01-01"
   },
   {
     "id": "osaka-tenmangu-ume-2027",
@@ -2699,12 +2715,12 @@
       "ja": "梅苑"
     },
     "line": {
-      "en": "The plum garden usually opens early Feb to late Mar; about 1,500 trees.",
-      "ja": "梅苑の公開は例年2月上旬〜3月下旬です。梅は約1,500本です。"
+      "en": "Opens in early February, day not announced. 9am to 4pm, 1,500 yen. About 1,500 trees.",
+      "ja": "2月上旬から公開（初日は未発表）。9時から16時、1,500円。梅は約1,500本です。"
     },
     "popular": false,
-    "source": "https://kitanotenmangu.or.jp/guidance/baien/",
-    "checked": "2026-12-02"
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=15878",
+    "checked": "2027-01-01"
   },
   {
     "id": "kitano-tenmangu-baikasai-2027",
@@ -3126,12 +3142,12 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Beans thrown from the dance stage at 1pm. In rain it may be cancelled.",
-      "ja": "13時から舞殿で豆まき。雨の日は中止になることがあります。"
+      "en": "Beans at 1pm, may be cancelled in rain. Seniors and children up to 12 may not join the catching.",
+      "ja": "13時から舞殿で豆まき（雨の日は中止も）。高齢の方と小学生以下は豆拾いに参加できません。"
     },
     "popular": false,
     "source": "https://www.hachimangu.or.jp/activity/news/1541",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "times": [
       {
         "label": {
@@ -3191,12 +3207,21 @@
       "ja": "節分"
     },
     "line": {
-      "en": "Sumo people and celebrities throw beans beside Tokyo Tower.",
-      "ja": "角界や芸能界の人たちも豆をまきます。"
+      "en": "Sumo people and celebrities throw beans at 12:20pm in front of the main hall.",
+      "ja": "12時20分から大殿前で豆まき。角界や芸能界の人たちも豆をまきます。"
     },
     "popular": false,
     "source": "https://www.zojoji.or.jp/event/ev_setsubun.html",
-    "checked": "2026-12-30"
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Bean-throwing",
+          "ja": "豆まき"
+        },
+        "at": "2027-02-03T12:20:00+09:00"
+      }
+    ]
   },
   {
     "id": "hie-jinja-setsubun-2027",
@@ -3907,12 +3932,21 @@
       "ja": "針供養会"
     },
     "line": {
-      "en": "Old needles are pressed into soft tofu at Awashima-do, with thanks.",
-      "ja": "淡島堂で、使い終えた針を豆腐に刺して供養します。"
+      "en": "Old needles are pressed into soft tofu at Awashima-do, with thanks. Service at 11am.",
+      "ja": "淡島堂で、使い終えた針を豆腐に刺して供養します。法要は11時です。"
     },
     "popular": false,
-    "source": "https://www.senso-ji.jp/annual_event/06.html",
-    "checked": "2026-12-30"
+    "source": "https://www.senso-ji.jp/info/monthly.html",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Service",
+          "ja": "法要"
+        },
+        "at": "2027-02-08T11:00:00+09:00"
+      }
+    ]
   },
   {
     "id": "kashihara-jingu-kigensai-2027",
@@ -3927,12 +3961,12 @@
       "ja": "紀元祭"
     },
     "line": {
-      "en": "The most important rite of the year here, from 11am.",
-      "ja": "11時から。この神社でもっとも大切な祭典です。"
+      "en": "The most important rite of the year here, from 11am. A seat needs an application in advance.",
+      "ja": "11時から。この神社でもっとも大切な祭典です。参列には事前の申し込みが必要です。"
     },
     "popular": false,
     "source": "https://kashiharajingu.or.jp/news/14650.html",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "times": [
       {
         "label": {
@@ -10370,18 +10404,18 @@
       33
     ],
     "kind": "festival",
-    "start": "2027-10-01",
-    "end": "2027-10-05",
+    "start": "2027-09-04",
+    "end": "2027-09-20",
     "title": {
-      "en": "Zuiki Festival",
-      "ja": "北野祭（ずいき祭）"
+      "en": "Kitano Festival",
+      "ja": "北野祭"
     },
     "line": {
-      "en": "A portable shrine decorated with vegetables is on show; processions Oct 1 and 4.",
-      "ja": "野菜で飾ったずいき御輿が御旅所に出ます。行列は1日と4日です。"
+      "en": "Main rite on September 4, processions on September 12 and 19. In 2027 it is in September, not October.",
+      "ja": "例祭は4日、行列は12日と19日です。2027年は10月ではなく9月に行われます。"
     },
-    "source": "https://kitanotenmangu.or.jp/event/",
-    "checked": "2026-12-31"
+    "source": "https://kitanotenmangu.or.jp/hanmantousai/",
+    "checked": "2027-01-01"
   },
   {
     "id": "todai-ji-secret-statue-opens-2027",
