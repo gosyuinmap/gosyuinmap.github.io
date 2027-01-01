@@ -11937,5 +11937,108 @@
     },
     "source": "https://www.koamijinja.or.jp/topics/",
     "checked": "2027-01-01"
+  },
+  {
+    "id": "sumidagawa-seven-lucky-gods-2027",
+    "slots": [
+      733,
+      734,
+      817
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Sumidagawa Seven Lucky Gods",
+      "ja": "隅田川七福神めぐり"
+    },
+    "line": {
+      "en": "Six stops along the Sumida River, about 4 km on foot. Goshuin from 9am to about 4pm.",
+      "ja": "隅田川沿いの六か所、歩いて約4キロ。御朱印は9時から16時ごろまで。"
+    },
+    "source": "https://visit-sumida.jp/event/shichifukujin2027/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "shinjuku-seven-lucky-gods-2027",
+    "slots": [
+      606,
+      1131,
+      1134,
+      1150,
+      1159
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Shinjuku Seven Lucky Gods",
+      "ja": "新宿山ノ手七福神"
+    },
+    "line": {
+      "en": "Seven stops from Shinjuku to Kagurazaka, about 3.5 hours. 9am to 5pm, goshuin 400 yen at each.",
+      "ja": "新宿から神楽坂まで七つの社寺、約3時間半。9時から17時、御朱印は一か所400円。"
+    },
+    "source": "https://www.kanko-shinjuku.jp/course/-/article_2809.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "shibamata-seven-lucky-gods-2027",
+    "slots": [
+      51
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "title": {
+      "en": "Shibamata Seven Lucky Gods",
+      "ja": "柴又七福神めぐり"
+    },
+    "line": {
+      "en": "Seven temples in one to two hours, all January this year. 9am to 4pm, goshuin 500 yen in a book.",
+      "ja": "七つのお寺を1〜2時間で。今年から1月いっぱい、9時から16時。御朱印帳には500円。"
+    },
+    "source": "https://www.katsushika-kanko.com/feature/206.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "tokai-seven-lucky-gods-2027",
+    "slots": [
+      103,
+      404
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Tokai Seven Lucky Gods",
+      "ja": "東海七福神めぐり"
+    },
+    "line": {
+      "en": "Seven stops along the old Tokaido road in Shinagawa, 9am to 5pm. Ends on Coming of Age Day.",
+      "ja": "旧東海道沿いの七つの社寺。9時から17時、成人の日まで。"
+    },
+    "source": "https://shinagawa-kanko.or.jp/recommended_route/toukaishichifukujin/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kawagoe-seven-lucky-gods-2027",
+    "slots": [
+      223,
+      742
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Kawagoe Seven Lucky Gods",
+      "ja": "小江戸川越七福神"
+    },
+    "line": {
+      "en": "Seven temples, about 6 km, half a day. 9am to 4pm. Also on the 1st of every month.",
+      "ja": "七つのお寺を歩いて約6キロ、半日ほど。9時から16時。毎月1日にも回れます。"
+    },
+    "source": "https://kawagoe.com/7fukujin/",
+    "checked": "2027-01-01"
   }
 ]
