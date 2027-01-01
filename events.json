@@ -12096,5 +12096,675 @@
         "at": "2027-01-04T13:30:00+09:00"
       }
     ]
+  },
+  {
+    "id": "senso-ji-buddhas-birthday-2027",
+    "slots": [
+      2
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "Three flower halls with the baby Buddha: inside the main hall, in front of it and by the pagoda.",
+      "ja": "誕生仏をまつる花御堂が、本堂の中と前、五重塔の前に置かれます。"
+    },
+    "source": "https://www.senso-ji.jp/annual_event/09.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "zojo-ji-buddhas-birthday-2027",
+    "slots": [
+      10
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "From 11am, pour sweet tea over the baby Buddha in front of the main hall. Free tea to drink.",
+      "ja": "11時から大殿の前で、お釈迦さまに甘茶をかけてお祝いします。甘茶も無料でいただけます。"
+    },
+    "source": "https://www.zojoji.or.jp/event/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ikegami-honmon-ji-buddhas-birthday-2027",
+    "slots": [
+      52
+    ],
+    "kind": "ritual",
+    "start": "2027-04-04",
+    "end": "2027-04-04",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "Children pull a white elephant carrying the flower hall. Free sweet tea in front of the Daido.",
+      "ja": "子どもたちが、花御堂をのせた白い象を引きます。大堂の前で甘茶の無料接待もあります。"
+    },
+    "source": "https://honmonji.jp/outline/gyoji.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kawasaki-daishi-buddhas-birthday-2027",
+    "slots": [
+      23
+    ],
+    "kind": "ritual",
+    "start": "2027-04-01",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "All week, sweet tea is poured over the baby Buddha, and visitors are given a cup.",
+      "ja": "8日までの毎日、花御堂の誕生仏に甘茶をかけてお祝いします。甘茶の接待もあります。"
+    },
+    "source": "https://www.kawasakidaishi.com/event/apr/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "naritasan-buddhas-birthday-2027",
+    "slots": [
+      85
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "The birthday rite is today. In April, sweet tea is poured over the baby Buddha by the Shaka Hall.",
+      "ja": "お釈迦さまの誕生を祝う法要の日。4月は、釈迦堂の前で誕生仏に甘茶を注ぎます。"
+    },
+    "source": "https://www.naritasan.or.jp/monthly/gyoji_year/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "hasedera-kamakura-buddhas-birthday-2027",
+    "slots": [
+      21
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "Sweet tea for the baby Buddha, and a cup for visitors too.",
+      "ja": "誕生仏に甘茶をかけてお祝いします。お参りの人にも甘茶がふるまわれます。"
+    },
+    "source": "https://www.hasedera.jp/event/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "engaku-ji-buddhas-birthday-2027",
+    "slots": [
+      73
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "The birthday rite is at 10am in the Butsuden hall. Visitors may watch.",
+      "ja": "10時から、仏殿でお釈迦さまの誕生を祝う法要。見学できます。"
+    },
+    "source": "https://www.engakuji.or.jp/events/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "todai-ji-buddhas-birthday-2027",
+    "slots": [
+      42
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "Pour sweet tea over the baby Buddha in front of the Great Buddha Hall, just after 8am to about 5pm.",
+      "ja": "大仏殿の正面の花御堂で、8時すぎから17時ごろまで、誕生仏に甘茶をかけられます。"
+    },
+    "source": "https://narashikanko.or.jp/event/detail_10279.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kofuku-ji-buddhas-birthday-2027",
+    "slots": [
+      44
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "Rite at 10am in front of the Nan'endo. Afterwards sweet tea is poured and served.",
+      "ja": "10時から南円堂の前で法要。そのあと誕生仏に甘茶をそそぎ、甘茶のふるまいもあります。"
+    },
+    "source": "https://narashikanko.or.jp/event/detail_10244.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "horyu-ji-buddhas-birthday-2027",
+    "slots": [
+      166
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "In the Jikido hall, sweet tea is poured over a statue of the newborn Buddha.",
+      "ja": "食堂で、お釈迦さまの誕生仏に甘茶をそそいでお祝いします。"
+    },
+    "source": "https://www.horyuji.or.jp/gyouji/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "sanjusangendo-buddhas-birthday-2027",
+    "slots": [
+      152
+    ],
+    "kind": "ritual",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "Ladle sweet tea over the baby Buddha in a little hall of flowers. Visitors get a cup too.",
+      "ja": "花で飾った花御堂の誕生仏に、ひしゃくで甘茶をかけます。甘茶の接待もあります。"
+    },
+    "source": "https://www.sanjusangendo.jp/event/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "gango-ji-buddhas-birthday-2027",
+    "slots": [
+      301
+    ],
+    "kind": "ritual",
+    "start": "2027-05-08",
+    "end": "2027-05-08",
+    "title": {
+      "en": "Buddha's birthday",
+      "ja": "花まつり"
+    },
+    "line": {
+      "en": "A month after the others, by the old calendar. Pour sweet tea over the baby Buddha, 9am to 4:30pm.",
+      "ja": "旧暦に合わせて、ひと月遅れの花まつり。9時から16時30分まで、甘茶をかけられます。"
+    },
+    "source": "https://narashikanko.or.jp/event/detail_10318.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kiyomizu-dera-spring-night-opening-2027",
+    "slots": [
+      29
+    ],
+    "kind": "illumination",
+    "start": "2027-03-26",
+    "end": "2027-04-04",
+    "title": {
+      "en": "Cherry blossoms by night",
+      "ja": "春の夜間特別拝観"
+    },
+    "line": {
+      "en": "Evening opening in the cherry season; last entry 9pm, gate closes 9:30pm.",
+      "ja": "桜の季節の夜間拝観です。受付は21時まで、21時30分に閉門します。"
+    },
+    "source": "https://www.kiyomizudera.or.jp/event/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "to-ji-cherry-night-2027",
+    "slots": [
+      153
+    ],
+    "kind": "illumination",
+    "start": "2027-03-18",
+    "end": "2027-04-18",
+    "title": {
+      "en": "Cherry blossoms by night",
+      "ja": "夜桜ライトアップ"
+    },
+    "line": {
+      "en": "Cherry trees lit up, with the Kondo and Kodo halls open at night. 1,000 yen.",
+      "ja": "夜桜のライトアップと、金堂と講堂の夜間特別拝観。大人1,000円です。"
+    },
+    "source": "https://toji.or.jp/admission/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "to-ji-fresh-green-night-2027",
+    "slots": [
+      153
+    ],
+    "kind": "illumination",
+    "start": "2027-04-28",
+    "end": "2027-05-09",
+    "title": {
+      "en": "Fresh green by night",
+      "ja": "新緑ライトアップ"
+    },
+    "line": {
+      "en": "Young leaves lit up, with the Kondo and Kodo halls open at night. 1,000 yen.",
+      "ja": "新緑のライトアップと、金堂と講堂の夜間特別拝観。大人1,000円です。"
+    },
+    "source": "https://toji.or.jp/admission/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kimiidera-cherry-festival-2027",
+    "slots": [
+      189
+    ],
+    "kind": "bloom",
+    "start": "2027-03-20",
+    "end": "2027-04-20",
+    "title": {
+      "en": "Cherry blossom festival",
+      "ja": "桜祭り"
+    },
+    "line": {
+      "en": "Known for flowering early. One tree here is the weather office's sample tree for the region.",
+      "ja": "早咲きの桜の名所。境内には、気象台が観測に使う標準木があります。"
+    },
+    "source": "https://www.city.wakayama.wakayama.jp/kankou/nenkangyoji/1006611.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kanda-myojin-grass-ring-2027",
+    "slots": [
+      4
+    ],
+    "kind": "ritual",
+    "start": "2027-06-15",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "Walk through the big ring: left, right, left. Rites on June 30 at 11am and 3pm, open to anybody.",
+      "ja": "境内の大きな茅の輪を、左、右、左とくぐります。30日11時と15時の大祓は、誰でも参列できます。"
+    },
+    "source": "https://www.kandamyoujin.or.jp/event/detail/?id=135",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "nezu-jinja-grass-ring-2027",
+    "slots": [
+      6
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "Rite at 5pm in front of the Karamon gate, open to anybody. The ring is up from about June 18.",
+      "ja": "17時から唐門の前で大祓。誰でも参列できます。茅の輪は6月18日ごろから立っています。"
+    },
+    "source": "https://nedujinja.or.jp/saiten/oharae/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "tokyo-daijingu-grass-ring-2027",
+    "slots": [
+      7
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "The half-year purification, with the big grass ring. Rites at 2pm and 4pm.",
+      "ja": "半年の穢れをはらう大祓で、茅の輪くぐりがあります。14時と16時の2回です。"
+    },
+    "source": "https://www.tokyodaijingu.or.jp/saiten/index.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "hie-jinja-grass-ring-2027",
+    "slots": [
+      5
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "Purification at 3pm. Walk through the grass ring three times: left, right, left.",
+      "ja": "15時から大祓。茅の輪を、左、右、左と八の字に三度くぐります。"
+    },
+    "source": "https://www.hiejinja.net/events/oharai/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "atago-jinja-thousand-day-visit-2027",
+    "slots": [
+      12
+    ],
+    "kind": "ritual",
+    "start": "2027-06-23",
+    "end": "2027-06-24",
+    "title": {
+      "en": "Thousand-day visit",
+      "ja": "千日詣り"
+    },
+    "line": {
+      "en": "Walk the grass ring these two days and, by tradition, one visit counts for a thousand.",
+      "ja": "この両日に茅の輪をくぐってお参りすると、千日分のご利益があると伝わります。"
+    },
+    "source": "https://www.atago-jinja.com/event/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "tsurugaoka-hachimangu-grass-ring-2027",
+    "slots": [
+      19
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "The half-year purification, with the big grass ring. Anybody may take part.",
+      "ja": "半年の穢れをはらう大祓で、茅の輪くぐりがあります。誰でも参加できます。"
+    },
+    "source": "https://www.hachimangu.or.jp/matsuri/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "yasaka-jinja-grass-ring-2027",
+    "slots": [
+      30
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "Purification at 3pm, with the big grass ring.",
+      "ja": "15時から大祓式。茅の輪くぐりがあります。"
+    },
+    "source": "https://www.yasaka-jinja.or.jp/event/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "yasaka-jinja-eki-jinja-grass-ring-2027",
+    "slots": [
+      30
+    ],
+    "kind": "ritual",
+    "start": "2027-07-31",
+    "end": "2027-07-31",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "The last rite of the Gion festival month: a grass ring at the small Eki Shrine, 10am.",
+      "ja": "祇園祭の終わりの神事。10時から境内の疫神社で夏越祭があり、茅の輪をくぐります。"
+    },
+    "source": "https://www.yasaka-jinja.or.jp/event/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "omiwa-jinja-grass-ring-2027",
+    "slots": [
+      486
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "Purification at 3pm with the ring rite of Miwa, in front of the prayer hall.",
+      "ja": "15時から祈祷殿の前で、夏越の大祓と「みわの茅の輪神事」があります。"
+    },
+    "source": "https://oomiwa.or.jp/omatsuri/nenkan/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "futami-okitama-grass-ring-2027",
+    "slots": [
+      361
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "Purification at 3pm. It ends with everybody's walk through the grass ring.",
+      "ja": "15時から大祓。祭典の終わりに茅の輪くぐりがあります。"
+    },
+    "source": "https://futamiokitamajinja.or.jp/event/summer",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "tsubaki-grand-shrine-grass-ring-2027",
+    "slots": [
+      335
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Walk the grass ring",
+      "ja": "茅の輪くぐり"
+    },
+    "line": {
+      "en": "Purification at 2pm, then the walk through the grass ring at 2:30pm.",
+      "ja": "14時から夏越の大祓、14時30分から茅の輪くぐりです。"
+    },
+    "source": "https://www.kankomie.or.jp/event/20960",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "heian-jingu-summer-purification-2027",
+    "slots": [
+      34
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Summer purification",
+      "ja": "夏越の大祓"
+    },
+    "line": {
+      "en": "The shrine's purification for the first half of the year, at 4pm.",
+      "ja": "今年前半の穢れをはらう大祓式。16時からです。"
+    },
+    "source": "https://www.heianjingu.or.jp/ritual/annual/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "sumiyoshi-taisha-summer-purification-2027",
+    "slots": [
+      36
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Summer purification",
+      "ja": "夏越の大祓"
+    },
+    "line": {
+      "en": "The shrine's purification for the first half of the year, at 4pm.",
+      "ja": "今年前半の穢れをはらう大祓式。16時からです。"
+    },
+    "source": "https://sumiyoshitaisha.net/events/annualevents/06.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "asakusa-jinja-summer-purification-2027",
+    "slots": [
+      14
+    ],
+    "kind": "ritual",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "title": {
+      "en": "Summer purification",
+      "ja": "夏越の大祓"
+    },
+    "line": {
+      "en": "The shrine's purification for the first half of the year, at 3pm.",
+      "ja": "今年前半の穢れをはらう大祓。15時からです。"
+    },
+    "source": "https://asakusajinja.jp/asakusajinja/yearly/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "meiji-jingu-shichi-go-san-2027",
+    "slots": [
+      1
+    ],
+    "kind": "ritual",
+    "start": "2027-11-15",
+    "end": "2027-11-15",
+    "showFrom": "2027-11-01",
+    "title": {
+      "en": "Shichi-Go-San",
+      "ja": "七五三詣"
+    },
+    "line": {
+      "en": "Boys of 5 and girls of 3 and 7 come for a prayer, on or around this day.",
+      "ja": "5歳の男の子と、3歳、7歳の女の子のお祝い。この日の前後にお参りします。"
+    },
+    "source": "https://www.meijijingu.or.jp/en/feelshinto/7.php",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "dazaifu-tenmangu-shichi-go-san-2027",
+    "slots": [
+      48
+    ],
+    "kind": "ritual",
+    "start": "2027-11-15",
+    "end": "2027-11-15",
+    "showFrom": "2027-11-01",
+    "title": {
+      "en": "Shichi-Go-San festival",
+      "ja": "七五三祭"
+    },
+    "line": {
+      "en": "At 9:30am in the main hall. Anybody may attend after signing in at the desk.",
+      "ja": "9時30分から御本殿で。受付をすませれば、誰でも参列できます。"
+    },
+    "source": "https://www.dazaifutenmangu.or.jp/omatsuri/shichigosan",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "yasaka-jinja-shichi-go-san-2027",
+    "slots": [
+      30
+    ],
+    "kind": "ritual",
+    "start": "2027-11-15",
+    "end": "2027-11-15",
+    "showFrom": "2027-11-01",
+    "title": {
+      "en": "Shichi-Go-San",
+      "ja": "七五三詣"
+    },
+    "line": {
+      "en": "Prayers for children from early October to the end of November, 9am to 4pm.",
+      "ja": "七五三の祈祷は、10月初めから11月末ごろまで。受付は9時から16時です。"
+    },
+    "source": "https://www.yasaka-jinja.or.jp/sanpai/rites-of-life/shichigosan/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kasuga-taisha-shichi-go-san-2027",
+    "slots": [
+      41
+    ],
+    "kind": "ritual",
+    "start": "2027-11-15",
+    "end": "2027-11-15",
+    "showFrom": "2027-11-01",
+    "title": {
+      "en": "Shichi-Go-San",
+      "ja": "七五三詣"
+    },
+    "line": {
+      "en": "Prayers for children from October 1 to the end of November, 9am to 4pm. No booking.",
+      "ja": "七五三の祈祷は、10月1日から11月末まで。9時から16時、予約はいりません。"
+    },
+    "source": "https://www.kasugataisha.or.jp/kitou/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kawasaki-daishi-shichi-go-san-2027",
+    "slots": [
+      23
+    ],
+    "kind": "ritual",
+    "start": "2027-11-15",
+    "end": "2027-11-15",
+    "showFrom": "2027-11-01",
+    "title": {
+      "en": "Shichi-Go-San",
+      "ja": "七五三詣"
+    },
+    "line": {
+      "en": "All November is the month of prayers for children. No booking needed.",
+      "ja": "11月いっぱいが、七五三と子育ての祈祷の月。予約はいりません。"
+    },
+    "source": "https://www.kawasakidaishi.com/iwaigoto/",
+    "checked": "2027-01-01"
   }
 ]
