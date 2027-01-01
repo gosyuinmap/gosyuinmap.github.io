@@ -508,6 +508,19 @@ DESCRIPTION:Hina dolls and hanging ornaments line the 118 steps up to the
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-oto-matsuri-kamikura-jinja-2027-02-06@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:Oto Matsuri\, Kamikura Jinja
+LOCATION:Kamikura Jinja\, Shingu\, Wakayama\, Japan
+DESCRIPTION:About 2\,000 men in white run down 538 stone steps at night wit
+ h torches. Same date every year or fixed rule\, 2027 not yet printed: chec
+ k before you go. Source: https://kumanohayatama.jp/gotobiki/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-hatsuuma-fushimi-inari-taisha-2027-02-08@gosyuinmap.github.io
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -557,6 +570,21 @@ DESCRIPTION:The 131st Mito plum festival at Kairakuen next door\, Feb 11 t
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-hachinohe-enburi-chojasan-shinra-shrine-and-city-center-2027-02-17
+ @gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:Hachinohe Enburi\, Chojasan Shinra Shrine and city center
+LOCATION:Chojasan Shinra Shrine and city center\, Hachinohe\, Aomori\, Japa
+ n
+DESCRIPTION:More than 30 groups dance for a good harvest. All together on F
+ eb 17 at 10:40am. Source: https://visithachinohe.com/stories/enburi_schedu
+ le/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-weeping-plum-and-camellia-festival-jonan-gu-2027-02-18@gosyuinmap
  .github.io
 DTSTAMP:20270101T000000Z
@@ -570,6 +598,19 @@ DESCRIPTION:150 weeping plums\; usually best late Feb to early Mar. Source
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-konomiya-naked-festival-konomiya-shrine-2027-02-19@gosyuinmap.gith
+ ub.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+TRANSP:TRANSPARENT
+SUMMARY:Konomiya Naked Festival\, Konomiya Shrine
+LOCATION:Konomiya Shrine\, Inazawa\, Aichi\, Japan
+DESCRIPTION:Crowds of men in loincloths push to touch one chosen man. Start
+ s 3pm. Source: https://www.konomiya.or.jp/public/hadaka/
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-big-hina-festival-tomisaki-shrine-2027-02-20@gosyuinmap.github.io
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270220
@@ -579,6 +620,19 @@ SUMMARY:Big Hina Festival\, Tomisaki Shrine
 LOCATION:Tomisaki Shrine\, Katsuura\, Chiba\, Japan
 DESCRIPTION:About 1\,800 hina dolls fill the 60 stone steps of the shrine\
  , lit up at dusk. Source: https://maruchiba.jp/event/detail_15934.html
+URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-godairiki-san-daigo-ji-2027-02-23@gosyuinmap.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:Godairiki-san\, Daigo-ji
+LOCATION:Daigo-ji\, Kyoto\, Japan
+DESCRIPTION:Men lift rice cakes of 150 kg at 11am\, women 90 kg at 1pm. The
+  longest lift wins. Source: https://ja.kyoto.travel/event/single.php?event
+ _id=3928
 URL:https://gosyuinmap.github.io/guides/japan-festival-calendar-2027.html
 END:VEVENT
 BEGIN:VEVENT

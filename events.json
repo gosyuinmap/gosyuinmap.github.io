@@ -12766,5 +12766,341 @@
     },
     "source": "https://www.kawasakidaishi.com/iwaigoto/",
     "checked": "2027-01-01"
+  },
+  {
+    "id": "kamikura-oto-matsuri-2027",
+    "slots": [
+      551
+    ],
+    "kind": "festival",
+    "start": "2027-02-06",
+    "end": "2027-02-06",
+    "title": {
+      "en": "Oto Matsuri",
+      "ja": "御燈祭り"
+    },
+    "line": {
+      "en": "Every Feb 6, about 2,000 men in white run down 538 stone steps at night with torches.",
+      "ja": "毎年2月6日。白装束の上り子およそ2千人が、松明を手に538段の石段を駆け下ります。"
+    },
+    "source": "https://kumanohayatama.jp/gotobiki/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "daigo-ji-godairiki-2027",
+    "slots": [
+      151
+    ],
+    "kind": "festival",
+    "start": "2027-02-23",
+    "end": "2027-02-23",
+    "title": {
+      "en": "Godairiki-san",
+      "ja": "五大力さん"
+    },
+    "line": {
+      "en": "Who can hold it longest? Men lift rice cakes of 150 kg, women of 90 kg.",
+      "ja": "男性は150キロ、女性は90キロの鏡餅を抱え上げ、その時間を競います。"
+    },
+    "source": "https://ja.kyoto.travel/event/single.php?event_id=3928",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Men lift",
+          "ja": "男性の部"
+        },
+        "at": "2027-02-23T11:00:00+09:00"
+      },
+      {
+        "label": {
+          "en": "Women lift",
+          "ja": "女性の部"
+        },
+        "at": "2027-02-23T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "anamori-inari-hatsuuma-2027",
+    "slots": [
+      108
+    ],
+    "kind": "festival",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "title": {
+      "en": "Hatsuuma",
+      "ja": "初午祭"
+    },
+    "line": {
+      "en": "The festival of the Inari shrines, on the first Day of the Horse in February.",
+      "ja": "2月最初の午の日に行う、お稲荷さんの祭りです。"
+    },
+    "source": "https://anamori.jp/",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "初午祭"
+        },
+        "at": "2027-02-08T11:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "anamori-inari-ninouma-2027",
+    "slots": [
+      108
+    ],
+    "kind": "ritual",
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "title": {
+      "en": "Second Horse day rite",
+      "ja": "二ノ午祭"
+    },
+    "line": {
+      "en": "A rite at noon on the second Day of the Horse in February.",
+      "ja": "2月で2回目の午の日。正午から神事があります。"
+    },
+    "source": "https://anamori.jp/",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "二ノ午祭"
+        },
+        "at": "2027-02-20T12:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "oji-inari-kite-market-2027",
+    "slots": [
+      54
+    ],
+    "kind": "festival",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "title": {
+      "en": "Kite market",
+      "ja": "凧市"
+    },
+    "line": {
+      "en": "Usually 10am to 6pm on the Horse days of February. Kites are a charm against fire.",
+      "ja": "例年、2月の午の日の10時から18時。凧は火事よけのお守りとされてきました。"
+    },
+    "source": "https://www.gotokyo.org/en/spot/ev166/index.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "oji-inari-kite-market-second-2027",
+    "slots": [
+      54
+    ],
+    "kind": "festival",
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "title": {
+      "en": "Kite market, second day",
+      "ja": "凧市（二の午）"
+    },
+    "line": {
+      "en": "Usually 10am to 6pm on the Horse days of February. Kites are a charm against fire.",
+      "ja": "例年、2月の午の日の10時から18時。凧は火事よけのお守りとされてきました。"
+    },
+    "source": "https://www.gotokyo.org/en/spot/ev166/index.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "toyokawa-inari-tokyo-hatsuuma-2027",
+    "slots": [
+      55
+    ],
+    "kind": "festival",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "title": {
+      "en": "Hatsuuma",
+      "ja": "初午祭"
+    },
+    "line": {
+      "en": "Held every year on the first Day of the Horse in February.",
+      "ja": "毎年、2月最初の午の日に行われます。"
+    },
+    "source": "https://www.toyokawainari-tokyo.jp/event.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kasama-inari-hatsuuma-2027",
+    "slots": [
+      231
+    ],
+    "kind": "festival",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "title": {
+      "en": "Hatsuuma",
+      "ja": "初午祭"
+    },
+    "line": {
+      "en": "A rite at 7:30am that prays for a good growing season.",
+      "ja": "朝7時30分から。作物の実りと、すべてのものの蘇りを願います。"
+    },
+    "source": "https://www.kasama.or.jp/event/index.html",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "初午祭"
+        },
+        "at": "2027-02-08T07:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kasama-inari-old-hatsuuma-2027",
+    "slots": [
+      231
+    ],
+    "kind": "festival",
+    "start": "2027-03-16",
+    "end": "2027-03-16",
+    "title": {
+      "en": "Hatsuuma, old calendar",
+      "ja": "旧初午祭"
+    },
+    "line": {
+      "en": "Hatsuuma again, by the old calendar, at 7:30am.",
+      "ja": "旧暦の2月に行う、もうひとつの初午祭。朝7時30分からです。"
+    },
+    "source": "https://www.kasama.or.jp/event/index.html",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "旧初午祭"
+        },
+        "at": "2027-03-16T07:30:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "kasama-inari-ema-2027",
+    "slots": [
+      231
+    ],
+    "kind": "festival",
+    "start": "2027-03-21",
+    "end": "2027-03-21",
+    "title": {
+      "en": "Ema fire rite",
+      "ja": "絵馬炎上祭"
+    },
+    "line": {
+      "en": "At 10am, ema plaques with the wishes of visitors are blessed and burned.",
+      "ja": "10時から。願いごとの書かれた絵馬に祈りをささげ、お焚き上げします。"
+    },
+    "source": "https://www.kasama.or.jp/event/index.html",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Rite",
+          "ja": "絵馬祭"
+        },
+        "at": "2027-03-21T10:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "yutoku-inari-hatsuuma-2027",
+    "slots": [
+      275
+    ],
+    "kind": "festival",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "title": {
+      "en": "Hatsuuma",
+      "ja": "初午祭"
+    },
+    "line": {
+      "en": "Held every year on the first Day of the Horse in February.",
+      "ja": "毎年、2月最初の午の日に行われます。"
+    },
+    "source": "https://www.yutokusan.jp/event/annual/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "yutoku-inari-main-festival-2027",
+    "slots": [
+      275
+    ],
+    "kind": "festival",
+    "start": "2027-03-04",
+    "end": "2027-03-04",
+    "title": {
+      "en": "Main festival of the year",
+      "ja": "例大祭"
+    },
+    "line": {
+      "en": "The shrine's main festival, every year on the first Day of the Horse in March.",
+      "ja": "神社でいちばん大切な祭り。毎年、3月最初の午の日に行われます。"
+    },
+    "source": "https://www.yutokusan.jp/event/annual/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "toyokawa-inari-hatsuuma-2027",
+    "slots": [
+      192
+    ],
+    "kind": "festival",
+    "start": "2027-03-16",
+    "end": "2027-03-16",
+    "title": {
+      "en": "Hatsuuma",
+      "ja": "初午祭"
+    },
+    "line": {
+      "en": "Hatsuuma by the old calendar, which puts it in March this year.",
+      "ja": "旧暦の2月最初の午の日に行うため、今年は3月です。"
+    },
+    "source": "https://www.toyokawainari.jp/event/year",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "kasuga-matsuri-2027",
+    "slots": [
+      41
+    ],
+    "kind": "festival",
+    "start": "2027-03-13",
+    "end": "2027-03-13",
+    "title": {
+      "en": "Kasuga Matsuri",
+      "ja": "春日祭"
+    },
+    "line": {
+      "en": "The shrine prepares for this festival with rites from Mar 10. It starts at 9am.",
+      "ja": "3月10日から準備の神事を重ねて迎える祭り。朝9時に始まります。"
+    },
+    "source": "https://www.kasugataisha.or.jp/calendar/",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Starts",
+          "ja": "始まり"
+        },
+        "at": "2027-03-13T09:00:00+09:00"
+      }
+    ]
   }
 ]
