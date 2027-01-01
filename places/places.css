@@ -32,16 +32,3 @@
 .place-stamp .store-badge { margin-top: 6px; height: 44px; padding: 0 14px 0 10px; }
 .place-stamp .store-badge b { font-size: 18px; }
 .place-stamp .store-badge small { font-size: 10px; }
-.experiences { margin: 28px 0; padding: 16px 18px; background: var(--paper-raised); border: 1px solid var(--line); border-radius: 14px; }
-.experiences h2 { margin-top: 0; padding-top: 0; border-top: 0; }
-.experiences-link { display: inline-block; margin: 4px 0 2px; padding: 10px 16px; border-radius: 999px; background: var(--shu); color: var(--shu-ink); text-decoration: none; font-weight: 600; }
-.experiences-link:hover { filter: brightness(1.05); }
-.experiences .fine { margin-bottom: 0; font-size: 14px; color: var(--ink-soft); }
-main .experiences ul.experiences-list { list-style: none; margin: 12px 0 4px; padding: 0; }
-.experiences-list li { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0; padding: 14px 0; border-top: 1px solid var(--line); }
-.experiences-list h3 { margin: 0; font-size: 17px; line-height: 1.35; }
-.experiences-list p { margin: 4px 0 0; }
-.experiences-facts { font-size: 14px; color: var(--ink-soft); }
-.experiences-facts span { display: inline-block; margin-right: 14px; }
-.experiences-list .experiences-link { flex: none; margin: 0; }
-@media (max-width: 520px) { .experiences-list li { flex-direction: column; align-items: flex-start; gap: 10px; } .experiences-list .experiences-link { align-self: stretch; text-align: center; } }

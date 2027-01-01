@@ -1,45 +1,1003 @@
 {
-  "about": "Picked experiences for place pages, read by add_experiences.py. Price (US dollars, the lowest shown), rating and number of reviews as read on each activity on GetYourGuide on the day in 'checked'. 30 days after that day the script leaves those three out by itself. After looking them up again, change the numbers and the day. Activities with fewer than 10 reviews carry no rating.",
-  "checked": "2027-01-01",
-  "places": {
-    "kiyomizu-dera": {"title": "Make a half day of Kiyomizu-dera", "list": "kiyomizu-dera-l110037", "items": [
-      {"key": "tea", "name": "Tea ceremony in a garden tea house", "text": "50 minutes near the temple. A quiet stop after the climb.", "path": "kyoto-l96826/kyoto-tea-ceremony-in-a-traditional-tea-house-in-kiyomizu-t551173", "price": 54, "rating": 4.8, "reviews": 4773},
-      {"key": "gion", "name": "Gion walk: hidden streets and geisha culture", "text": "100 minutes to 2 hours with a guide. Starts by the Shijo Bridge.", "path": "kyoto-l96826/kyoto-gion-2-hour-geisha-culture-history-walking-tour-t1003441", "price": 9, "rating": 4.9, "reviews": 1523},
-      {"key": "ebike", "name": "Kyoto backstreets by e-bike", "text": "3.5 hours with a local guide. Starts in the city center.", "path": "kyoto-l96826/kyoto-hidden-gems-e-bike-tour-with-local-japanese-guide-t823163", "price": 78, "rating": 4.8, "reviews": 410}]},
-    "fushimi-inari-taisha": {"title": "Make a half day of Fushimi Inari", "list": "fushimi-inari-taisha-l36985", "items": [
-      {"key": "hike", "name": "Hidden hiking trails of Fushimi Inari", "text": "3 hours on foot with a guide, away from the main path.", "path": "kyoto-l96826/kyoto-3-hour-fushimi-inari-shrine-hidden-hiking-tour-t329281", "price": 46, "rating": 4.9, "reviews": 350},
-      {"key": "night", "name": "Fushimi Inari by night", "text": "1 hour 45 minutes with a guide. Meet at the fox statue by Inari Station.", "path": "kyoto-l96826/kyoto-fushimi-inari-night-walking-tour-t758261", "price": 25, "rating": 4.9, "reviews": 291},
-      {"key": "ebike", "name": "E-bike to Fushimi Inari and Tofuku-ji", "text": "4 hours through the backstreets. Starts in the east of Kyoto.", "path": "kyoto-l96826/kyoto-fushimi-inari-shrine-and-tofukuji-temple-e-bike-tour-t802970", "price": 80, "rating": 5.0, "reviews": 129}]},
-    "senso-ji": {"title": "Make a half day of Senso-ji", "list": "senso-ji-temple-l183504", "items": [
-      {"key": "walk", "name": "Asakusa and Senso-ji with a guide", "text": "2 hours: Kaminarimon, Nakamise and the temple.", "path": "tokyo-l193/asakusa-sensoji-temple-walking-tour-tokyo-t586567", "price": 17, "rating": 4.8, "reviews": 2068},
-      {"key": "small", "name": "Senso-ji walk in a small group", "text": "2 hours. Starts by Asakusa Station.", "path": "tokyo-l193/tokyo-asakusa-and-tokyo-s-oldest-temple-senso-ji-tour-t695420", "price": 12, "rating": 4.9, "reviews": 1208},
-      {"key": "kimono", "name": "Kimono rental in Asakusa", "text": "Dressing and hair included, near the temple. Walk at your own pace.", "path": "tokyo-l193/tokyo-asakusa-kimono-rental-with-cafe-drink-photos-t1278736", "price": 27, "rating": 4.9, "reviews": 45}]},
-    "yasaka-jinja": {"title": "Make an evening of Yasaka Jinja", "list": "kyoto-l96826", "all": "All experiences in Kyoto", "items": [
-      {"key": "night", "name": "Gion and the geisha district by night", "text": "2 hours with a guide. Starts in Gion, near the shrine.", "path": "kyoto-l96826/kyoto-gion-geisha-district-night-time-walking-tour-t1009492", "price": 9, "rating": 4.8, "reviews": 793},
-      {"key": "food", "name": "Gion food tour", "text": "3 hours: 13 dishes at 4 local eateries. Starts by the Sanjo Bridge.", "path": "kyoto-l96826/kyoto-gion-food-tour-13-dishes-and-4-local-eateries-t1034010", "price": 69, "rating": 4.8, "reviews": 309},
-      {"key": "taiko", "name": "Taiko drum show", "text": "A 45-minute show, about 10 minutes on foot from Gion.", "path": "kyoto-l96826/real-japan-taiko-ticket-non-verbal-interactive-show-in-kyoto-t1180177", "price": 31, "rating": 4.9, "reviews": 637}]},
-    "heian-jingu": {"title": "Make a half day of Heian Jingu", "list": "kyoto-l96826", "all": "All experiences in Kyoto", "items": [
-      {"key": "bike", "name": "Bike tour from Heian Jingu", "text": "3 hours along the Philosopher's Path, the river and Gion. Starts in front of the shrine.", "path": "kyoto-l96826/kyoto-3-hour-bike-or-e-bike-heian-shrine-modern-city-tour-t1508931", "price": 43, "rating": 5.0, "reviews": 86},
-      {"key": "rickshaw", "name": "Rickshaw ride to Nanzen-ji", "text": "1 hour, for up to two people. Starts at the great torii.", "path": "kyoto-l96826/kyoto-heian-shrine-nanzenji-temple-rickshaw-tour-t1091332", "price": 135, "per": "for up to two people"}]},
-    "ise-jingu-naiku": {"title": "Make a day of Ise Jingu", "list": "ise-grand-shrine-l96700", "all": "All experiences near Ise Jingu", "items": [
-      {"key": "both", "name": "Outer and Inner Shrine in the traditional order", "text": "3.5 to 6 hours with a private guide, with the old streets of Oharaimachi.", "path": "ise-japan-l152431/ise-guided-geku-and-naiku-in-the-sacred-pilgrimage-order-t1036256", "price": 147, "rating": 4.6, "reviews": 11},
-      {"key": "nagoya", "name": "Ise Jingu and the coast from Nagoya", "text": "9 hours in a small group, with the wedded rocks. Starts at Nagoya Station.", "path": "nagoya-l32669/from-nagoya-ise-s-sacred-shrines-and-captivating-coastlines-t750302", "price": 180, "rating": 4.8, "reviews": 18},
-      {"key": "day", "name": "Inner Shrine, Meoto Iwa and Oharaimachi", "text": "5.5 hours with a private guide. Starts at Futaminoura Station.", "path": "ise-japan-l152431/ise-full-day-guided-tour-of-shrines-and-oharaimachi-t1036339", "price": 209}]},
-    "gotoku-ji": {"title": "Make a half day of Gotoku-ji", "list": "tokyo-l193", "all": "All experiences in Tokyo", "items": [
-      {"key": "shinjuku", "name": "Gotoku-ji and a Shinjuku cat cafe", "text": "2.5 hours in a small group. Starts at Shinjuku Station.", "path": "tokyo-l193/tokyo-gotokuji-cat-temple-shinjuku-cat-cafe-3d-cat-tour-t866438", "price": 53, "rating": 4.9, "reviews": 88},
-      {"key": "harajuku", "name": "Gotoku-ji and a Harajuku cat cafe", "text": "2.5 hours in a small group. Starts in Harajuku.", "path": "tokyo-l193/tokyo-gotokuji-lucky-cat-temple-harajuku-shibuya-cat-cafe-t1044344", "price": 54, "rating": 5.0, "reviews": 21},
-      {"key": "tram", "name": "Gotoku-ji, the tram and Sangenjaya", "text": "3.5 hours with a guide. Starts at Gotokuji Station.", "path": "tokyo-l193/tokyo-gotokuji-cat-temple-retro-tram-walk-t1470217", "price": 55}]},
-    "naritasan-shinshoji": {"title": "Make a half day of Naritasan", "list": "narita-l153599", "all": "All experiences in Narita", "items": [
-      {"key": "walk", "name": "Naritasan Shinshoji with a guide", "text": "1.5 to 2 hours: the temple halls and the park.", "path": "narita-l153599/narita-shinshoji-temple-highlights-walk-peace-pagoda-t1193273", "price": 49},
-      {"key": "town", "name": "Omotesando street and the temple", "text": "3 hours with a private guide. Starts at Narita Station.", "path": "narita-l153599/narita-walking-tour-omotesando-street-narita-san-temple-t758401", "price": 86},
-      {"key": "chopsticks", "name": "Make your own chopsticks", "text": "45 minutes near Narita Station. Take them home the same day.", "path": "narita-l153599/narita-private-knife-sharpening-matcha-keep-your-knife-t1377691", "price": 6, "rating": 5.0, "reviews": 28}]},
-    "todai-ji": {"title": "Make a half day of Todai-ji", "list": "todai-ji-l88573", "items": [
-      {"key": "walk", "name": "Great Buddha, Kasuga Taisha and the deer", "text": "3 hours on foot with a guide.", "path": "nara-l1707/nara-unesco-heritage-sites-deer-park-tour-with-pro-guide-t947149", "price": 79, "rating": 4.9, "reviews": 39},
-      {"key": "ebike", "name": "Nara by e-bike", "text": "3.5 hours in a small group: Todai-ji, a knife shop, the deer and a shrine.", "path": "nara-l1707/e-bike-nara-highlights-todaiji-knives-deer-shrine-t550632", "price": 86, "rating": 4.8, "reviews": 261},
-      {"key": "mochi", "name": "Deer, Great Buddha and fresh mochi", "text": "A 4-hour walk with a guide. Starts in the city center.", "path": "nara-l1707/nara-deer-great-buddha-mochi-pounding-demonstration-tour-t1120895", "price": 50, "rating": 4.6, "reviews": 99}]},
-    "tsurugaoka-hachimangu": {"title": "Make a half day of Tsurugaoka Hachimangu", "list": "kamakura-l32206", "all": "All experiences in Kamakura", "items": [
-      {"key": "samurai", "name": "Kamakura, city of samurai", "text": "3.5 hours in a small group: the shrine, the Great Buddha and Hasedera.", "path": "kamakura-l32206/kamakura-walking-tour-through-the-city-of-samurai-t878223", "price": 25, "rating": 5.0, "reviews": 51},
-      {"key": "highlights", "name": "Shrine, Great Buddha and Hasedera", "text": "4 hours with a guide. Starts at Kamakura Station.", "path": "yokohama-l2128/kamakura-4-hour-highlights-tour-with-great-buddha-temples-t1030870", "price": 68},
-      {"key": "food", "name": "Kamakura history and tastings", "text": "3 hours: the shrine, the Enoden train and the Great Buddha. Starts at Kamakura Station.", "path": "kamakura-l32206/kamakura-samurai-history-great-buddha-food-tasting-walk-t1425085", "price": 52}]}
+ "about": "One list for the whole site, read by add_experiences.py and add_guide_experiences.py. \"activities\": each one as read on its own screen on GetYourGuide on the day in \"checked\" (price: the lowest in US dollars; no rating under 10 reviews). 30 days after that day the scripts leave prices and ratings out by themselves. \"areas\": what a place in that walking area gets (the areas are those of guides/near/). \"places\": only where a place has something of its own; it goes before the area.",
+ "checked": "2027-01-01",
+ "activities": {
+  "tea": {
+   "name": "Tea ceremony in a garden tea house",
+   "text": "50 minutes near Kiyomizu-dera. A quiet stop after the climb.",
+   "path": "kyoto-l96826/kyoto-tea-ceremony-in-a-traditional-tea-house-in-kiyomizu-t551173",
+   "price": 54,
+   "rating": 4.8,
+   "reviews": 4773
+  },
+  "gion_walk": {
+   "name": "Gion walk: hidden streets and geisha culture",
+   "text": "100 minutes to 2 hours with a guide. Starts by the Shijo Bridge.",
+   "path": "kyoto-l96826/kyoto-gion-2-hour-geisha-culture-history-walking-tour-t1003441",
+   "price": 9,
+   "rating": 4.9,
+   "reviews": 1523
+  },
+  "kyoto_ebike": {
+   "name": "Kyoto backstreets by e-bike",
+   "text": "3.5 hours with a local guide. Starts in the city center.",
+   "path": "kyoto-l96826/kyoto-hidden-gems-e-bike-tour-with-local-japanese-guide-t823163",
+   "price": 78,
+   "rating": 4.8,
+   "reviews": 410
+  },
+  "inari_hike": {
+   "name": "Hidden hiking trails of Fushimi Inari",
+   "text": "3 hours on foot with a guide, away from the main path.",
+   "path": "kyoto-l96826/kyoto-3-hour-fushimi-inari-shrine-hidden-hiking-tour-t329281",
+   "price": 46,
+   "rating": 4.9,
+   "reviews": 350
+  },
+  "inari_night": {
+   "name": "Fushimi Inari by night",
+   "text": "1 hour 45 minutes with a guide. Meet at the fox statue by Inari Station.",
+   "path": "kyoto-l96826/kyoto-fushimi-inari-night-walking-tour-t758261",
+   "price": 25,
+   "rating": 4.9,
+   "reviews": 291
+  },
+  "inari_ebike": {
+   "name": "E-bike to Fushimi Inari and Tofuku-ji",
+   "text": "4 hours through the backstreets. Starts in the east of Kyoto.",
+   "path": "kyoto-l96826/kyoto-fushimi-inari-shrine-and-tofukuji-temple-e-bike-tour-t802970",
+   "price": 80,
+   "rating": 5.0,
+   "reviews": 129
+  },
+  "asakusa_walk": {
+   "name": "Asakusa and Senso-ji with a guide",
+   "text": "2 hours: Kaminarimon, Nakamise and the temple.",
+   "path": "tokyo-l193/asakusa-sensoji-temple-walking-tour-tokyo-t586567",
+   "price": 17,
+   "rating": 4.8,
+   "reviews": 2068
+  },
+  "asakusa_small": {
+   "name": "Senso-ji walk in a small group",
+   "text": "2 hours. Starts by Asakusa Station.",
+   "path": "tokyo-l193/tokyo-asakusa-and-tokyo-s-oldest-temple-senso-ji-tour-t695420",
+   "price": 12,
+   "rating": 4.9,
+   "reviews": 1208
+  },
+  "asakusa_kimono": {
+   "name": "Kimono rental in Asakusa",
+   "text": "Dressing and hair included, near Senso-ji. Walk at your own pace.",
+   "path": "tokyo-l193/tokyo-asakusa-kimono-rental-with-cafe-drink-photos-t1278736",
+   "price": 27,
+   "rating": 4.9,
+   "reviews": 45
+  },
+  "gion_night": {
+   "name": "Gion and the geisha district by night",
+   "text": "2 hours with a guide. Starts in Gion, near Yasaka Jinja.",
+   "path": "kyoto-l96826/kyoto-gion-geisha-district-night-time-walking-tour-t1009492",
+   "price": 9,
+   "rating": 4.8,
+   "reviews": 793
+  },
+  "gion_food": {
+   "name": "Gion food tour",
+   "text": "3 hours: 13 dishes at 4 local eateries. Starts by the Sanjo Bridge.",
+   "path": "kyoto-l96826/kyoto-gion-food-tour-13-dishes-and-4-local-eateries-t1034010",
+   "price": 69,
+   "rating": 4.8,
+   "reviews": 309
+  },
+  "taiko": {
+   "name": "Taiko drum show",
+   "text": "A 45-minute show, about 10 minutes on foot from Gion.",
+   "path": "kyoto-l96826/real-japan-taiko-ticket-non-verbal-interactive-show-in-kyoto-t1180177",
+   "price": 31,
+   "rating": 4.9,
+   "reviews": 637
+  },
+  "heian_bike": {
+   "name": "Bike tour from Heian Jingu",
+   "text": "3 hours along the Philosopher's Path, the river and Gion. Starts in front of Heian Jingu.",
+   "path": "kyoto-l96826/kyoto-3-hour-bike-or-e-bike-heian-shrine-modern-city-tour-t1508931",
+   "price": 43,
+   "rating": 5.0,
+   "reviews": 86
+  },
+  "rickshaw": {
+   "name": "Rickshaw ride to Nanzen-ji",
+   "text": "1 hour, for up to two people. Starts at the great torii of Heian Jingu.",
+   "path": "kyoto-l96826/kyoto-heian-shrine-nanzenji-temple-rickshaw-tour-t1091332",
+   "price": 135,
+   "per": "for up to two people"
+  },
+  "ise_both": {
+   "name": "Outer and Inner Shrine in the traditional order",
+   "text": "3.5 to 6 hours with a private guide, with the old streets of Oharaimachi.",
+   "path": "ise-japan-l152431/ise-guided-geku-and-naiku-in-the-sacred-pilgrimage-order-t1036256",
+   "price": 147,
+   "rating": 4.6,
+   "reviews": 11
+  },
+  "ise_nagoya": {
+   "name": "Ise Jingu and the coast from Nagoya",
+   "text": "9 hours in a small group, with the wedded rocks. Starts at Nagoya Station.",
+   "path": "nagoya-l32669/from-nagoya-ise-s-sacred-shrines-and-captivating-coastlines-t750302",
+   "price": 180,
+   "rating": 4.8,
+   "reviews": 18
+  },
+  "ise_day": {
+   "name": "Inner Shrine, Meoto Iwa and Oharaimachi",
+   "text": "5.5 hours with a private guide. Starts at Futaminoura Station.",
+   "path": "ise-japan-l152431/ise-full-day-guided-tour-of-shrines-and-oharaimachi-t1036339",
+   "price": 209
+  },
+  "cats_shinjuku": {
+   "name": "Gotoku-ji and a Shinjuku cat cafe",
+   "text": "2.5 hours in a small group. Starts at Shinjuku Station.",
+   "path": "tokyo-l193/tokyo-gotokuji-cat-temple-shinjuku-cat-cafe-3d-cat-tour-t866438",
+   "price": 53,
+   "rating": 4.9,
+   "reviews": 88
+  },
+  "cats_harajuku": {
+   "name": "Gotoku-ji and a Harajuku cat cafe",
+   "text": "2.5 hours in a small group. Starts in Harajuku.",
+   "path": "tokyo-l193/tokyo-gotokuji-lucky-cat-temple-harajuku-shibuya-cat-cafe-t1044344",
+   "price": 54,
+   "rating": 5.0,
+   "reviews": 21
+  },
+  "cats_tram": {
+   "name": "Gotoku-ji, the tram and Sangenjaya",
+   "text": "3.5 hours with a guide. Starts at Gotokuji Station.",
+   "path": "tokyo-l193/tokyo-gotokuji-cat-temple-retro-tram-walk-t1470217",
+   "price": 55
+  },
+  "narita_walk": {
+   "name": "Naritasan Shinshoji with a guide",
+   "text": "1.5 to 2 hours: the temple halls and the park.",
+   "path": "narita-l153599/narita-shinshoji-temple-highlights-walk-peace-pagoda-t1193273",
+   "price": 49
+  },
+  "narita_town": {
+   "name": "Omotesando street and the temple",
+   "text": "3 hours with a private guide. Starts at Narita Station.",
+   "path": "narita-l153599/narita-walking-tour-omotesando-street-narita-san-temple-t758401",
+   "price": 86
+  },
+  "chopsticks": {
+   "name": "Make your own chopsticks",
+   "text": "45 minutes near Narita Station. Take them home the same day.",
+   "path": "narita-l153599/narita-private-knife-sharpening-matcha-keep-your-knife-t1377691",
+   "price": 6,
+   "rating": 5.0,
+   "reviews": 28
+  },
+  "nara_walk": {
+   "name": "Great Buddha, Kasuga Taisha and the deer",
+   "text": "3 hours on foot with a guide.",
+   "path": "nara-l1707/nara-unesco-heritage-sites-deer-park-tour-with-pro-guide-t947149",
+   "price": 79,
+   "rating": 4.9,
+   "reviews": 39
+  },
+  "nara_ebike": {
+   "name": "Nara by e-bike",
+   "text": "3.5 hours in a small group: Todai-ji, a knife shop, the deer and a shrine.",
+   "path": "nara-l1707/e-bike-nara-highlights-todaiji-knives-deer-shrine-t550632",
+   "price": 86,
+   "rating": 4.8,
+   "reviews": 261
+  },
+  "nara_mochi": {
+   "name": "Deer, Great Buddha and fresh mochi",
+   "text": "A 4-hour walk with a guide. Starts in the city center.",
+   "path": "nara-l1707/nara-deer-great-buddha-mochi-pounding-demonstration-tour-t1120895",
+   "price": 50,
+   "rating": 4.6,
+   "reviews": 99
+  },
+  "kamakura_samurai": {
+   "name": "Kamakura, city of samurai",
+   "text": "3.5 hours in a small group: Tsurugaoka Hachimangu, the Great Buddha and Hasedera.",
+   "path": "kamakura-l32206/kamakura-walking-tour-through-the-city-of-samurai-t878223",
+   "price": 25,
+   "rating": 5.0,
+   "reviews": 51
+  },
+  "kamakura_sights": {
+   "name": "Shrine, Great Buddha and Hasedera",
+   "text": "4 hours with a guide. Starts at Kamakura Station.",
+   "path": "yokohama-l2128/kamakura-4-hour-highlights-tour-with-great-buddha-temples-t1030870",
+   "price": 68
+  },
+  "kamakura_food": {
+   "name": "Kamakura history and tastings",
+   "text": "3 hours: Tsurugaoka Hachimangu, the Enoden train and the Great Buddha. Starts at Kamakura Station.",
+   "path": "kamakura-l32206/kamakura-samurai-history-great-buddha-food-tasting-walk-t1425085",
+   "price": 52
+  },
+  "zen": {
+   "name": "Zen meditation with a monk",
+   "text": "1.5 hours at a quiet temple, with tea. Meet at Kodaiji Park.",
+   "path": "kyoto-l96826/kyoto-zen-meditation-at-a-hidden-temple-t622825",
+   "price": 92,
+   "rating": 4.9,
+   "reviews": 293
+  },
+  "arashiyama_walk": {
+   "name": "Bamboo grove and Tenryu-ji with a guide",
+   "text": "1.5 hours, temple admission included. Starts in Arashiyama.",
+   "path": "kyoto-l96826/kyoto-arashiyama-walking-tour-unesco-world-heritage-t951388",
+   "price": 25,
+   "rating": 5.0,
+   "reviews": 65
+  },
+  "arashiyama_monkeys": {
+   "name": "Arashiyama with the monkey park",
+   "text": "3 to 5.5 hours with a guide: bamboo, a garden and Tenryu-ji.",
+   "path": "kyoto-l96826/kyoto-arashiyama-walking-tour-with-temple-and-monkey-park-t441744",
+   "price": 49,
+   "rating": 4.8,
+   "reviews": 948
+  },
+  "arashiyama_train": {
+   "name": "Train, river boat and hot spring",
+   "text": "5 to 5.5 hours: the Sagano train, the Hozugawa River and the bamboo grove.",
+   "path": "kyoto-l96826/kyoto-arashiyama-day-tour-with-train-boat-and-onsen-t1053925",
+   "price": 150,
+   "rating": 4.9,
+   "reviews": 185
+  },
+  "kinkakuji_tour": {
+   "name": "Kinkaku-ji with a guide",
+   "text": "1.5 hours, ticket included. Starts at the temple.",
+   "path": "kyoto-l96826/kyoto-kinkaku-ji-guided-tour-with-entry-ticket-t1275645",
+   "price": 67
+  },
+  "nishijin": {
+   "name": "Nishijin weaving in Kamishichiken",
+   "text": "3 hours in the old geisha district by Kitano Tenmangu. Weave a small piece yourself.",
+   "path": "kyoto-l96826/kyoto-try-nishijin-weaving-in-the-oldest-geisha-district-t826584",
+   "price": 167
+  },
+  "toji": {
+   "name": "To-ji and its five-story pagoda",
+   "text": "1 hour with a guide. Starts at the temple gate.",
+   "path": "kyoto-l96826/kyoto-toji-temple-with-limited-season-light-up-entry-t1513053",
+   "price": 20,
+   "rating": 4.6,
+   "reviews": 10
+  },
+  "honganji": {
+   "name": "Higashi Hongan-ji with a guide",
+   "text": "1.5 to 2 hours, a few steps from Kyoto Station.",
+   "path": "kyoto-l96826/kyoto-discover-every-bit-of-higashi-honganji-temple-15-h-t773545",
+   "price": 46
+  },
+  "uji_expert": {
+   "name": "Uji: matcha, Ujigami Shrine and Byodo-in",
+   "text": "3 hours with a local guide. Starts at Uji Station.",
+   "path": "kyoto-l96826/kyoto-uji-matcha-unesco-history-tour-with-expert-guide-t1040384",
+   "price": 79,
+   "rating": 4.9,
+   "reviews": 78
+  },
+  "uji_walk": {
+   "name": "Uji walk with a tea ceremony",
+   "text": "3 to 3.5 hours: the Phoenix Hall, two shrines and tea. Entrance fees included.",
+   "path": "uji-l112692/uji-unesco-heritage-tea-ceremony-walking-tour-t821994",
+   "price": 56,
+   "rating": 4.6,
+   "reviews": 125
+  },
+  "uji_museum": {
+   "name": "Uji tea museum ticket",
+   "text": "How Uji tea is grown and made. Visit at your own pace.",
+   "path": "kyoto-l96826/kyoto-uji-matcha-tea-museum-entry-ticket-t1093433",
+   "price": 4,
+   "rating": 4.9,
+   "reviews": 24
+  },
+  "dotonbori_cruise": {
+   "name": "Dotonbori walk with a river cruise",
+   "text": "2 hours with a guide and street food. Starts in Dotonbori.",
+   "path": "osaka-l1204/osaka-2-hour-walking-tour-with-dotonbori-river-cruise-t1323946",
+   "price": 35,
+   "rating": 4.7,
+   "reviews": 452
+  },
+  "namba_food": {
+   "name": "Dotonbori and Namba street food",
+   "text": "2 hours on foot with a guide.",
+   "path": "osaka-l1204/osaka-2-hour-local-street-food-tour-dotonbori-namba-t731319",
+   "price": 37,
+   "rating": 4.6,
+   "reviews": 149
+  },
+  "osaka_food": {
+   "name": "Osaka food tour: 12 dishes, 3 drinks",
+   "text": "2.5 hours in small local restaurants. Starts in Dotonbori.",
+   "path": "osaka-l1204/osaka-food-tour-12-dishes-3-drinks-t1015426",
+   "price": 59,
+   "rating": 4.9,
+   "reviews": 580
+  },
+  "castle": {
+   "name": "Osaka Castle with a guide",
+   "text": "1 to 1.5 hours through the grounds and the tower.",
+   "path": "osaka-l1204/osaka-castle-history-walking-tour-castle-tower-admission-t1038691",
+   "price": 18,
+   "rating": 4.9,
+   "reviews": 999
+  },
+  "umeda": {
+   "name": "Umeda Sky Building and Nakazakicho",
+   "text": "4 hours on foot with a guide. Starts at Osaka Station.",
+   "path": "osaka-l1204/osaka-umeda-sky-underground-mall-nakazakicho-walk-t1116180",
+   "price": 56
+  },
+  "umeda_chopsticks": {
+   "name": "Make your own chopsticks",
+   "text": "1 hour in a workshop in the Umeda area. Take them home the same day.",
+   "path": "osaka-l1204/umeda-sky-building-chopstick-making-scent-sachet-workshop-t1469380",
+   "price": 6,
+   "rating": 5.0,
+   "reviews": 26
+  },
+  "yanaka": {
+   "name": "Yanaka, the old quarter of Tokyo",
+   "text": "3 hours with a guide. Starts at Nippori Station.",
+   "path": "tokyo-l193/yanaka-walking-tour-the-old-quarter-of-tokyo-t585456",
+   "price": 25,
+   "rating": 4.8,
+   "reviews": 645
+  },
+  "nezu": {
+   "name": "Yanaka and the torii path of Nezu",
+   "text": "2.5 hours with a guide. Starts near Nippori Station.",
+   "path": "tokyo-l193/tokyo-old-tokyo-walk-with-yanaka-retro-street-nezu-shrine-t1354468",
+   "price": 34,
+   "rating": 4.8,
+   "reviews": 61
+  },
+  "ueno": {
+   "name": "Ueno and Akihabara",
+   "text": "2 hours with a guide. Starts in Ueno Park.",
+   "path": "tokyo-l193/tokyo-ueno-and-akihabara-guided-walking-tour-t1486129",
+   "price": 18,
+   "rating": 5.0,
+   "reviews": 10
+  },
+  "meiji_park": {
+   "name": "Meiji Jingu, Yoyogi Park and Takeshita Street",
+   "text": "3 hours with a guide. Starts at Harajuku Station.",
+   "path": "tokyo-l193/tokyo-meiji-jingu-yoyogi-park-takeshita-street-tour-t1066226",
+   "price": 35,
+   "rating": 5.0,
+   "reviews": 12
+  },
+  "meiji_harajuku": {
+   "name": "Meiji Jingu to Omotesando",
+   "text": "2 hours with a guide. Starts at Harajuku Station.",
+   "path": "tokyo-l193/tokyo-pop-culture-tradition-tour-meiji-shrine-to-harajuku-t1031308",
+   "price": 43,
+   "rating": 4.8,
+   "reviews": 38
+  },
+  "meiji_small": {
+   "name": "Meiji Jingu and Harajuku in a small group",
+   "text": "2 hours with a guide, 10 people at most.",
+   "path": "tokyo-l193/tokyo-highlight-tour-japanese-traditions-pop-culture-t1463247",
+   "price": 29
+  },
+  "tokyo_tower": {
+   "name": "Tokyo Tower ticket",
+   "text": "The view from the Main Deck or the Top Deck.",
+   "path": "tokyo-l193/tokyo-tower-admission-ticket-t290925",
+   "price": 9,
+   "rating": 4.6,
+   "reviews": 4796
+  },
+  "zojoji": {
+   "name": "Shiba Park, Zojo-ji and Tokyo Tower",
+   "text": "2 hours with a private guide. Starts at Shibakoen Station.",
+   "path": "tokyo-l193/tokyo-tokyo-tower-shiba-park-zojoji-temple-walking-tour-t1066181",
+   "price": 81
+  },
+  "nihonbashi": {
+   "name": "Nihonbashi and its old shops",
+   "text": "2 hours with a local guide, to shops from the Edo days.",
+   "path": "tokyo-l193/nihonbashi-ultime-edo-local-tour-t1378630",
+   "price": 44
+  },
+  "tsukiji": {
+   "name": "Tsukiji Market with a local guide",
+   "text": "1.5 hours. Starts in Tsukiji.",
+   "path": "tokyo-l193/tsukiji-fish-market-street-food-culture-walking-tour-t895027",
+   "price": 12,
+   "rating": 4.9,
+   "reviews": 590
+  },
+  "kagurazaka": {
+   "name": "Kagurazaka with a private guide",
+   "text": "3 hours in the old geisha quarter. Starts at Kagurazaka Station.",
+   "path": "tokyo-l193/tokyo-kagurazaka-guided-walk-t1134403",
+   "price": 77
+  },
+  "palace": {
+   "name": "Imperial Palace and the shoguns",
+   "text": "2 hours with a guide in the East Gardens. Starts near Tokyo Station.",
+   "path": "tokyo-l193/tokyo-imperial-palace-and-shogun-walking-tour-t750917",
+   "price": 6,
+   "rating": 4.8,
+   "reviews": 2666
+  },
+  "kamakura_medieval": {
+   "name": "Kamakura, a medieval capital",
+   "text": "4 to 8 hours with a guide. Starts at Kita-Kamakura Station.",
+   "path": "kamakura-l32206/kamakura-a-journey-through-medieval-japan-t803240",
+   "price": 32,
+   "rating": 4.9,
+   "reviews": 38
+  },
+  "kamakura_kimono": {
+   "name": "Kimono rental in Kamakura",
+   "text": "The shop is in Komachi. Walk the town at your own pace.",
+   "path": "kamakura-l32206/shen-nai-chuan-lian-cang-ren-qi-nozhao-wu-rentaruti-yan-ti-gong-li-hua-he-fu--t678623",
+   "price": 18,
+   "rating": 4.6,
+   "reviews": 13
+  },
+  "kawagoe_private": {
+   "name": "Kawagoe with a private guide",
+   "text": "4 to 7 hours: the Bell Tower, Hikawa Shrine and Honmaru Palace.",
+   "path": "kawagoe-l149284/kawagoe-private-custom-tour-with-local-guide-t838166",
+   "price": 93,
+   "rating": 5.0,
+   "reviews": 29
+  },
+  "kawagoe_walk": {
+   "name": "Kawagoe, a small town of Edo",
+   "text": "3 hours on foot with a guide. Starts at Hon-Kawagoe Station.",
+   "path": "kawagoe-l149284/historic-town-of-kawagoe-small-town-of-edo-3-hour-walking-t821049",
+   "price": 68
+  },
+  "kawagoe_tokyo": {
+   "name": "Kawagoe from Tokyo",
+   "text": "3.5 hours with a guide: old storehouses and Candy Alley. Starts in Ikebukuro.",
+   "path": "tokyo-l193/from-tokyo-kawagoe-little-edo-3d-spatial-photo-tour-t1254883",
+   "price": 55
+  },
+  "nikko_day": {
+   "name": "Nikko in a day from Tokyo",
+   "text": "10.5 hours by bus: Toshogu, Kegon Falls and Lake Chuzenji.",
+   "path": "tokyo-l193/nikko-kegon-falls-lake-chuzenji-toshogu-temple-t862525",
+   "price": 78,
+   "rating": 4.6,
+   "reviews": 2662
+  },
+  "nikko_ticket": {
+   "name": "Nikko Toshogu ticket",
+   "text": "Pick it up at Tobu Nikko Station before you go up.",
+   "path": "nikko-l89510/nikko-toshogu-shrine-ticketexchange-at-tobu-nikko-station-t980585",
+   "price": 10,
+   "rating": 4.1,
+   "reviews": 53
+  },
+  "kanazawa_walk": {
+   "name": "Kanazawa highlights",
+   "text": "3 hours with a guide: garden, castle, samurai and geisha streets. Taxi for the longest leg.",
+   "path": "kanazawa-l32537/true-kanazawa-private-walking-tour-with-a-local-guide-t936546",
+   "price": 52,
+   "rating": 5.0,
+   "reviews": 456
+  },
+  "kanazawa_samurai": {
+   "name": "Kanazawa Castle and the samurai",
+   "text": "2.5 to 3 hours with a guide, with Kenrokuen and Nagamachi.",
+   "path": "kanazawa-l32537/kanazawa-castle-samurai-history-walking-tour-t1222089",
+   "price": 49,
+   "rating": 4.9,
+   "reviews": 409
+  },
+  "kanazawa_night": {
+   "name": "Two geisha districts by night",
+   "text": "1.5 hours outdoors with a guide.",
+   "path": "kanazawa-l32537/kanazawa-night-tour-with-matcha-experience-t1349781",
+   "price": 32,
+   "rating": 4.6,
+   "reviews": 115
+  },
+  "okunoin": {
+   "name": "Okunoin at dawn or after dark",
+   "text": "1.5 hours with a guide, on Koyasan.",
+   "path": "koyasan-l295397/koyasan-sacred-silence-of-okunoin-at-dawn-and-after-dark-t1117623",
+   "price": 104,
+   "rating": 4.8,
+   "reviews": 14
+  },
+  "koyasan_half": {
+   "name": "Koyasan in half a day",
+   "text": "4 hours with a guide: Okunoin, Kongobu-ji and the Danjo Garan.",
+   "path": "koyasan-l295397/koyasan-all-the-highlights-of-koyasan-with-special-guide-4h-t921987",
+   "price": 175,
+   "rating": 4.9,
+   "reviews": 16
+  },
+  "koyasan_osaka": {
+   "name": "Koyasan in a day from Osaka",
+   "text": "10 hours in a small group.",
+   "path": "osaka-l1204/koyasan-hidden-gems-day-trip-from-osaka-t1129620",
+   "price": 72,
+   "rating": 4.8,
+   "reviews": 372
+  },
+  "miyajima_half": {
+   "name": "Miyajima with a guide",
+   "text": "4 hours: the torii, Itsukushima Jinja and Daisho-in. Starts at Miyajimaguchi.",
+   "path": "hiroshima-l32662/hiroshima-miyajima-island-half-day-tour-with-guide-t1056373",
+   "price": 74,
+   "rating": 4.9,
+   "reviews": 186
+  },
+  "miyajima_group": {
+   "name": "Miyajima from Hiroshima Station",
+   "text": "4 hours in a small group.",
+   "path": "hatsukaichi-l150756/hiroshima-miyajima-island-exploration-guided-group-tour-t1289063",
+   "price": 48,
+   "rating": 4.7,
+   "reviews": 136
+  },
+  "dazaifu_private": {
+   "name": "Dazaifu with a private guide",
+   "text": "2 to 4.5 hours, from Hakata if you like.",
+   "path": "fukuoka-l32581/fukuoka-round-trip-dazaifu-shrine-tour-from-hakata-t980850",
+   "price": 117
+  },
+  "dazaifu_food": {
+   "name": "Dazaifu Tenmangu and food stalls",
+   "text": "4 hours in a small group, ending at the stalls of Nakasu in Fukuoka.",
+   "path": "dazaifu-l163392/fukuoka-dazaifu-tenmangu-shrine-yatai-food-tour-t1188296",
+   "price": 107
+  },
+  "dazaifu_kimono": {
+   "name": "Kimono rental in Dazaifu",
+   "text": "Dressing included.",
+   "path": "dazaifu-l163392/dazaifu-kimono-or-yukata-rental-with-dressing-service-t1001443",
+   "price": 42
+  },
+  "hakata": {
+   "name": "Hakata: temples and shopping streets",
+   "text": "3 to 6 hours with a guide. Starts at Hakata Station.",
+   "path": "fukuoka-l32581/fukuoka-essentials-history-culture-charms-t663010",
+   "price": 71,
+   "rating": 4.9,
+   "reviews": 49
+  },
+  "hakata_old": {
+   "name": "Hakata Old Town, matcha and mentaiko",
+   "text": "2.5 hours with a guide. Starts near Hakata Station.",
+   "path": "fukuoka-l32581/fukuoka-hakata-old-town-cultural-food-walking-tour-t1228636",
+   "price": 90
+  },
+  "fukuoka_custom": {
+   "name": "Fukuoka your way",
+   "text": "2 to 6 hours with a local guide.",
+   "path": "fukuoka-l32581/fukuoka-customized-tour-with-local-guide-t633460",
+   "price": 55,
+   "rating": 4.9,
+   "reviews": 46
   }
+ },
+ "areas": {
+  "gion-higashiyama": {
+   "name": "Gion and Higashiyama",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "tea",
+    "gion_walk",
+    "zen"
+   ]
+  },
+  "okazaki-nanzenji": {
+   "name": "Okazaki and Nanzen-ji",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "heian_bike",
+    "rickshaw",
+    "inari_ebike"
+   ]
+  },
+  "kitano-kinkakuji": {
+   "name": "Kitano and Kinkaku-ji",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "kinkakuji_tour",
+    "nishijin"
+   ]
+  },
+  "arashiyama": {
+   "name": "Arashiyama and Sagano",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "arashiyama_walk",
+    "arashiyama_monkeys",
+    "arashiyama_train"
+   ]
+  },
+  "fushimi": {
+   "name": "Fushimi",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "inari_hike",
+    "inari_night",
+    "inari_ebike"
+   ]
+  },
+  "kyoto-station": {
+   "name": "Kyoto Station",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "toji",
+    "honganji",
+    "kyoto_ebike"
+   ]
+  },
+  "uji": {
+   "name": "Uji",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "uji_expert",
+    "uji_walk",
+    "uji_museum"
+   ]
+  },
+  "nara-park": {
+   "name": "Nara Park",
+   "list": "nara-l1707",
+   "city": "Nara",
+   "items": [
+    "nara_walk",
+    "nara_ebike",
+    "nara_mochi"
+   ]
+  },
+  "namba-tennoji": {
+   "name": "Namba",
+   "list": "osaka-l1204",
+   "city": "Osaka",
+   "items": [
+    "dotonbori_cruise",
+    "namba_food",
+    "osaka_food"
+   ]
+  },
+  "tenma-umeda": {
+   "name": "Tenma, Umeda and Osaka Castle",
+   "list": "osaka-l1204",
+   "city": "Osaka",
+   "items": [
+    "castle",
+    "umeda",
+    "umeda_chopsticks"
+   ]
+  },
+  "asakusa": {
+   "name": "Asakusa",
+   "list": "tokyo-l193",
+   "city": "Tokyo",
+   "items": [
+    "asakusa_walk",
+    "asakusa_small",
+    "asakusa_kimono"
+   ]
+  },
+  "ueno-yanaka": {
+   "name": "Ueno and Yanaka",
+   "list": "tokyo-l193",
+   "city": "Tokyo",
+   "items": [
+    "yanaka",
+    "nezu",
+    "ueno"
+   ]
+  },
+  "harajuku": {
+   "name": "Harajuku",
+   "list": "tokyo-l193",
+   "city": "Tokyo",
+   "items": [
+    "meiji_park",
+    "meiji_harajuku",
+    "meiji_small"
+   ]
+  },
+  "shiba-akasaka": {
+   "name": "Shiba and Tokyo Tower",
+   "list": "tokyo-l193",
+   "city": "Tokyo",
+   "items": [
+    "tokyo_tower",
+    "zojoji"
+   ]
+  },
+  "nihonbashi-fukagawa": {
+   "name": "Nihonbashi and Tsukiji",
+   "list": "tokyo-l193",
+   "city": "Tokyo",
+   "items": [
+    "nihonbashi",
+    "tsukiji"
+   ]
+  },
+  "iidabashi-kagurazaka": {
+   "name": "Kagurazaka and the Imperial Palace",
+   "list": "tokyo-l193",
+   "city": "Tokyo",
+   "items": [
+    "kagurazaka",
+    "palace"
+   ]
+  },
+  "kamakura": {
+   "name": "Kamakura",
+   "list": "kamakura-l32206",
+   "city": "Kamakura",
+   "items": [
+    "kamakura_samurai",
+    "kamakura_food",
+    "kamakura_kimono"
+   ]
+  },
+  "kita-kamakura": {
+   "name": "Kamakura",
+   "list": "kamakura-l32206",
+   "city": "Kamakura",
+   "items": [
+    "kamakura_medieval",
+    "kamakura_samurai"
+   ]
+  },
+  "hase": {
+   "name": "Hase and Kamakura",
+   "list": "kamakura-l32206",
+   "city": "Kamakura",
+   "items": [
+    "kamakura_samurai",
+    "kamakura_sights",
+    "kamakura_food"
+   ]
+  },
+  "kawagoe": {
+   "name": "Kawagoe",
+   "list": "kawagoe-l149284",
+   "city": "Kawagoe",
+   "items": [
+    "kawagoe_private",
+    "kawagoe_walk",
+    "kawagoe_tokyo"
+   ]
+  },
+  "nikko": {
+   "name": "Nikko",
+   "list": "nikko-l89510",
+   "city": "Nikko",
+   "items": [
+    "nikko_ticket",
+    "nikko_day"
+   ]
+  },
+  "kanazawa": {
+   "name": "Kanazawa",
+   "list": "kanazawa-l32537",
+   "city": "Kanazawa",
+   "items": [
+    "kanazawa_walk",
+    "kanazawa_samurai",
+    "kanazawa_night"
+   ]
+  },
+  "koyasan": {
+   "name": "Koyasan",
+   "list": "koyasan-l295397",
+   "city": "Koyasan",
+   "items": [
+    "okunoin",
+    "koyasan_half",
+    "koyasan_osaka"
+   ]
+  },
+  "miyajima": {
+   "name": "Miyajima",
+   "list": "hiroshima-l32662",
+   "city": "Hiroshima",
+   "items": [
+    "miyajima_half",
+    "miyajima_group"
+   ]
+  },
+  "ise": {
+   "name": "Ise",
+   "list": "ise-japan-l152431",
+   "city": "Ise",
+   "items": [
+    "ise_both",
+    "ise_day",
+    "ise_nagoya"
+   ]
+  },
+  "dazaifu": {
+   "name": "Dazaifu",
+   "list": "dazaifu-l163392",
+   "city": "Dazaifu",
+   "items": [
+    "dazaifu_private",
+    "dazaifu_food",
+    "dazaifu_kimono"
+   ]
+  },
+  "hakata": {
+   "name": "Hakata",
+   "list": "fukuoka-l32581",
+   "city": "Fukuoka",
+   "items": [
+    "hakata",
+    "hakata_old",
+    "fukuoka_custom"
+   ]
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "title": "Things to do in Kyoto",
+   "list": "kyoto-l96826",
+   "city": "Kyoto",
+   "items": [
+    "gion_walk",
+    "inari_hike",
+    "arashiyama_monkeys"
+   ]
+  },
+  "tokyo": {
+   "name": "Tokyo",
+   "title": "Things to do in Tokyo",
+   "list": "tokyo-l193",
+   "city": "Tokyo",
+   "items": [
+    "asakusa_walk",
+    "palace",
+    "meiji_harajuku"
+   ]
+  },
+  "osaka": {
+   "name": "Osaka",
+   "title": "Things to do in Osaka",
+   "list": "osaka-l1204",
+   "city": "Osaka",
+   "items": [
+    "castle",
+    "dotonbori_cruise",
+    "osaka_food"
+   ]
+  },
+  "nara": {
+   "name": "Nara",
+   "title": "Things to do in Nara",
+   "list": "nara-l1707",
+   "city": "Nara",
+   "items": [
+    "nara_walk",
+    "nara_ebike",
+    "nara_mochi"
+   ]
+  }
+ },
+ "places": {
+  "kiyomizu-dera": {
+   "title": "Make a half day of Kiyomizu-dera",
+   "list": "kiyomizu-dera-l110037",
+   "items": [
+    "tea",
+    "gion_walk",
+    "kyoto_ebike"
+   ]
+  },
+  "fushimi-inari-taisha": {
+   "title": "Make a half day of Fushimi Inari",
+   "list": "fushimi-inari-taisha-l36985",
+   "items": [
+    "inari_hike",
+    "inari_night",
+    "inari_ebike"
+   ]
+  },
+  "senso-ji": {
+   "title": "Make a half day of Senso-ji",
+   "list": "senso-ji-temple-l183504",
+   "items": [
+    "asakusa_walk",
+    "asakusa_small",
+    "asakusa_kimono"
+   ]
+  },
+  "yasaka-jinja": {
+   "title": "Make an evening of Yasaka Jinja",
+   "list": "kyoto-l96826",
+   "all": "All experiences in Kyoto",
+   "items": [
+    "gion_night",
+    "gion_food",
+    "taiko"
+   ]
+  },
+  "heian-jingu": {
+   "title": "Make a half day of Heian Jingu",
+   "list": "kyoto-l96826",
+   "all": "All experiences in Kyoto",
+   "items": [
+    "heian_bike",
+    "rickshaw"
+   ]
+  },
+  "ise-jingu-naiku": {
+   "title": "Make a day of Ise Jingu",
+   "list": "ise-grand-shrine-l96700",
+   "all": "All experiences near Ise Jingu",
+   "items": [
+    "ise_both",
+    "ise_nagoya",
+    "ise_day"
+   ]
+  },
+  "gotoku-ji": {
+   "title": "Make a half day of Gotoku-ji",
+   "list": "tokyo-l193",
+   "all": "All experiences in Tokyo",
+   "items": [
+    "cats_shinjuku",
+    "cats_harajuku",
+    "cats_tram"
+   ]
+  },
+  "naritasan-shinshoji": {
+   "title": "Make a half day of Naritasan",
+   "list": "narita-l153599",
+   "all": "All experiences in Narita",
+   "items": [
+    "narita_walk",
+    "narita_town",
+    "chopsticks"
+   ]
+  },
+  "todai-ji": {
+   "title": "Make a half day of Todai-ji",
+   "list": "todai-ji-l88573",
+   "items": [
+    "nara_walk",
+    "nara_ebike",
+    "nara_mochi"
+   ]
+  },
+  "tsurugaoka-hachimangu": {
+   "title": "Make a half day of Tsurugaoka Hachimangu",
+   "list": "kamakura-l32206",
+   "all": "All experiences in Kamakura",
+   "items": [
+    "kamakura_samurai",
+    "kamakura_sights",
+    "kamakura_food"
+   ]
+  }
+ }
 }
