@@ -11880,5 +11880,62 @@
     },
     "source": "https://www.minatoshichifukujin.org/",
     "checked": "2027-01-01"
+  },
+  {
+    "id": "nihonbashi-seven-lucky-gods-2027",
+    "slots": [
+      63
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Nihonbashi Seven Lucky Gods",
+      "ja": "日本橋七福神めぐり"
+    },
+    "line": {
+      "en": "Seven shrines in about two hours; Suitengu has Benzaiten. Board with all seven seals 3,000 yen.",
+      "ja": "七つの神社を約2時間で。水天宮は弁財天です。七社の印がそろった色紙は3,000円。"
+    },
+    "source": "https://www.nihonbashi-shichifukujin.gr.jp/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "suitengu-benzaiten-2027",
+    "slots": [
+      63
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-26",
+    "title": {
+      "en": "Benzaiten on view",
+      "ja": "宝生辨財天の拝観"
+    },
+    "line": {
+      "en": "The statue of the goddess Benzaiten, part of the Nihonbashi walk, can be seen until January 26.",
+      "ja": "日本橋七福神の辨財天の御神像を、1月26日まで特別に拝観できます。"
+    },
+    "source": "https://www.suitengu.or.jp/post/hatsumode",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "koami-jinja-avoid-crowds-2027",
+    "slots": [
+      71
+    ],
+    "kind": "notice",
+    "start": "2027-01-01",
+    "end": "2027-02-28",
+    "title": {
+      "en": "A request from the shrine",
+      "ja": "神社からのお願い"
+    },
+    "line": {
+      "en": "Please avoid January 1 to 15, and weekends and holidays in January and February.",
+      "ja": "1月15日までと、1月、2月の土日祝日のお参りは、できるだけ控えてほしいそうです。"
+    },
+    "source": "https://www.koamijinja.or.jp/topics/",
+    "checked": "2027-01-01"
   }
 ]
