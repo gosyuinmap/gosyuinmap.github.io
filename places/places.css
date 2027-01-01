@@ -37,7 +37,7 @@
 .experiences-link { display: inline-block; margin: 4px 0 2px; padding: 10px 16px; border-radius: 999px; background: var(--shu); color: var(--shu-ink); text-decoration: none; font-weight: 600; }
 .experiences-link:hover { filter: brightness(1.05); }
 .experiences .fine { margin-bottom: 0; font-size: 14px; color: var(--ink-soft); }
-.experiences-list { list-style: none; margin: 12px 0 4px; padding: 0; }
+main .experiences ul.experiences-list { list-style: none; margin: 12px 0 4px; padding: 0; }
 .experiences-list li { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0; padding: 14px 0; border-top: 1px solid var(--line); }
 .experiences-list h3 { margin: 0; font-size: 17px; line-height: 1.35; }
 .experiences-list p { margin: 4px 0 0; }
