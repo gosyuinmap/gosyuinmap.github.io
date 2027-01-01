@@ -63,6 +63,9 @@ PICKS = [
     ("toka-ebisu", "osaka"), ("katsuoji", "osaka"), ("sumiyoshi-taisha", "osaka"), ("tenjin-matsuri", "tenma-umeda"), ("osaka", "osaka"),
     ("ise-", "ise"), ("dazaifu-tenmangu", "dazaifu"), ("hakozaki", "hakata"), ("goshuin-fukuoka", "hakata"),
     ("goshuin-kanazawa", "kanazawa"), ("miyajima", "miyajima"), ("itsukushima", "miyajima"),
+    ("atsuta-jingu", "nagoya"), ("goshuin-nagoya", "nagoya"), ("matsushima", "matsushima"), ("nagasaki", "nagasaki"), ("zenko-ji", "nagano"), ("zenkoji", "nagano"),
+    ("engyoji", "himeji"), ("kobe", "kobe"), ("goshuin-hiroshima", "hiroshima"), ("goshuin-hokkaido", "sapporo"), ("chureito", "fuji"), ("hakone", "hakone"),
+    ("izumo", "izumo"), ("kumano", "kumano"), ("takachiho", "takachiho"), ("ohara", "kyoto:trip"), ("kurama-", "kyoto:trip"), ("kawasaki-daishi", "yokohama:trip"),
 ]
 GETTING_AROUND = ("getting-there", "getting", "way", "trains", "train", "bus", "route", "walk", "plan", "crowds", "queues")
 PAST = {"kasuga-wakamiya-onmatsuri-2026", "kiyomizu-dera-kanji-of-the-year-2026", "okera-mairi-yasaka-2026",

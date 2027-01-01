@@ -15,6 +15,7 @@ on:
       - "tools/add_experiences.py"
       - "tools/add_guide_experiences.py"
       - "tools/place_areas.json"
+      - "tools/place_areas.py"
       - "tools/place_experiences.json"
   # Every Monday: prices and ratings checked more than 30 days ago go.
   schedule:
@@ -37,6 +38,7 @@ jobs:
 
       - name: Add the box where it is missing
         run: |
+          python3 tools/place_areas.py
           python3 tools/add_experiences.py --partner-id PECMKMP
           python3 tools/add_guide_experiences.py --partner-id PECMKMP
 
@@ -50,7 +52,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add places guides
+          git add places guides tools/place_areas.json
           git commit -m "Restore experiences box on place pages and guides"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"

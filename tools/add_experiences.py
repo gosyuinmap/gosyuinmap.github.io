@@ -117,8 +117,10 @@ def picked_for_place(slug, name):
 
 
 def picked_for_area(key):
+    key, _, trip = (key or "").partition(":")  # "kyoto:trip": a town too far away for the same walk
     a = PICKED["areas"].get(key)
-    return a and {"title": a.get("title") or "Things to do around " + a["name"], "intro": "ideas for the rest of your day",
+    return a and {"title": a.get("title") or "Things to do around " + a["name"],
+                  "intro": "ideas for another day of your trip" if trip else a.get("intro") or "ideas for the rest of your day",
                   "list": a["list"], "all": "All experiences in " + a["city"], "items": a["items"]}
 
 
@@ -144,13 +146,14 @@ def picked_block(pick, tag, button, partner_id, today):
             + (f'          <p class="experiences-facts">{"".join(f"<span>{e(f)}</span>" for f in facts)}</p>\n' if facts else "")
             + f'        </div>\n        <a class="experiences-link" data-td-button="{button}_{i}" href="{href(x["path"], key)}" rel="sponsored noopener" target="_blank" aria-label="See times: {e(x["name"])}">See times</a>\n      </li>\n')
     count = {1: "One", 2: "Two", 3: "Three"}[len(rows)]
+    intro = pick["intro"] if len(rows) > 1 else pick["intro"].replace("ideas", "idea").replace("things", "thing")
     note = (f"Prices and ratings as shown on GetYourGuide on {checked:%B} {checked.day}, {checked.year}. They change, so please check there before you book."
             if fresh else "Please check prices and times on GetYourGuide before you book.")
     return (
         f"{START}\n"
         f'  <section class="experiences experiences-picked" aria-labelledby="experiences">\n'
         f'    <h2 id="experiences">{e(pick["title"])}</h2>\n'
-        f'    <p>{count} {pick["intro"]}, booked on GetYourGuide.</p>\n'
+        f'    <p>{count} {intro}, booked on GetYourGuide.</p>\n'
         f'    <ul class="experiences-list">\n{"".join(rows)}    </ul>\n'
         f'    <p><a data-td-button="{button}_all" href="{href(pick["list"], "all")}" rel="sponsored noopener" target="_blank">{e(pick["all"])}</a></p>\n'
         f'    <p class="fine">{note}</p>\n'
