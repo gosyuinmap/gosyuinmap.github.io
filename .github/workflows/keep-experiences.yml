@@ -11,6 +11,10 @@ on:
     paths:
       - "places/**.html"
       - "tools/add_experiences.py"
+      - "tools/place_experiences.json"
+  # Every Monday: prices and ratings checked more than 30 days ago go.
+  schedule:
+    - cron: "17 3 * * 1"
   workflow_dispatch:
 
 permissions:

@@ -11,10 +11,19 @@ GetYourGuide's page for the area around the place, with our partner id and a
 campaign tag (cmp=place_<slug>, the same shape as the ct= on the App Store
 links), so GetYourGuide's reports show which page a booking came from.
 Running it again replaces the old block, so it is safe to repeat.
+
+The places in place_experiences.json get two or three picked experiences
+instead, each with its own link (cmp=place_<slug>_<key>) and button name
+(place_experiences_1, _2, _3; the list under them is place_experiences_all).
+Prices and ratings go out of date: 30 days after the day they were checked
+the script leaves them out. It runs every week on GitHub for that
+(.github/workflows/keep-experiences.yml).
 """
 import argparse
+import datetime
 import glob
 import html
+import json
 import os
 import re
 import sys
@@ -92,10 +101,53 @@ def block(name, region, slug, partner_id):
     )
 
 
+PICKED = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "place_experiences.json"), encoding="utf-8"))
+FRESH_DAYS = 30
+
+
+def picked_block(slug, name, partner_id, today):
+    place = PICKED["places"][slug]
+    checked = datetime.date.fromisoformat(PICKED["checked"])
+    fresh = (today - checked).days <= FRESH_DAYS
+    e = html.escape
+
+    def href(path, tag):
+        cmp = "place_" + slug.replace("-", "_") + "_" + tag
+        return e(f"https://www.getyourguide.com/{path}/?" + urlencode({"partner_id": partner_id, "cmp": cmp}))
+
+    rows = []
+    for i, x in enumerate(place["items"], 1):
+        facts = []
+        if fresh:
+            facts.append(f'From about ${x["price"]}' + (f' {x["per"]}' if x.get("per") else ""))
+            if x.get("reviews", 0) >= 10:
+                facts.append(f'Rated {x["rating"]:.1f} of 5 ({x["reviews"]:,} reviews)')
+        rows.append(
+            f'      <li>\n        <div>\n          <h3>{e(x["name"])}</h3>\n          <p>{e(x["text"])}</p>\n'
+            + (f'          <p class="experiences-facts">{"".join(f"<span>{e(f)}</span>" for f in facts)}</p>\n' if facts else "")
+            + f'        </div>\n        <a class="experiences-link" data-td-button="place_experiences_{i}" href="{href(x["path"], x["key"])}" rel="sponsored noopener" target="_blank" aria-label="See times: {e(x["name"])}">See times</a>\n      </li>\n')
+    count = {2: "Two", 3: "Three"}[len(rows)]
+    note = (f"Prices and ratings as shown on GetYourGuide on {checked:%B} {checked.day}, {checked.year}. They change, so please check there before you book."
+            if fresh else "Please check prices and times on GetYourGuide before you book.")
+    return (
+        f"{START}\n"
+        f'  <section class="experiences experiences-picked" aria-labelledby="experiences">\n'
+        f'    <h2 id="experiences">{e(place["title"])}</h2>\n'
+        f"    <p>{count} things to do around your visit, booked on GetYourGuide.</p>\n"
+        f'    <ul class="experiences-list">\n{"".join(rows)}    </ul>\n'
+        f'    <p><a data-td-button="place_experiences_all" href="{href(place["list"], "all")}" rel="sponsored noopener" target="_blank">{e(place.get("all") or "All experiences near " + name)}</a></p>\n'
+        f'    <p class="fine">{note}</p>\n'
+        f'    <p class="fine">Affiliate links. If you book through them, GosyuinMap earns a commission from GetYourGuide; the price you pay is the same. No shrine, temple or tour company pays to be listed here.</p>\n'
+        f"  </section>\n"
+        f"{END}\n"
+    )
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--partner-id", required=True)
     p.add_argument("--root", default=os.path.join(os.path.dirname(__file__), ".."))
+    p.add_argument("--today", type=datetime.date.fromisoformat, default=datetime.datetime.now(datetime.timezone.utc).date(), help="for a test")
     a = p.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9]{3,20}", a.partner_id):
         sys.exit("partner id looks wrong")
@@ -111,7 +163,9 @@ def main():
             print("skipped", slug)
             skipped += 1
             continue
-        s = s.replace(ANCHOR, block(html.unescape(name.group(1)), crumb.group(1), slug, a.partner_id) + ANCHOR, 1)
+        shown = html.unescape(name.group(1))
+        new = picked_block(slug, shown, a.partner_id, a.today) if slug in PICKED["places"] else block(shown, crumb.group(1), slug, a.partner_id)
+        s = s.replace(ANCHOR, new + ANCHOR, 1)
         open(path, "w", encoding="utf-8").write(s)
         done += 1
     print(f"{done} pages updated, {skipped} skipped")
