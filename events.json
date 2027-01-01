@@ -12040,5 +12040,61 @@
     },
     "source": "https://kawagoe.com/7fukujin/",
     "checked": "2027-01-01"
+  },
+  {
+    "id": "yasaka-jinja-karuta-2027",
+    "slots": [
+      30
+    ],
+    "kind": "ritual",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "title": {
+      "en": "First karuta of the year",
+      "ja": "かるた始め式"
+    },
+    "line": {
+      "en": "Players in Heian robes race for cards of old poems on the shrine stage, from 1pm.",
+      "ja": "能舞台で、平安装束のかるた姫が百人一首を取り合います。13時から。"
+    },
+    "source": "https://www.yasaka-jinja.or.jp/event/shougatsu/",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Karuta begins",
+          "ja": "かるた始め"
+        },
+        "at": "2027-01-03T13:00:00+09:00"
+      }
+    ]
+  },
+  {
+    "id": "shimogamo-jinja-kemari-2027",
+    "slots": [
+      31
+    ],
+    "kind": "ritual",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "title": {
+      "en": "First kemari of the year",
+      "ja": "蹴鞠初め"
+    },
+    "line": {
+      "en": "Players in court robes keep a deerskin ball in the air, from 1:30pm. Paid seats 3,000 yen.",
+      "ja": "装束姿で鞠を蹴り上げ、落とさないように続けます。13時30分から。拝観席は3,000円。"
+    },
+    "source": "https://www.shimogamo-jinja.or.jp/newyearsinformation-2027",
+    "checked": "2027-01-01",
+    "times": [
+      {
+        "label": {
+          "en": "Kemari begins",
+          "ja": "蹴鞠初め"
+        },
+        "at": "2027-01-04T13:30:00+09:00"
+      }
+    ]
   }
 ]
