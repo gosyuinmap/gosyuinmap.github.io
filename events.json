@@ -11793,5 +11793,92 @@
         "until": "2028-01-01T05:00:00+09:00"
       }
     ]
+  },
+  {
+    "id": "asakusa-seven-lucky-gods-2027",
+    "slots": [
+      14,
+      2,
+      69,
+      67,
+      736,
+      408,
+      1052,
+      1053,
+      1054
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Asakusa Seven Lucky Gods",
+      "ja": "浅草名所七福神"
+    },
+    "line": {
+      "en": "Nine stops, about 4 hours on foot. From 9am, until 6pm on January 1 to 3 and 5pm after that.",
+      "ja": "九つの社寺を歩いて約4時間。受付は9時から、3日までは18時、4日からは17時まで。"
+    },
+    "source": "http://asakusa7.jp/syougatu.html",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "fukagawa-seven-lucky-gods-2027",
+    "slots": [
+      11,
+      410
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-07",
+    "title": {
+      "en": "Fukagawa Seven Lucky Gods",
+      "ja": "深川七福神めぐり"
+    },
+    "line": {
+      "en": "Seven stops in about two hours, 9am to about 4:30pm. Goshuin 500 yen at each.",
+      "ja": "七つの社寺を約2時間で。9時から16時30分ごろまで。御朱印は一か所500円です。"
+    },
+    "source": "https://fukagawa7.net/",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "yanaka-seven-lucky-gods-2027",
+    "slots": [
+      328,
+      501
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-10",
+    "title": {
+      "en": "Yanaka Seven Lucky Gods",
+      "ja": "谷中七福神めぐり"
+    },
+    "line": {
+      "en": "Seven temples from Tabata to Ueno, about 90 minutes on foot. 9am to 5pm.",
+      "ja": "田端から上野まで、七つのお寺を歩いて約1時間半。9時から17時まで。"
+    },
+    "source": "https://t-navi.city.taito.lg.jp/spot/1082",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "minato-seven-lucky-gods-2027",
+    "slots": [
+      1122,
+      1128
+    ],
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-11",
+    "title": {
+      "en": "Minato Seven Lucky Gods",
+      "ja": "港七福神めぐり"
+    },
+    "line": {
+      "en": "Eight stops around Roppongi and Azabu, 3 to 4 hours. 9am to 5pm; on the 11th start by 2pm.",
+      "ja": "六本木と麻布の八か所を3〜4時間で。9時から17時まで。11日は14時までに出発を。"
+    },
+    "source": "https://www.minatoshichifukujin.org/",
+    "checked": "2027-01-01"
   }
 ]
