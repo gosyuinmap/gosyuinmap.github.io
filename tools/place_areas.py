@@ -31,7 +31,21 @@ def km(a, b):
     return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
 
-def main():
+def choose(s, p, region, areas, walk, at):
+    """The area for a place at p, or None. Also used for the app's places (scripts/site/app_experiences.py)."""
+    if s in walk: return walk[s]
+    if s in FIXED: return FIXED[s]
+    if s in SEA: return None
+    d, n = min((km(p, at[o]), o) for o in walk)
+    if d <= 1.2: return walk[n]
+    for d, k in sorted((km(p, areas[k]["at"]) + (HOME[k] != region) * 8, k) for k in HOME):
+        if d > 50: return None
+        if (d > 25 and HOME[k] != region and k != "tokyo") or (k in ("narita", "kawagoe") and d > 15 and region != "Ibaraki"): continue
+        return k if d <= 12 else k + ":trip"
+    return None
+
+
+def load():
     areas = json.load(open(os.path.join(HERE, "place_experiences.json"), encoding="utf-8"))["areas"]
     walks, at, region = {}, {}, {}
     for f in glob.glob(os.path.join(ROOT, "guides", "near", "*.html")):
@@ -47,17 +61,12 @@ def main():
             at[s], region[s] = (float(m[1]), float(m[2])), html.unescape(c[1])
     walk = {s: k for s, k in old.items() if k in walks.get(s, ())}
     walk.update({s: sorted(k)[0] for s, k in walks.items() if s not in walk and s in at})
-    out = dict(walk)
-    for s, p in at.items():
-        if s in out: continue
-        if s in FIXED: out[s] = FIXED[s]; continue
-        if s in SEA: continue
-        d, n = min((km(p, at[o]), o) for o in walk)
-        if d <= 1.2: out[s] = walk[n]; continue
-        for d, k in sorted((km(p, areas[k]["at"]) + (HOME[k] != region[s]) * 8, k) for k in HOME):
-            if d > 50: break
-            if (d > 25 and HOME[k] != region[s] and k != "tokyo") or (k in ("narita", "kawagoe") and d > 15 and region[s] != "Ibaraki"): continue
-            out[s] = k if d <= 12 else k + ":trip"; break
+    return areas, walk, at, region
+
+
+def main():
+    areas, walk, at, region = load()
+    out = {s: k for s in at if (k := choose(s, at[s], region[s], areas, walk, at))}
     json.dump(dict(sorted(out.items())), open(os.path.join(HERE, "place_areas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(walk), "in a walking order;", len(out), "of", len(at), "places with experiences; one button:", " ".join(sorted(set(at) - set(out))))
 
