@@ -11824,8 +11824,7 @@
   {
     "id": "fukagawa-seven-lucky-gods-2027",
     "slots": [
-      11,
-      410
+      11
     ],
     "kind": "festival",
     "start": "2027-01-01",
@@ -11844,7 +11843,8 @@
   {
     "id": "yanaka-seven-lucky-gods-2027",
     "slots": [
-      328,
+      3446,
+      61,
       501
     ],
     "kind": "festival",
@@ -11941,9 +11941,10 @@
   {
     "id": "sumidagawa-seven-lucky-gods-2027",
     "slots": [
-      733,
+      3466,
       734,
-      817
+      817,
+      733
     ],
     "kind": "festival",
     "start": "2027-01-01",
@@ -12004,8 +12005,7 @@
   {
     "id": "tokai-seven-lucky-gods-2027",
     "slots": [
-      103,
-      404
+      103
     ],
     "kind": "festival",
     "start": "2027-01-01",
