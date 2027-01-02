@@ -21,6 +21,7 @@ from add_experiences import START, END, BLOCK_RE, LOCATIONS, PICKED, TODAY, pick
 
 # first match wins: (word in the address, area name for readers, key in LOCATIONS)
 AREAS = [
+    ("kofukuji", "Nara", "Nara"),
     ("nihonbashi", "Tokyo", "Tokyo"),
     ("atsuta-jingu", "Nagoya", "Aichi"), ("matsushima", "Sendai and Miyagi", "Miyagi"), ("udo-jingu", "Miyazaki", "Miyazaki"), ("nagasaki", "Nagasaki", "Nagasaki"),
     ("kawagoe", "Kawagoe and Saitama", "Saitama"), ("mitsumine", "Chichibu and Saitama", "Saitama"), ("kashima-jingu", "Ibaraki", "Ibaraki"), ("zenko-ji", "Nagano", "Nagano"), ("kobe", "Kobe and Hyogo", "Hyogo"),
@@ -50,6 +51,7 @@ AREAS = [
 # first match wins: (word in the address, key of an area in place_experiences.json,
 # or "@" and a place that has its own picks). "" = keep the one button.
 PICKS = [
+    ("kofukuji", "nara-park"),
     ("nihonbashi", "nihonbashi-fukagawa"), ("suitcase", ""), ("hatsumode-kyoto-osaka", ""), ("temple-stay", "koyasan"), ("koyasan", "koyasan"),
     ("kyoto-december-markets", "kyoto-station"), ("near-kyoto-station", "kyoto-station"),
     ("kiyomizu-dera", "@kiyomizu-dera"), ("yasaka-shrine", "@yasaka-jinja"), ("gion", "gion-higashiyama"), ("nanzenji", "okazaki-nanzenji"),
